@@ -101,7 +101,7 @@
    "hidden": true
   },
   "lucien": {
-   "cancel": "Free cancel before Dec 23",
+   "cancel": "No refund now, free cancellation ended Dec 22",
    "day": "2026-12-26",
    "q": "Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "status": "booked",
@@ -158,11 +158,11 @@
  },
  "rate": {
   "at": "Dec 22",
-  "rate": 26340,
+  "rate": 26270,
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 22, 6:21pm Vietnam"
+  "at": "Dec 23, 6:23am Vietnam"
  },
  "todo": {
   "r-passports": true,

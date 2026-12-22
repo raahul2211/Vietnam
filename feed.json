@@ -1,12 +1,6 @@
 {
  "needs": [
   {
-   "text": "Free cancellation at Lucien ends tonight at midnight, Hanoi time",
-   "why": "Matters if you're changing hotels, or if they won't check you in after midnight. Call them before then.",
-   "id": "lucien",
-   "until": "2026-12-22"
-  },
-  {
    "text": "Janet needs both e-visa expiry dates",
    "why": "They're on the e-visa letters. Send them on WhatsApp.",
    "id": "moncheri",
@@ -22,13 +16,19 @@
   },
   {
    "text": "Janet hasn't said yes to three things yet",
-   "why": "Cruise fully paid, pickup at Lucien, no beef on board.",
+   "why": "Cruise fully paid, pickup at Lucien, no beef on board. No email reply since you wrote on Dec 21, so ask on WhatsApp.",
    "id": "shuttle",
    "todo": "r-bpconfirm",
    "until": "2026-12-29"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-23",
+   "kind": "info",
+   "text": "Free cancellation at Lucien ended at midnight, the booking is now nonrefundable",
+   "id": "lucien"
+  },
   {
    "at": "2026-12-22",
    "kind": "info",
@@ -76,6 +76,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 23, 6:21am Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Free cancellation at Lucien has ended."
+  },
   {
    "at": "Dec 22, 6:22pm Vietnam",
    "ok": true,
