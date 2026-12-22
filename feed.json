@@ -2,7 +2,7 @@
  "needs": [
   {
    "text": "Free cancellation at Lucien ends tonight at midnight, Hanoi time",
-   "why": "Only matters if you're changing hotels.",
+   "why": "Matters if you're changing hotels, or if they won't check you in after midnight. Call them before then.",
    "id": "lucien",
    "until": "2026-12-22"
   },
@@ -76,6 +76,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 22, 6:22pm Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Rate unchanged."
+  },
   {
    "at": "Dec 22, 12:14pm Vietnam",
    "ok": true,
