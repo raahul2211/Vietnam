@@ -103,7 +103,7 @@
    "q": "Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "status": "booked",
    "sub": "Junior city view, 3 nights · 2 Cau Go Alley, Hoan Kiem · NO check-in after midnight and VN 680 lands 10:30pm: message the hotel and book their airport car (528,000 dong, 3 max) · breakfast extra, about 270,000 dong",
-   "time": "2:00pm",
+   "time": "11:45pm",
    "title": "Lucien Hanoi Lakeside",
    "type": "hotel"
   },
@@ -163,5 +163,6 @@
   "r-passports": true,
   "t-bal": true,
   "t-tehdar": false
- }
+ },
+ "todos": {}
 }

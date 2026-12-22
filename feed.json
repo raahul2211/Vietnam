@@ -1,0 +1,17 @@
+{
+ "needs": [
+  {"text": "Free cancellation at Lucien ends tonight at midnight, Hanoi time", "why": "Only matters if you're changing hotels.", "id": "lucien", "until": "2026-12-22"},
+  {"text": "BestPrice hasn't answered your Dec 20 email yet", "why": "Still open: the new pickup hotel, written payment confirmation, no beef on board, and the Dec 30 car quote. WhatsApp is faster.", "id": "car-hph", "until": "2026-12-29"}
+ ],
+ "log": [
+  {"at": "2026-12-22", "kind": "rate", "text": "Exchange rate set to 26,340 dong per dollar"},
+  {"at": "2026-12-20", "kind": "waiting", "text": "You emailed BestPrice the new pickup hotel and asked about the balance, no beef and the Dec 30 car", "id": "shuttle"},
+  {"at": "2026-12-20", "kind": "booked", "text": "Bel Marina Hoi An Resort confirmed, Dec 30 to Jan 1", "id": "belmarina"},
+  {"at": "2026-12-20", "kind": "cancelled", "text": "Mulberry Collection Silk Eco cancelled"},
+  {"at": "2026-12-20", "kind": "booked", "text": "Lucien Hanoi Lakeside confirmed, Dec 26 to 29", "id": "lucien"},
+  {"at": "2026-12-20", "kind": "cancelled", "text": "La Siesta Classic Ma May cancelled"}
+ ],
+ "runs": [
+  {"at": "Dec 22, 8:08am Vietnam", "ok": true, "note": "No new trip emails. Rate updated."}
+ ]
+}

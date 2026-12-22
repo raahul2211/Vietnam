@@ -1,0 +1,2101 @@
+{
+ "photos": {
+  "hoankiem": {
+   "cap": "Turtle Tower, Hoan Kiem Lake",
+   "by": "Cyril Doussin from London, United Kingdom",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Thap_Rua.jpg",
+   "city": "hanoi",
+   "w": 1280,
+   "h": 1100,
+   "c": "#929586"
+  },
+  "turtlenight": {
+   "cap": "Turtle Tower lit at night",
+   "by": "Tillea",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:TurtleTower_HoanKiemLake_Hanoi.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#2a201b"
+  },
+  "huc": {
+   "cap": "The red Huc Bridge to Ngoc Son Temple",
+   "by": "Jon Rawlinson",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_Th%C3%AA_H%C3%BAc.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 930,
+   "c": "#606755"
+  },
+  "huc2": {
+   "cap": "Huc Bridge from the shore",
+   "by": "Bùi Thụy Đào Nguyên",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:C%E1%BA%A7u_Th%C3%AA_H%C3%BAc_(H%C3%A0_N%E1%BB%99i).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#8f8b76"
+  },
+  "ngocson": {
+   "cap": "Gate of Ngoc Son Temple",
+   "by": "Bùi Thụy Đào Nguyên",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_%C4%91%E1%BB%81n_Ng%E1%BB%8Dc_S%C6%A1n.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#7b7f73"
+  },
+  "lakenight": {
+   "cap": "Hoan Kiem Lake after dark",
+   "by": "David et Magalie",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Night_in_Hanoi,_over_Hoan_Kiem_Lake_(2005).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 933,
+   "c": "#353126"
+  },
+  "egg": {
+   "cap": "Egg coffee in a Café Giảng cup",
+   "by": "travel oriented",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%A0_ph%C3%AA_tr%E1%BB%A9ng.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 934,
+   "c": "#92735b"
+  },
+  "egg2": {
+   "cap": "Egg coffee at Café Giảng, Nguyen Huu Huan",
+   "by": "Phương Huy (thảo luận)",
+   "lic": "Public domain",
+   "licurl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%A0_ph%C3%AA_tr%E1%BB%A9ng_Gi%E1%BA%A3ng_1_(c%C6%A1_s%E1%BB%9F_1_t%E1%BA%A1i_Nguy%E1%BB%85n_H%E1%BB%AFu_Hu%C3%A2n).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1352,
+   "c": "#847c68"
+  },
+  "train": {
+   "cap": "The train squeezing down Train Street",
+   "by": "Takeshi Aida from Hong Kong, Hong Kong",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanoi_Train_Street_(20231225b)_(53489076293).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 933,
+   "c": "#776d64"
+  },
+  "train2": {
+   "cap": "Train Street between trains",
+   "by": "Rod Waddington from Kergunyah, Australia",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:City_Tracks_(46513681164).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 934,
+   "c": "#4c4538"
+  },
+  "phoga": {
+   "cap": "Chicken pho",
+   "by": "Anonymous Cow",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicken-pho-vietnamese-soup.JPG",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#a29d80"
+  },
+  "phogastall": {
+   "cap": "A phở gà stall in Hanoi",
+   "by": "RG72",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kuirado-Hanojo.JPG",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#72676a"
+  },
+  "chaca": {
+   "cap": "Chả cá finishing in the pan with dill",
+   "by": "Phương Huy",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ch%E1%BA%A3_c%C3%A1_L%C3%A3_V%E1%BB%8Dng_H%C3%A0_N%E1%BB%99i_th%C3%A1ng_2_n%C4%83m_2018_(2).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1015,
+   "c": "#887657"
+  },
+  "chaca2": {
+   "cap": "Turmeric fish on the burner",
+   "by": "Lionel Ng from Singapore",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ch%E1%BA%A3_c%C3%A1_L%C3%A3_V%E1%BB%8Dng.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#68613a"
+  },
+  "tranquoc": {
+   "cap": "Tran Quoc Pagoda on West Lake",
+   "by": "RB Photo",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tran_Quoc_Pagoda,_Hanoi,_Vietnam.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 926,
+   "c": "#8f8c81"
+  },
+  "tranquocnight": {
+   "cap": "Tran Quoc Pagoda at night",
+   "by": "Bùi Thụy Đào Nguyên",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Tr%E1%BA%A5n_Qu%E1%BB%91c_(H%C3%A0_N%E1%BB%99i).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 933,
+   "c": "#303433"
+  },
+  "tahien": {
+   "cap": "Ta Hien Street, Old Quarter",
+   "by": "NKSTTSSHNVN",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ph%E1%BB%91_T%E1%BA%A1_Hi%E1%BB%87n_-_NKS.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 933,
+   "c": "#505352"
+  },
+  "oldq3": {
+   "cap": "Old Quarter shopfronts",
+   "by": "Richard Mortel from Riyadh, Saudi Arabia",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Quarter,_Hanoi_(14)_(38464498712).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 933,
+   "c": "#66615b"
+  },
+  "oldq4": {
+   "cap": "Motorbikes in the Old Quarter",
+   "by": "Andrea Schaffer from Sydney, Australia",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Quarter,_Hanoi_(5678877743).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 933,
+   "c": "#9e9688"
+  },
+  "phin": {
+   "cap": "Coffee dripping through a phin filter",
+   "by": "HungryHuy",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vietnamese_coffee_brewing_with_metal_filter.jpg",
+   "city": "hanoi",
+   "w": 960,
+   "h": 640,
+   "c": "#948f87"
+  },
+  "lacquer": {
+   "cap": "Painting with lacquer in a Vietnamese workshop",
+   "by": "Ji-Elle",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanoi-Atelier_de_peinture_sur_laque_(7).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 933,
+   "c": "#817f87"
+  },
+  "shell": {
+   "cap": "Shell used for lacquer inlay",
+   "by": "Ji-Elle",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanoi-Application_de_nacre_sur_la_laque_(4).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 933,
+   "c": "#8d8d88"
+  },
+  "tray": {
+   "cap": "A family-style Vietnamese meal",
+   "by": "Hoangkid",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vietnamese_family_daily_meal.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#836c53"
+  },
+  "noibai": {
+   "cap": "Noi Bai Airport, Hanoi",
+   "by": "InterEdit88",
+   "lic": "CC0",
+   "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Domestic_Terminal_of_Noi_Bai_International_Airport_20231213.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#b6b8bf"
+  },
+  "nhattan": {
+   "cap": "Nhat Tan Bridge at night",
+   "by": "cloud.shepherd",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Nhat_Tan_Bridge_at_night_2016.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 799,
+   "c": "#26284f"
+  },
+  "nhattan2": {
+   "cap": "Nhat Tan Bridge before dawn",
+   "by": "cloud.shepherd",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:4am_view_of_Nhat_Tan_Bridge_in_Hanoi.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 934,
+   "c": "#67373e"
+  },
+  "vna": {
+   "cap": "Vietnam Airlines A321neo",
+   "by": "Bahnfrend",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vietnam_Airlines_Airbus_A321neo_VN-A512_Da_Nang_2023_(02).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 788,
+   "c": "#a4a5a7"
+  },
+  "literature": {
+   "cap": "Main gate, Temple of Literature",
+   "by": "Greg Willis Camera location21° 01′ 38.15″ N, 105° 50′ 08.22″ E View this and oth",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Literature_-_main_gate.jpg",
+   "city": "hanoi",
+   "w": 1280,
+   "h": 850,
+   "c": "#67685a"
+  },
+  "khuevan": {
+   "cap": "The Constellation of Literature pavilion",
+   "by": "Phuongcacanh tại Wikipedia Tiếng Việt",
+   "lic": "Public domain",
+   "licurl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Khu%C3%AA_v%C4%83n_c%C3%A1c.jpg",
+   "city": "hanoi",
+   "w": 1280,
+   "h": 849,
+   "c": "#6f7d6e"
+  },
+  "litgate": {
+   "cap": "Through the gates of the Temple of Literature",
+   "by": "The original uploader was Chuoibk tại Wikipedia Tiếng Anh.",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanoi_Temple_of_Literature.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#54644a"
+  },
+  "steles": {
+   "cap": "The doctoral steles",
+   "by": "Gryffindor",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Van_Mieu_Hanoi_4.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#736b6b"
+  },
+  "battrang": {
+   "cap": "Bat Trang communal house",
+   "by": "Donald Trung",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bat_Trang_communal_house_(2018)_01.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 788,
+   "c": "#847d7b"
+  },
+  "pottery": {
+   "cap": "Bat Trang blue-and-white ceramics",
+   "by": "Hungda",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%90i%E1%BA%BFu_c%C3%A0y_v%C3%A0_%C4%91i%E1%BA%BFu_b%C3%A1t_(Pipe_for_smoking).JPG",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#6a6967"
+  },
+  "longbien": {
+   "cap": "Long Bien Bridge",
+   "by": "Phunghung",
+   "lic": "CC BY 3.0",
+   "licurl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Long_Bi%C3%AAn_Bridge_-_panoramio.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 888,
+   "c": "#8f8f85"
+  },
+  "longbien2": {
+   "cap": "Long Bien Bridge across the Red River",
+   "by": "Pierre De Hanscutter",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Long_bien_bridge.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 933,
+   "c": "#777a6f"
+  },
+  "banhcuon": {
+   "cap": "Bánh cuốn with dipping sauce",
+   "by": "Casablanca1911 at vi.wikipedia",
+   "lic": "Public domain",
+   "licurl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_cu%E1%BB%91n_Thanh_Tr%C3%AC.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#5f5e48"
+  },
+  "nem": {
+   "cap": "Fried spring rolls",
+   "by": "SauceSupreme",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cha_Gio.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#847d65"
+  },
+  "xoi": {
+   "cap": "Sticky rice on a banana leaf",
+   "by": "Viethavvh",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:X%C3%B4i_x%C3%A9o.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#6c756d"
+  },
+  "omai": {
+   "cap": "Ô mai, sweet-sour preserved plums",
+   "by": "VuThiAnh",
+   "lic": "Public domain",
+   "licurl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:O_mai_man_com.JPG",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#8f8988"
+  },
+  "phobo": {
+   "cap": "Beef pho",
+   "by": "Codename5281",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ph%E1%BB%9F_b%C3%B2,_C%E1%BA%A7u_Gi%E1%BA%A5y,_H%C3%A0_N%E1%BB%99i.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 933,
+   "c": "#817659"
+  },
+  "buncha": {
+   "cap": "Bún chả with nem and herbs, Hanoi",
+   "by": "Larry",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3_H%C3%A0ng_M%C3%A0nh.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#7a724f"
+  },
+  "buncha2": {
+   "cap": "Bún chả",
+   "by": "stuart_spivack",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_ch%E1%BA%A3_Vietnamese_food.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 931,
+   "c": "#856640"
+  },
+  "dongxuan": {
+   "cap": "Dong Xuan Market",
+   "by": "Juliana Ng from Singapore",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dong_Xuan_market.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#8c8c8d"
+  },
+  "stjoseph": {
+   "cap": "St. Joseph's Cathedral, Hanoi",
+   "by": "Arno Kohlem",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:St._Joseph%27s_Cathedral_-_Hanoi,_Vietnam.jpg",
+   "city": "hanoi",
+   "w": 929,
+   "h": 1400,
+   "c": "#9b989e"
+  },
+  "hanoi": {
+   "cap": "Hanoi skyline with Ba Vi Mountain",
+   "by": "Quangnlnhe182394",
+   "lic": "CC0",
+   "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanoi_skyline_with_Ba_Vi_Mountain.jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 747,
+   "c": "#6c574d"
+  },
+  "puppet": {
+   "cap": "Water puppets",
+   "by": "see source page",
+   "lic": "CC BY-SA 2.5",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Water_puppets.JPG",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#68594d"
+  },
+  "puppet2": {
+   "cap": "The Thang Long stage",
+   "by": "Gryffindor",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Thang_Long_Water_Puppet_Theatre2.JPG",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#543a35"
+  },
+  "puppet3": {
+   "cap": "Fairy dancers on the water",
+   "by": "Jean-Pierre Dalbéra",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_th%C3%A9%C3%A2tre_de_marionnettes_sur_l%27eau_Thang_Long_(Hanoi).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 1050,
+   "c": "#423128"
+  },
+  "streetgrill": {
+   "cap": "Street grill in Vietnam",
+   "by": "Isabell Schulz",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Street_food,_Hoi_An_(46343904032).jpg",
+   "city": "hanoi",
+   "w": 1400,
+   "h": 933,
+   "c": "#64584c"
+  },
+  "halong": {
+   "cap": "Ha Long Bay from above",
+   "by": "Taewangkorea",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_in_2019.jpg",
+   "city": "halong",
+   "w": 1400,
+   "h": 982,
+   "c": "#949f99"
+  },
+  "karst": {
+   "cap": "Karsts in Ha Long Bay",
+   "by": "Ondřej Žváček",
+   "lic": "CC BY 2.5",
+   "licurl": "https://creativecommons.org/licenses/by/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay.jpg",
+   "city": "halong",
+   "w": 1400,
+   "h": 933,
+   "c": "#838a8c"
+  },
+  "fog": {
+   "cap": "Ha Long Bay in the mist",
+   "by": "Vyacheslav Argenberg",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Halong_Bay,_Rock_formations_in_fog.jpg",
+   "city": "halong",
+   "w": 1400,
+   "h": 933,
+   "c": "#637882"
+  },
+  "kissing": {
+   "cap": "The Kissing Rocks",
+   "by": "Nguyễn Thanh Quang",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ha_Long_bay_The_Kissing_Rocks.jpg",
+   "city": "halong",
+   "w": 1400,
+   "h": 1050,
+   "c": "#839098"
+  },
+  "cave": {
+   "cap": "Sung Sot Cave",
+   "by": "Mike Colvin from Manchester, UK",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hang_S%E1%BB%ADng_S%E1%BB%91t_3.jpg",
+   "city": "halong",
+   "w": 1400,
+   "h": 931,
+   "c": "#743f22"
+  },
+  "kayak": {
+   "cap": "Kayaks lined up in the bay",
+   "by": "Tuyencabr",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kayak_C%C3%A1t_B%C3%A0.jpg",
+   "city": "halong",
+   "w": 1400,
+   "h": 787,
+   "c": "#59604c"
+  },
+  "cruise": {
+   "cap": "A cruise ship at dusk in Ha Long Bay",
+   "by": "Saaremees",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cruise_Ship-Halong_Bay_Vietnam-Andres_Larin.jpg",
+   "city": "halong",
+   "w": 1400,
+   "h": 1046,
+   "c": "#6f7878"
+  },
+  "junk": {
+   "cap": "A junk with red sails",
+   "by": "Thomas Schoch",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Junk_Halong_Bay_Vietnam.jpg",
+   "city": "halong",
+   "w": 1280,
+   "h": 960,
+   "c": "#868588"
+  },
+  "floating": {
+   "cap": "A floating house in the bay",
+   "by": "Gregor Dodson",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay,_floating_village.jpg",
+   "city": "halong",
+   "w": 1400,
+   "h": 925,
+   "c": "#647974"
+  },
+  "floating2": {
+   "cap": "Floating fishing village",
+   "by": "Christophe Meneboeuf",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:FishingVillage_HaLongBay_Vietnam_(pixinn.net).jpg",
+   "city": "halong",
+   "w": 960,
+   "h": 638,
+   "c": "#758785"
+  },
+  "stilts": {
+   "cap": "Fishing hut on the water",
+   "by": "Steven C. Price",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ha-Long-Bay8.jpg",
+   "city": "halong",
+   "w": 1400,
+   "h": 1050,
+   "c": "#8aafb3"
+  },
+  "chamuc": {
+   "cap": "Ha Long squid cakes",
+   "by": "Hoangkid (Đặng Thái Hoàng)",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ch%E1%BA%A3_m%E1%BB%B1c.jpg",
+   "city": "halong",
+   "w": 1400,
+   "h": 1050,
+   "c": "#655738"
+  },
+  "catbi": {
+   "cap": "Cat Bi Airport, Hai Phong",
+   "by": "Hoangkid",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cat_Bi_International_Airport_Terminal.jpg",
+   "city": "halong",
+   "w": 1400,
+   "h": 668,
+   "c": "#a8adad"
+  },
+  "vietjet": {
+   "cap": "VietJet A321",
+   "by": "Alan Wilson from Peterborough, Cambs, UK",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Airbus_A321-271NX_%E2%80%98VN-A543%E2%80%99_VietJetAir_(55255546301).jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#7b92bd"
+  },
+  "vietjet2": {
+   "cap": "VietJet A320 at Tan Son Nhat",
+   "by": "Long Ethan",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Airbus_A320_VN-A680_at_Tan_Son_Nhat_Oct_2014.jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 933,
+   "c": "#68654c"
+  },
+  "hoiandusk": {
+   "cap": "Hoi An rooftops at dusk",
+   "by": "NKSTTSSHNVN",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ph%E1%BB%91_c%E1%BB%95_H%E1%BB%99i_An_-_NKS.jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 788,
+   "c": "#413a39"
+  },
+  "lanterns": {
+   "cap": "Lantern stall in Hoi An",
+   "by": "dronepicr",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hoi_An_Laternen_und_Lampions_(39543426861).jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#623d2f"
+  },
+  "lanterns2": {
+   "cap": "Lantern sellers at night",
+   "by": "dronepicr",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hoi_An_lantern_lights_(39513532072).jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#663f2e"
+  },
+  "riverday": {
+   "cap": "Hoi An waterfront on the Thu Bon",
+   "by": "Jean-Pierre Dalbéra from Paris, France",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:La_rive_du_fleuve_Thu_Bon_%C3%A0_Hoi_An_(4402629568).jpg",
+   "city": "hoian",
+   "w": 1280,
+   "h": 857,
+   "c": "#b2a39a"
+  },
+  "rivernight": {
+   "cap": "The river at night, Hoi An",
+   "by": "Alexkom000",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-12-20_Night_in_Hoi_An.jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#493a30"
+  },
+  "lanternst": {
+   "cap": "Lantern-lit street in Hoi An",
+   "by": "Mig Gilbert from Brighton",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hoi_An_(38713018500).jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#6a4644"
+  },
+  "oldtown": {
+   "cap": "Hoi An Old Town after dark",
+   "by": "Alexkom000",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-12-20_Hoi_An_Old_Town_at_night_4.jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#4b3325"
+  },
+  "shop": {
+   "cap": "A shop in the Old Town",
+   "by": "Alexkom000",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-12-20_Hoi_An_Old_Town_at_night_5.jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#6b6058"
+  },
+  "cafes": {
+   "cap": "Cafes under the lanterns",
+   "by": "Alexkom000",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2024-11-20_A_restaurant_in_Hoi_An_Old_Town_at_night_2.jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#5d3b27"
+  },
+  "boats": {
+   "cap": "Boats moored in Hoi An",
+   "by": "Mstyslav Chernov",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Channels_of_Hoi_An_Ancient_Town_with_traditional_wooden_fishing_vessels.jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 937,
+   "c": "#887b68"
+  },
+  "lanternboat": {
+   "cap": "A lantern boat on the river",
+   "by": "Kuroczynski",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Boats_with_lanterns_on_the_Thu_Bon_river_IMG_3864.jpg",
+   "city": "hoian",
+   "w": 1050,
+   "h": 1400,
+   "c": "#342d2c"
+  },
+  "market": {
+   "cap": "Hoi An Central Market",
+   "by": "calflier001",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:HOI_AN_MARKET_VIETNAM_JAN_2012_(7010714925).jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 1053,
+   "c": "#6f5d4c"
+  },
+  "market2": {
+   "cap": "The market hall",
+   "by": "Linhcandng (thảo luận)",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ch%E1%BB%A3_H%E1%BB%99i_An,_Qu%E1%BA%A3ng_Nam.jpeg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 790,
+   "c": "#7d7e7a"
+  },
+  "vendor": {
+   "cap": "Carrying a shoulder pole through town",
+   "by": "Benoît Prieur",
+   "lic": "CC0",
+   "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Porteur_%C3%A0_H%E1%BB%99i_An_-_2003.jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 998,
+   "c": "#8f8977"
+  },
+  "basket": {
+   "cap": "A basket boat on still water",
+   "by": "Ji-Elle",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lang_Co-Bateau_panier_(2).jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#89979b"
+  },
+  "basket2": {
+   "cap": "Thúng chai, the round basket boat",
+   "by": "Ji-Elle",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lang_Co-Bateau_panier_(1).jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#949893"
+  },
+  "banhxeo": {
+   "cap": "Bánh xèo",
+   "by": "pelican from Tokyo, Japan",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_x%C3%A8o_(15826153307).jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#554528"
+  },
+  "tea": {
+   "cap": "A Vietnamese tea set",
+   "by": "Phương Huy",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:B%E1%BB%99_pha_tr%C3%A0_c%E1%BB%A7a_%C3%B4ng_T%C3%B9ng_%E1%BB%9F_T%C3%A2n_H%C3%B2a_%C4%90%C3%B4ng_n%C4%83m_2015_(10).jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 943,
+   "c": "#716b6a"
+  },
+  "tea2": {
+   "cap": "Tea poured and ready",
+   "by": "Phương Huy (thảo luận)",
+   "lic": "Public domain",
+   "licurl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Chung_tr%C3%A0_c%C3%BAng_giao_th%E1%BB%ABa_T%E1%BA%BFt_M%E1%BA%ADu_Tu%E1%BA%A5t_2018.jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 1251,
+   "c": "#8f9397"
+  },
+  "whiterose": {
+   "cap": "White rose dumplings, Hoi An",
+   "by": "Chainwit.",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_bao_b%C3%A1nh_v%E1%BA%A1c_-_hoi_an_(2024).jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 1050,
+   "c": "#908b6b"
+  },
+  "caolau": {
+   "cap": "Cao lầu in Hoi An",
+   "by": "Chainwit.",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cao_l%E1%BA%A7u_H%E1%BB%99i_An_(2024).jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 1050,
+   "c": "#887e61"
+  },
+  "caolau2": {
+   "cap": "A bowl of cao lầu",
+   "by": "Baoothersks",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cao_l%E1%BA%A7u_(144854_994).jpg",
+   "city": "hoian",
+   "w": 960,
+   "h": 720,
+   "c": "#816e59"
+  },
+  "fireworks": {
+   "cap": "Fireworks over the water",
+   "by": "Vivu Vietnam",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fireworks_Campanile_Scenic_Observatory_night_Phu_Quoc_Vietnam.jpg",
+   "city": "hoian",
+   "w": 1280,
+   "h": 958,
+   "c": "#291311"
+  },
+  "fireworks2": {
+   "cap": "Fireworks in Vietnam",
+   "by": "TranBach",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Firework_DIFC_2013_-_01.jpg",
+   "city": "hoian",
+   "w": 1280,
+   "h": 820,
+   "c": "#462f45"
+  },
+  "japbridge": {
+   "cap": "The Japanese Covered Bridge after its 2024 restoration",
+   "by": "Chainwit.",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_H%E1%BB%99i_An_-_Japanese_Covered_Bridge_(Ch%C3%B9a_C%E1%BA%A7u)_after_renovation_-_img_11.jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 1050,
+   "c": "#7c7d7f"
+  },
+  "japnight": {
+   "cap": "The covered bridge at night",
+   "by": "Antonin Subtil",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pont-pagode_%22japonais%22_de_Hoi-an,_vue_de_nuit.jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#314666"
+  },
+  "phuckien": {
+   "cap": "Phuc Kien Assembly Hall",
+   "by": "Andrea Schaffer from Sydney, Australia",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chinese_Assembly_Hall,_Hoi_An_(5679241563).jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#aa9e95"
+  },
+  "tanky": {
+   "cap": "Tan Ky House",
+   "by": "P. Hughes",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hoi_An_-_Tan_Ky_Old_House.jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 930,
+   "c": "#444031"
+  },
+  "comga": {
+   "cap": "Chicken rice spread",
+   "by": "Đông Sơn (thảo luận)",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_g%C3%A0_Tam_K%E1%BB%B3,_Qu%E1%BA%A3ng_Nam.JPG",
+   "city": "hoian",
+   "w": 1400,
+   "h": 1050,
+   "c": "#786a54"
+  },
+  "miquang": {
+   "cap": "Mì Quảng in Da Nang",
+   "by": "Christopher Crouzet",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:M%C3%AC_Qu%E1%BA%A3ng,_Da_Nang,_Vietnam.jpg",
+   "city": "hoian",
+   "w": 1400,
+   "h": 933,
+   "c": "#a39d8b"
+  },
+  "leather": {
+   "cap": "Tooled leather straps",
+   "by": "Vadeve (talk) 21:38, 27 November 2012 (UTC)",
+   "lic": "Public domain",
+   "licurl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Greenland_1999_(38).jpg",
+   "city": "hoian",
+   "w": 1055,
+   "h": 1400,
+   "c": "#547677"
+  },
+  "banhmi": {
+   "cap": "Bánh mì",
+   "by": "Stu Spivack",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC.jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 1050,
+   "c": "#a48d64"
+  },
+  "banhmi2": {
+   "cap": "Bánh mì with grilled pork",
+   "by": "nsaum75¡שיחת!‎",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%A1nh_m%C3%AC_th%E1%BB%8Bt_n%C6%B0%E1%BB%9Bng.png",
+   "city": "hoian",
+   "w": 834,
+   "h": 788,
+   "c": "#9a775b"
+  },
+  "marble": {
+   "cap": "The Marble Mountains",
+   "by": "Viethavvh at vi.wikipedia",
+   "lic": "Public domain",
+   "licurl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ngu_hanh_son_toan_canh.jpg",
+   "city": "danang",
+   "w": 1400,
+   "h": 1050,
+   "c": "#93a5ac"
+  },
+  "huyenkhong": {
+   "cap": "Light falling into Huyen Khong cave",
+   "by": "Nam-ho Park",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marble_Mountain_Gate,_Da_Nang.jpg",
+   "city": "danang",
+   "w": 1400,
+   "h": 931,
+   "c": "#525751"
+  },
+  "buddha": {
+   "cap": "Buddha on Thuy Son",
+   "by": "Jean-Pierre Dalbéra",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:La_montagne_de_marbre_(Danang).jpg",
+   "city": "danang",
+   "w": 1280,
+   "h": 853,
+   "c": "#575a3f"
+  },
+  "mykhe": {
+   "cap": "My Khe Beach",
+   "by": "Christophe95",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:My_Khe_Beach_14.jpg",
+   "city": "danang",
+   "w": 1400,
+   "h": 1050,
+   "c": "#677e8c"
+  },
+  "mykhe2": {
+   "cap": "My Khe with the towers behind",
+   "by": "Jpatokal",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:My_Khe_Beach_Danang_Highrises.jpg",
+   "city": "danang",
+   "w": 1400,
+   "h": 1050,
+   "c": "#768394"
+  },
+  "dragon": {
+   "cap": "The Dragon Bridge, Da Nang",
+   "by": "Tran Anh Khoa (zorrotran)",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dragon_Bridge_(29780234267).jpg",
+   "city": "danang",
+   "w": 1400,
+   "h": 935,
+   "c": "#8796a8"
+  },
+  "dragon2": {
+   "cap": "Riding over the Dragon Bridge",
+   "by": "tuankiet65",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Dragon_Bridge_08.jpg",
+   "city": "danang",
+   "w": 1400,
+   "h": 1050,
+   "c": "#7a7877"
+  },
+  "squid": {
+   "cap": "Fresh squid",
+   "by": "Phương Huy (thảo luận)",
+   "lic": "Public domain",
+   "licurl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:M%E1%BB%B1c_t%E1%BA%A1i_si%C3%AAu_th%E1%BB%8B_%E1%BB%9F_S%C3%A0i_G%C3%B2n_(2).jpg",
+   "city": "danang",
+   "w": 1400,
+   "h": 1050,
+   "c": "#907a7b"
+  },
+  "clams": {
+   "cap": "Clams at a seafood stall",
+   "by": "Phương Huy (thảo luận)",
+   "lic": "Public domain",
+   "licurl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ngh%C3%AAu_l%E1%BB%A5a_Vi%E1%BB%87t_Nam_t%E1%BA%A1i_G%C3%B2_V%E1%BA%A5p_(2).jpg",
+   "city": "danang",
+   "w": 1400,
+   "h": 1050,
+   "c": "#7e7b72"
+  },
+  "saigon": {
+   "cap": "Saigon at sunset",
+   "by": "News NH from HCM, Vietnam",
+   "lic": "Public domain",
+   "licurl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_during_sunset_(50332857462).jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 860,
+   "c": "#7d7e94"
+  },
+  "cityhall": {
+   "cap": "City Hall at night, Nguyen Hue",
+   "by": "Diego Delso",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ayuntamiento,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_09.JPG",
+   "city": "saigon",
+   "w": 1400,
+   "h": 911,
+   "c": "#332b28"
+  },
+  "cityhall2": {
+   "cap": "Saigon City Hall",
+   "by": "Steffen Schmitz (more photos)",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_City_Hall,_2020-01_CN-03.jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 1075,
+   "c": "#a3a7a1"
+  },
+  "nguyenhue": {
+   "cap": "Nguyen Hue walking street",
+   "by": "dronepicr",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_centre_(27767549369).jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 1006,
+   "c": "#7e8687"
+  },
+  "dongkhoi": {
+   "cap": "Dong Khoi Street",
+   "by": "trungydang",
+   "lic": "CC BY 3.0",
+   "licurl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Duong_Dong_khoi,_q1,_tp_Hcm-_Dyt_-_panoramio.jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 786,
+   "c": "#70714c"
+  },
+  "dongkhoi2": {
+   "cap": "Dong Khoi lit up for the season",
+   "by": "trungydang",
+   "lic": "CC BY 3.0",
+   "licurl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Duong_dong_khoi_2013_-_panoramio.jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 1050,
+   "c": "#4f4941"
+  },
+  "postoffice": {
+   "cap": "Inside the Central Post Office",
+   "by": "Steffen Schmitz (more photos)",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_Central_Post_Office,_2020-01_CN-02.jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 1110,
+   "c": "#7a7470"
+  },
+  "postoffice2": {
+   "cap": "Saigon Central Post Office",
+   "by": "Steffen Schmitz (more photos)",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_Central_Post_Office,_2020-01_CN-01.jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 1329,
+   "c": "#9da1a3"
+  },
+  "opera": {
+   "cap": "Saigon Opera House",
+   "by": "Diego Delso",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%C3%93pera,_Ciudad_Ho_Chi_Minh,_Vietnam,_2013-08-14,_DD_02.JPG",
+   "city": "saigon",
+   "w": 1400,
+   "h": 849,
+   "c": "#989188"
+  },
+  "binhtay": {
+   "cap": "Binh Tay Market",
+   "by": "Bgabel",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vn-hcm-cho-binh-tay-27-07-07.JPG",
+   "city": "saigon",
+   "w": 1280,
+   "h": 960,
+   "c": "#8d867c"
+  },
+  "binhtay2": {
+   "cap": "Inside Binh Tay Market",
+   "by": "Giang Đông Du",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Binh_Tay_Market,_interior.jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 1050,
+   "c": "#6b573c"
+  },
+  "binhtay3": {
+   "cap": "Dried goods at Binh Tay",
+   "by": "Jean-Pierre Dalbéra from Paris, France",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_march%C3%A9_de_Binh_Thay_(H%C3%B4_Chi_Minh-Ville)_(6798206655).jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 933,
+   "c": "#968c6e"
+  },
+  "cholon": {
+   "cap": "Lantern shops in Cho Lon",
+   "by": "Ken Marshall",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hai_Thuong_Lan_Ong_Blvd,_Cholon,_HCMC_(1).jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 1050,
+   "c": "#887a77"
+  },
+  "chettiar": {
+   "cap": "The temple tower on Ton That Thiep",
+   "by": "Sarah Baker",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sri_Thendayyuttha_Pani_Hindu_Temple.jpg",
+   "city": "saigon",
+   "w": 1050,
+   "h": 1400,
+   "c": "#857d74"
+  },
+  "suada": {
+   "cap": "Cà phê sữa đá",
+   "by": "Clarin",
+   "lic": "CC BY 2.5",
+   "licurl": "https://creativecommons.org/licenses/by/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Ca_Phe_Sua_Da.jpg",
+   "city": "saigon",
+   "w": 1280,
+   "h": 960,
+   "c": "#76716f"
+  },
+  "streetstall": {
+   "cap": "Breakfast on plastic stools",
+   "by": "William Cho",
+   "lic": "CC BY-SA 2.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SAIGON_(2041927241).jpg",
+   "city": "saigon",
+   "w": 960,
+   "h": 643,
+   "c": "#6c5853"
+  },
+  "snails": {
+   "cap": "Sea snails at a market in Vietnam",
+   "by": "Phương Huy (thảo luận)",
+   "lic": "Public domain",
+   "licurl": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Ngh%C3%AAu_l%E1%BB%A5a_Nha_Trang_(2).jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 1050,
+   "c": "#6c7e71"
+  },
+  "comtam": {
+   "cap": "Cơm tấm",
+   "by": "Christopher Crouzet",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C6%A1m_T%E1%BA%A5m,_Da_Nang,_Vietnam.jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 933,
+   "c": "#9d847f"
+  },
+  "bunbo": {
+   "cap": "Bún bò Huế",
+   "by": "Chainwit.",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:B%C3%BAn_b%C3%B2_Hu%E1%BA%BF_-_Ch%E1%BB%A3_%C4%90%C3%B4ng_Ba_(2024)_-_img_02.jpg",
+   "city": "saigon",
+   "w": 1050,
+   "h": 1400,
+   "c": "#938f62"
+  },
+  "pizza": {
+   "cap": "Margherita pizza",
+   "by": "Valerio Capello at English Wikipedia",
+   "lic": "CC BY-SA 3.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Eq_it-na_pizza-margherita_sep2005_sml.jpg",
+   "city": "saigon",
+   "w": 960,
+   "h": 720,
+   "c": "#b67e59"
+  },
+  "pourover": {
+   "cap": "Pour-over at the bar",
+   "by": "Thomas Martinsen faceline",
+   "lic": "CC0",
+   "licurl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Drip_brewing_(Unsplash).jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 933,
+   "c": "#564848"
+  },
+  "pourover2": {
+   "cap": "Pouring slowly",
+   "by": "Ethiopian coffee house",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%82%A8%E3%83%81%E3%82%AA%E3%83%94%E3%82%A2%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%E3%83%8F%E3%82%A6%E3%82%B9.jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 930,
+   "c": "#7e5f55"
+  },
+  "salad": {
+   "cap": "Vietnamese mango salad with shrimp",
+   "by": "HungryHuy",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vietnamese_mango_salad_with_shrimp.jpg",
+   "city": "saigon",
+   "w": 960,
+   "h": 636,
+   "c": "#7d6e59"
+  },
+  "tsn": {
+   "cap": "Tan Son Nhat Airport",
+   "by": "Lưu Ly",
+   "lic": "CC BY 3.0",
+   "licurl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tan_Son_Nhat_International_Airport.jpg",
+   "city": "saigon",
+   "w": 1280,
+   "h": 853,
+   "c": "#95a5a9"
+  },
+  "eva": {
+   "cap": "EVA Air Boeing 777",
+   "by": "Piemags Aviation",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Boeing_777-300ER_B-16708_of_EVA_Air_landing_at_Los_Angeles_International_Airport,_September_2023.jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 934,
+   "c": "#9baab0"
+  },
+  "mas": {
+   "cap": "Malaysia Airlines 737 at the gate",
+   "by": "Simply Aviation",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:05-MAY-2022_-_MH1148_KUL-PEN_(B737-800_-_9M-MLK)_(01).jpg",
+   "city": "saigon",
+   "w": 1400,
+   "h": 1049,
+   "c": "#929dab"
+  }
+ },
+ "stops": {
+  "vn680": [
+   "vna",
+   "hanoi"
+  ],
+  "fasttrack": [
+   "noibai"
+  ],
+  "arrive": [
+   "nhattan",
+   "nhattan2"
+  ],
+  "lucien": [
+   "hoankiem",
+   "oldq4",
+   "lakenight"
+  ],
+  "r27": [
+   "huc2",
+   "hoankiem",
+   "turtlenight"
+  ],
+  "i1": [
+   "phogastall",
+   "phoga"
+  ],
+  "i2": [
+   "huc",
+   "ngocson",
+   "huc2"
+  ],
+  "i3": [
+   "egg",
+   "egg2"
+  ],
+  "mkt27": [
+   "dongxuan",
+   "omai",
+   "xoi"
+  ],
+  "i4": [
+   "train",
+   "train2"
+  ],
+  "i5": [
+   "buncha",
+   "nem",
+   "buncha2"
+  ],
+  "spa27": [
+   "stjoseph"
+  ],
+  "solo27": [
+   "phin",
+   "tahien",
+   "oldq3"
+  ],
+  "ctour": [
+   "streetgrill",
+   "stjoseph",
+   "tahien"
+  ],
+  "puppet": [
+   "puppet",
+   "puppet2",
+   "puppet3"
+  ],
+  "i7": [
+   "chaca",
+   "chaca2"
+  ],
+  "i8": [
+   "turtlenight",
+   "lakenight",
+   "tahien"
+  ],
+  "r28": [
+   "tranquoc",
+   "tranquocnight"
+  ],
+  "i9": [
+   "banhcuon"
+  ],
+  "i10": [
+   "khuevan",
+   "litgate",
+   "steles",
+   "literature"
+  ],
+  "bt": [
+   "pottery",
+   "battrang"
+  ],
+  "i12": [
+   "phoga",
+   "oldq3"
+  ],
+  "nap28": [
+   "lakenight"
+  ],
+  "solo28": [
+   "lacquer",
+   "shell"
+  ],
+  "i14": [
+   "phin"
+  ],
+  "i15": [
+   "longbien",
+   "longbien2"
+  ],
+  "tamvi": [
+   "tray"
+  ],
+  "shuttle": [
+   "halong"
+  ],
+  "moncheri": [
+   "halong",
+   "cruise",
+   "karst",
+   "kayak",
+   "cave",
+   "kissing"
+  ],
+  "night": [
+   "cruise",
+   "stilts",
+   "floating"
+  ],
+  "checkout": [
+   "fog",
+   "junk",
+   "floating2"
+  ],
+  "car-hph": [
+   "catbi"
+  ],
+  "vj725": [
+   "vietjet"
+  ],
+  "car-hoian": [
+   "dragon",
+   "dragon2"
+  ],
+  "belmarina": [
+   "rivernight",
+   "riverday",
+   "boats"
+  ],
+  "i20": [
+   "shop",
+   "hoiandusk"
+  ],
+  "i21": [
+   "banhmi2",
+   "banhmi"
+  ],
+  "nm30": [
+   "lanterns",
+   "lanterns2",
+   "lanternst"
+  ],
+  "i27": [
+   "lanternboat",
+   "rivernight"
+  ],
+  "r31": [
+   "market",
+   "market2",
+   "vendor"
+  ],
+  "i22": [
+   "banhmi",
+   "banhmi2"
+  ],
+  "cook": [
+   "basket",
+   "basket2",
+   "banhxeo"
+  ],
+  "spa31": [
+   "lanternst"
+  ],
+  "leather": [
+   "leather"
+  ],
+  "i25": [
+   "lanterns",
+   "lanterns2"
+  ],
+  "i26": [
+   "tea",
+   "tea2"
+  ],
+  "tehdar": [
+   "rivernight",
+   "lanternst"
+  ],
+  "rest31": [
+   "riverday"
+  ],
+  "nye": [
+   "cafes",
+   "whiterose",
+   "caolau"
+  ],
+  "cd31": [
+   "fireworks",
+   "fireworks2",
+   "rivernight"
+  ],
+  "i30": [
+   "caolau",
+   "caolau2"
+  ],
+  "i31": [
+   "japbridge",
+   "japnight",
+   "phuckien",
+   "tanky"
+  ],
+  "tail1": [
+   "shop"
+  ],
+  "co1": [
+   "dragon"
+  ],
+  "i34": [
+   "huyenkhong",
+   "marble",
+   "buddha"
+  ],
+  "beman": [
+   "clams",
+   "squid"
+  ],
+  "beach1": [
+   "mykhe",
+   "mykhe2"
+  ],
+  "vj643": [
+   "vietjet2"
+  ],
+  "grand": [
+   "saigon",
+   "dongkhoi",
+   "opera"
+  ],
+  "hoatuc": [
+   "salad",
+   "dongkhoi2"
+  ],
+  "cafeapt": [
+   "cityhall",
+   "nguyenhue",
+   "cityhall2"
+  ],
+  "crawl2": [
+   "snails",
+   "clams"
+  ],
+  "r2": [
+   "suada",
+   "streetstall"
+  ],
+  "huynhhoa": [
+   "banhmi"
+  ],
+  "ws2": [
+   "pourover",
+   "pourover2"
+  ],
+  "binhtay": [
+   "binhtay2",
+   "binhtay3",
+   "binhtay",
+   "cholon"
+  ],
+  "i41": [
+   "chettiar"
+  ],
+  "i43": [
+   "postoffice",
+   "dongkhoi",
+   "postoffice2"
+  ],
+  "pizza4ps": [
+   "pizza"
+  ],
+  "leave": [
+   "tsn"
+  ],
+  "br396": [
+   "eva",
+   "tsn"
+  ],
+  "mh759": [
+   "mas"
+  ]
+ },
+ "dishes": {
+  "pho-ga": "phoga",
+  "bun-cha": "buncha",
+  "cha-ca": "chaca2",
+  "banh-cuon": "banhcuon",
+  "egg": "egg",
+  "nem": "nem",
+  "xoi": "xoi",
+  "omai": "omai",
+  "pho-bo": "phobo",
+  "cha-muc": "chamuc",
+  "cao-lau": "caolau",
+  "white-rose": "whiterose",
+  "banh-mi-ha": "banhmi2",
+  "banh-xeo": "banhxeo",
+  "com-ga": "comga",
+  "mi-quang": "miquang",
+  "squid": "squid",
+  "bm-hh": "banhmi",
+  "oc": "snails",
+  "suada": "suada",
+  "com-tam": "comtam",
+  "bun-bo": "bunbo"
+ },
+ "days": {
+  "2026-12-26": [
+   "nhattan",
+   "hoankiem"
+  ],
+  "2026-12-27": [
+   "huc",
+   "puppet",
+   "train"
+  ],
+  "2026-12-28": [
+   "khuevan",
+   "pottery",
+   "longbien"
+  ],
+  "2026-12-29": [
+   "halong",
+   "karst",
+   "cruise"
+  ],
+  "2026-12-30": [
+   "lanterns",
+   "rivernight",
+   "fog"
+  ],
+  "2026-12-31": [
+   "oldtown",
+   "fireworks",
+   "basket"
+  ],
+  "2027-01-01": [
+   "japbridge",
+   "mykhe",
+   "cityhall"
+  ],
+  "2027-01-02": [
+   "saigon",
+   "binhtay2",
+   "postoffice"
+  ]
+ },
+ "ll": {
+  "lucien": [
+   21.03263,
+   105.85297
+  ],
+  "vn680": [
+   21.21889,
+   105.80446
+  ],
+  "i1": [
+   21.03022,
+   105.8476
+  ],
+  "i2": [
+   21.03073,
+   105.85238
+  ],
+  "r27": [
+   21.02787,
+   105.85229
+  ],
+  "i3": [
+   21.03427,
+   105.8545
+  ],
+  "mkt27": [
+   21.03826,
+   105.84967
+  ],
+  "i4": [
+   21.03403,
+   105.84572
+  ],
+  "i5": [
+   21.04131,
+   105.84723
+  ],
+  "spa27": [
+   21.02953,
+   105.84845
+  ],
+  "solo27": [
+   21.03313,
+   105.84782
+  ],
+  "puppet": [
+   21.0317,
+   105.85345
+  ],
+  "i7": [
+   21.03297,
+   105.84612
+  ],
+  "ctour": [
+   21.02865,
+   105.84886
+  ],
+  "r28": [
+   21.04788,
+   105.83684
+  ],
+  "i9": [
+   21.03549,
+   105.84705
+  ],
+  "i10": [
+   21.02879,
+   105.83595
+  ],
+  "bt": [
+   20.99008,
+   105.91302
+  ],
+  "i12": [
+   21.03186,
+   105.84881
+  ],
+  "solo28": [
+   21.06914,
+   105.81203
+  ],
+  "i14": [
+   21.05145,
+   105.83878
+  ],
+  "i15": [
+   21.03986,
+   105.84998
+  ],
+  "tamvi": [
+   21.02909,
+   105.83951
+  ],
+  "car-hph": [
+   20.8173,
+   106.71946
+  ],
+  "belmarina": [
+   15.87432,
+   108.32205
+  ],
+  "i20": [
+   15.87814,
+   108.33379
+  ],
+  "i21": [
+   15.87848,
+   108.33201
+  ],
+  "nm30": [
+   15.87471,
+   108.32592
+  ],
+  "i27": [
+   15.876,
+   108.32985
+  ],
+  "r31": [
+   15.87682,
+   108.33134
+  ],
+  "i22": [
+   15.88063,
+   108.32791
+  ],
+  "cook": [
+   15.88952,
+   108.36181
+  ],
+  "spa31": [
+   15.87708,
+   108.33442
+  ],
+  "i26": [
+   15.87704,
+   108.32724
+  ],
+  "tehdar": [
+   15.8751,
+   108.32901
+  ],
+  "nye": [
+   15.87662,
+   108.32766
+  ],
+  "cd31": [
+   15.87617,
+   108.32368
+  ],
+  "i30": [
+   15.88127,
+   108.32939
+  ],
+  "i31": [
+   15.87715,
+   108.326
+  ],
+  "i34": [
+   16.00402,
+   108.26277
+  ],
+  "beman": [
+   16.08181,
+   108.24728
+  ],
+  "beach1": [
+   16.07563,
+   108.24688
+  ],
+  "vj643": [
+   16.04258,
+   108.19716
+  ],
+  "grand": [
+   10.77417,
+   106.70538
+  ],
+  "hoatuc": [
+   10.77835,
+   106.70389
+  ],
+  "cafeapt": [
+   10.77406,
+   106.70413
+  ],
+  "crawl2": [
+   10.76086,
+   106.70464
+  ],
+  "huynhhoa": [
+   10.77139,
+   106.69272
+  ],
+  "ws2": [
+   10.77341,
+   106.70554
+  ],
+  "binhtay": [
+   10.7493,
+   106.65073
+  ],
+  "i41": [
+   10.77359,
+   106.70161
+  ],
+  "i43": [
+   10.77568,
+   106.70325
+  ],
+  "br396": [
+   10.81065,
+   106.66478
+  ],
+  "fasttrack": [
+   21.21889,
+   105.80446
+  ],
+  "arrive": [
+   21.03263,
+   105.85297
+  ],
+  "nap28": [
+   21.03263,
+   105.85297
+  ],
+  "shuttle": [
+   21.03263,
+   105.85297
+  ],
+  "vj725": [
+   20.8173,
+   106.71946
+  ],
+  "car-hoian": [
+   15.87432,
+   108.32205
+  ],
+  "rest31": [
+   15.87432,
+   108.32205
+  ],
+  "co1": [
+   15.87432,
+   108.32205
+  ],
+  "tail1": [
+   15.87814,
+   108.33379
+  ],
+  "mh759": [
+   10.81065,
+   106.66478
+  ],
+  "leave": [
+   10.81065,
+   106.66478
+  ],
+  "i8": [
+   21.02787,
+   105.85229
+  ]
+ },
+ "approx": [
+  "i1",
+  "i4",
+  "i9",
+  "i12",
+  "i30",
+  "i27",
+  "solo27",
+  "solo28",
+  "bt",
+  "cook",
+  "spa31",
+  "nm30",
+  "i34",
+  "beach1",
+  "crawl2"
+ ]
+}

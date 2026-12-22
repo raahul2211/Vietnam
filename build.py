@@ -1,20 +1,33 @@
 #!/usr/bin/env python3
-"""Build the public trip site from the private page.
+"""Update the public site's data from the private page's database. Never touches the design.
 
-  python3 build.py --data DIR [--page page.html]
+  python3 build.py --data DIR --page private.html [--run run.json]
 
-DIR holds JSON files saved from the page's database: items/*.json, todo/*.json, meta/*.json.
---page rebuilds index.html too (only needed when the page's design or base plan changes).
-Booking codes, prices paid, seats and trip memories never reach the output; the build
-stops without writing anything if one would.
+DIR    items/*.json, todo/*.json, meta/*.json (meta/todos holds new or reworded to-dos) exported from the private page (never "mem").
+--page the private page's saved HTML. Only read, to learn its booking codes so the check below can catch them.
+--run  what this run found, for the site's Today and Gmail updates screens:
+       {"note": "one line", "ok": true,
+        "log":   [{"kind": "booked|changed|cancelled|waiting|rate|info", "text": "...", "id": "<stop id>"}],
+        "needs": [{"text": "...", "why": "...", "id": "<stop id>", "todo": "<to-do id>", "until": "YYYY-MM-DD"}]}
+       needs replaces the whole "Needs you" list, so always send every need that is still open.
+
+Writes data.json and feed.json. If a booking code, price paid, seat, email address, ID number or
+claude.ai link would end up in either file, it stops and writes nothing.
 """
 import argparse, json, re, sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 ITEM = ["day", "time", "type", "status", "title", "sub", "cancel", "q", "hidden", "who", "opt", "order", "cost", "m"]
+TODO = ["t", "how", "due", "for", "u", "ul", "tel", "tl", "hidden"]
 SEAT = re.compile(r"\s*·\s*(?:Mom's |Raahul's )?seats? \d+[A-K](?:(?:,| and) \d+[A-K])*", re.I)
-SECRET = re.compile(r"\bH-[A-Z0-9]{4,}(?:-[A-Z0-9]+)*\b|\bseats? \d+[A-K]\b|\b\d{3}-\d{3}-\d{3}\b")
+SECRET = [(re.compile(p, f), n) for p, f, n in [
+    (r"\bH-[A-Z0-9]{4,}(?:-[A-Z0-9]+)*\b", 0, "hotel booking code"), (r"\bseats? \d+[A-K]\b", re.I, "seat number"),
+    (r"\b\d{3}-\d{3}-\d{3}\b", 0, "booking number"), (r"claude\.ai", re.I, "claude.ai link"),
+    (r"[\w.+-]+@[\w-]+\.\w+", 0, "email address"), (r"\b(?:booking|confirmation|reservation|order|code|pnr|ref(?:erence)?)\s*(?:no\.?|number|code)?\s*[:#]\s*[A-Z0-9-]{5,}", re.I, "booking code"),
+    (r"\b(?:passport|visa)\s*(?:no\.?|number)?\s*[:#]\s*[A-Z0-9]{6,}", re.I, "ID number"), (r"\b(?:\d[ -]?){13,19}\b", 0, "card number"),
+    (r"\b(?:paid|charged)\s+(?:US)?\$\s?\d", re.I, "price paid")]]
 secrets = set()
 
 
@@ -29,86 +42,79 @@ def load(d, name):
 
 
 def note(v):
-    if isinstance(v, str) and len(v) >= 5 and re.search(r"\d", v) or isinstance(v, str) and re.fullmatch(r"[A-Z]{6}", v):
+    if isinstance(v, str) and (len(v) >= 5 and re.search(r"\d", v) or re.fullmatch(r"[A-Z]{6}", v)):
         secrets.add(v)
+
+
+def money(v):
+    if isinstance(v, (int, float)) and v >= 20:
+        secrets.update({f"${v:,.2f}", f"{v:.2f}"} | ({f"${v:,.0f}"} if v == int(v) else set()))
+
+
+def text(o, keys):
+    return {k: SEAT.sub("", o[k]) if isinstance(o[k], str) else o[k] for k in keys if o.get(k) is not None}
 
 
 def data(d):
     items = {}
     for k, v in load(d, "items").items():
-        note(v.get("code")), note(v.get("alt"))
-        o = {f: v[f] for f in ITEM if v.get(f) is not None}
-        for f, t in o.items():
-            if isinstance(t, str):
-                o[f] = SEAT.sub("", t)
-        items[k] = o
-    meta = load(d, "meta")
+        for f in ("code", "alt"):
+            note(v.get(f))
+        for f in ("paid", "total", "owed"):
+            money(v.get(f))
+        items[k] = text(v, ITEM)
+    meta, todo = load(d, "meta"), load(d, "todo")
     if not items or "sync" not in meta:
-        sys.exit("No items or meta/sync found in " + str(d))
+        sys.exit("Stopped: no items or meta/sync found in " + str(d))
     pick = lambda m, ks: {k: m[k] for k in ks if k in m}
     return {
         "items": items,
-        "todo": {k: v["done"] for k, v in load(d, "todo").items() if isinstance(v.get("done"), bool)},
+        "todo": {k: v["done"] for k, v in todo.items() if isinstance(v.get("done"), bool)},
+        # wording comes only from meta/todos: other people can write to the todo collection
+        "todos": {k: t for k, v in (meta.get("todos") or {}).items() if isinstance(v, dict) and (t := text(v, TODO))},
         "rate": pick(meta.get("rate", {}), ["rate", "src", "at"]),
         "sync": pick(meta["sync"], ["at"]),
     }
 
 
-LOADER = """
-const pull = async () => {
-  try {
-    const j = await (await fetch("data.json", {cache:"no-cache"})).json();
-    extra = j.items || {};
-    let own = {}; try { own = JSON.parse(localStorage.getItem("vn-done") || "{}"); } catch (e) {}
-    Object.assign(done, j.todo || {}, own);
-    if (j.rate && j.rate.rate) { lastMetaRate = j.rate; autoRate(+j.rate.rate, j.rate.src || "Vietcombank", j.rate.at || ""); }
-    if (j.sync && j.sync.at) $("foot").textContent = "Plan last checked " + j.sync.at + ".";
-    all();
-  } catch (e) {}
-};
-pull(); document.addEventListener("visibilitychange", () => { if (!document.hidden) pull(); });
-"""
-
-
-def page(src):
-    for m in re.finditer(r'\b(?:code|alt):"([^"]+)"', src):
-        note(m.group(1))
-
-    def sub(pat, rep, flags=re.S):
-        nonlocal src
-        src, n = re.subn(pat, lambda _: rep, src, flags=flags)
-        if not n:
-            sys.exit("The page changed; this rule no longer matches: " + pat)
-
-    sub(r'<meta name="claude:[^>]*>\n?', "")
-    sub(r"<meta charset=utf8>", '<meta charset="utf-8"><meta name="robots" content="noindex">')
-    sub(r',(?:code|alt):"[^"]*"', "")
-    sub(r",(?:paid|total|owed):[\d.]+", "")
-    sub(SEAT.pattern, "", re.I)
-    sub(r'<section id="wallet".*?</section>\s*', "")
-    sub(r'<a href="#wallet">Wallet</a>', "")
-    sub(r'"mem","wallet","know"', '"mem","know"')
-    sub(r"drawRes\(\); drawWallet\(\); drawMem\(\);", "drawRes(); drawMem();")
-    sub(r"Keep each hotel's number in the Wallet\.", "Each hotel's number is on its stop.")
-    sub(r"</style>", "#gcode{display:none!important}</style>")
-    sub(r"const isGh = [^;]+;", "const isGh = true;")
-    sub(r'if \(isGh\) fetch\("https://open\.er-api[^\n]*\n', "")
-    sub(r"New bookings from Raahul's Gmail are added to the claude\.ai version each morning\.", "")
-    sub(r"\n\(async \(\) => \{\n  try \{\n    if \(!window\.claude.*?\n\}\)\(\);\n", LOADER)
-    return src
+def feed(run):
+    f = ROOT / "feed.json"
+    old = json.loads(f.read_text("utf-8")) if f.exists() else {}
+    vn = datetime.now(timezone.utc) + timedelta(hours=7)
+    clean = lambda o, ks: {k: str(o[k])[:300] for k in ks if o.get(k)}
+    log = [{"at": e.get("at") or vn.strftime("%Y-%m-%d"), **clean(e, ["kind", "text", "id"])} for e in run.get("log", []) if e.get("text")]
+    seen, merged = set(), []
+    for e in log + old.get("log", []):
+        if e["text"] not in seen:
+            seen.add(e["text"])
+            merged.append(e)
+    stamp = vn.strftime("%b ") + str(vn.day) + vn.strftime(", %I:%M").replace(", 0", ", ") + vn.strftime("%p").lower() + " Vietnam"
+    return {
+        "needs": [clean(e, ["text", "why", "id", "todo", "until"]) for e in run.get("needs", []) if e.get("text")],
+        "log": merged[:40],
+        "runs": ([{"at": stamp, "ok": run.get("ok", True) is not False, "note": str(run.get("note") or "Checked")[:200]}] + old.get("runs", []))[:20],
+    }
 
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--data", type=Path, required=True)
 ap.add_argument("--page", type=Path)
+ap.add_argument("--run", type=Path)
 a = ap.parse_args()
-out = {"data.json": json.dumps(data(a.data), ensure_ascii=False, indent=1, sort_keys=True) + "\n"}
 if a.page:
-    out["index.html"] = page(a.page.read_text("utf-8"))
-for name, text in out.items():
-    bad = [s for s in secrets if s in text] + SECRET.findall(text)
+    src = a.page.read_text("utf-8")
+    for m in re.finditer(r'\b(?:code|alt):"([^"]+)"', src):
+        note(m.group(1))
+    for m in re.finditer(r"\b(?:paid|total|owed):([\d.]+)", src):
+        money(float(m.group(1)))
+dump = lambda o: json.dumps(o, ensure_ascii=False, indent=1) + "\n"
+out = {"data.json": json.dumps(data(a.data), ensure_ascii=False, indent=1, sort_keys=True) + "\n"}
+if a.run:
+    out["feed.json"] = dump(feed(json.loads(a.run.read_text("utf-8"))))
+for name, t in out.items():
+    bad = ["a value from the private page"] * sum(s in t for s in secrets) + [n for p, n in SECRET if p.search(t)]
     if bad:
-        sys.exit(f"Stopped: {len(bad)} private value(s) would end up in {name}. Nothing written.")
-for name, text in out.items():
-    (ROOT / name).write_text(text, "utf-8")
+        sys.exit(f"Stopped: {name} would contain private info ({', '.join(sorted(set(bad)))}). Nothing written.")
+for name, t in out.items():
+    (ROOT / name).write_text(t, "utf-8")
 print("Wrote", ", ".join(out), "| private values checked:", len(secrets))
