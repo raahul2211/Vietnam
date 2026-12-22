@@ -155,3 +155,11 @@ input,textarea{font:16px Inter,sans-serif;color:var(--ink);background:rgba(0,0,0
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.sbars .cur i{animation-duration:7s!important}}
 .calm *:not(.sbars i),.calm *::before,.calm *::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
 @media print{.top,.tabs,.bar,.pn,.acts,.memb,.priv{display:none!important}}
+
+/* timed plan: times, how to get to the next stop, extras */
+.st .tm small{display:block;color:var(--ink3);font-size:.78em;margin-top:2px;white-space:nowrap}
+.leg{display:grid;grid-template-columns:78px minmax(0,1fr);gap:14px;color:var(--ink2);font-size:.92em}.leg .li{justify-self:end;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:var(--c);background:color-mix(in srgb,var(--c) 14%,var(--pn))}.leg .li svg{width:17px;height:17px}.leg>div{padding-top:3px}.leg b{color:var(--ink);font-weight:600;margin-right:6px}.leg .tb{margin-left:8px}.leg small{display:block;color:var(--ink3);font-size:.92em}
+.dayb{margin-top:14px;padding:14px 17px;border:1px solid var(--ln);border-radius:18px;background:var(--pn)}.dayb .facts{margin-top:0}.dayb p{margin-top:8px;color:var(--ink2);font-size:.92em}.dayb p b{color:var(--warn);font-weight:600}
+.chip.fx{background:rgba(255,194,74,.16);color:#ffc24a}.lvby{color:#ffc24a!important;font-weight:600}
+.why{display:block;color:var(--warn);font-size:.88em;margin-top:4px}.xtra{margin-top:24px}.xtra summary{cursor:pointer;font-weight:600;min-height:44px}.xtra summary small{display:block;font-weight:400;color:var(--ink3)}.fine{margin-top:18px}
+@media(max-width:620px){.st .tm small{display:inline;margin-left:8px}.leg{grid-template-columns:30px minmax(0,1fr);gap:12px;padding-left:4px}}

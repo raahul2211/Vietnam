@@ -25,7 +25,7 @@ const vn = () => { const d = new Date(nowMs() + 7 * 36e5); return { k: d.toISOSt
 const dayNum = k => Date.parse(k + "T00:00:00Z") / 864e5;
 const inDays = k => dayNum(k) - dayNum(vn().k);
 const nice = k => new Date(k + "T00:00:00Z").toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
-const instant = x => { const m = toMin(x.time); if (m > 1439) return null; return Date.parse(x.day + "T00:00:00Z") + m * 6e4 - (x.id === "vn680" ? 8 : 7) * 36e5; };
+const instant = x => { const m = toMin(x.time); if (m > 1439) return null; return Date.parse(x.day + "T00:00:00Z") + m * 6e4 - (x.id === "vn680" || x.id === "klia" ? 8 : 7) * 36e5; };
 const CITY = { "Hanoi": "hanoi", "Ha Long Bay": "halong", "Hoi An": "hoian", "Da Nang": "hoian", "Saigon": "saigon" };
 
 /* ---------- state ---------- */
@@ -41,11 +41,20 @@ function merge() {
 }
 const TODO = () => [...RES.map(r => Object.assign({}, r, (live.todos || {})[r.id] || {})), ...Object.entries(live.todos || {}).filter(([id, t]) => t.t && !RES.some(r => r.id === id)).map(([id, t]) => ({ id, ...t }))].filter(r => !r.hidden);
 /* which stop each to-do belongs to, so a confirmation email that books the stop also ticks the to-do */
-const LINK = { "r-lucien": "arrive", "r-fasttrack": "fasttrack", "t-car": "car-hph", "t-puppet": "puppet", "t-tamvi": "tamvi", "t-class": "solo28", "r-belcar": "car-hoian", "t-cook": "cook", "t-leather": "leather", "t-tehdar": "tehdar", "t-nye": "nye", "t-dad": "co1", "t-beman": "beman", "r-hoatuc": "hoatuc", "r-4ps": "pizza4ps" };
+const LINK = { "r-lucien": "arrive", "r-fasttrack": "fasttrack", "t-car": "car-hph", "t-puppet": "puppet", "t-tamvi": "tamvi", "r-belcar": "car-hoian", "t-cook": "cook", "t-leather": "leather", "t-tehdar": "tehdar", "t-nye": "nye", "t-dad": "co1", "t-beman": "beman", "r-hoatuc": "hoatuc", "t-yaly": "i20" };
 const isDone = r => own[r.id] !== undefined ? !!own[r.id] : !!((live.todo || {})[r.id] || r.id === "t-bal" || (LINK[r.id] && (items.find(x => x.id === LINK[r.id]) || {}).status === "booked"));
 const stat = x => { if (x.status !== "todo") return x.status; const r = TODO().find(r => LINK[r.id] === x.id); return r && isDone(r) ? "booked" : "todo"; };
 const left = () => TODO().filter(r => !isDone(r));
 const dayItems = k => items.filter(x => x.day === k).sort((a, b) => toMin(a.time) - toMin(b.time));
+/* the timed plan: end = finish, fix = be on time, inc = included, spare = left out of the timing (why),
+   leg = how to get here: mode|minutes|km|leave at|note|from (blank = the stop before) */
+const plan = k => dayItems(k).filter(x => !x.spare);
+const mins = x => { const a = toMin(x.time), b = toMin(x.end); return !x.end || a > 1439 || b > 1439 ? 0 : (b - a + 1440) % 1440; };
+const dur = n => n >= 60 ? `${Math.floor(n / 60)} hr${n % 60 ? ` ${n % 60} min` : ""}` : `${n} min`;
+const LEG = { walk: ["i-walk", "Walk"], grab: ["i-car", "Grab"], car: ["i-car", "Car"], pickup: ["i-bus", "Pickup"], wait: ["i-clock", ""] };
+const legOf = x => { const [m, n, km, lv, note, from] = String(x.leg || "").split("|"); return LEG[m] ? { m, n: +n || 0, km: +km || 0, lv: lv || "", note: note || "", from: from || "" } : null; };
+const dist = km => km < 1 ? Math.round(km * 20) * 50 + " m" : km + " km";
+const legWords = g => [LEG[g.m][1], g.n ? (g.m === "walk" ? "" : "about ") + g.n + " min" : ""].filter(Boolean).join(" ");
 const todayIdx = () => DAYS.findIndex(d => d.k === vn().k);
 const guide = id => Object.assign({}, G[id], (ph.guide || {})[id]);
 const pics = x => ((ph.stops || {})[x.id] || []).filter(k => ph.photos[k]);
@@ -87,7 +96,7 @@ const num = v => parseFloat(String(v).replace(/[^\d.]/g, ""));
 
 /* ---------- shared pieces ---------- */
 const chip = (c, t) => `<span class="chip ${c}">${esc(t)}</span>`;
-const tagsFor = x => { const s = stat(x), o = []; if (s === "booked") o.push(chip("b", "Booked")); if (s === "todo") o.push(chip("td", "To book")); if (x.m === "star") o.push(chip("star", "Michelin star")); else if (x.m === "bib") o.push(chip("bib", "Bib Gourmand")); else if (x.m === "guide") o.push(chip("bib", "Michelin Guide")); if (x.who === "raahul") o.push(chip("so", "Raahul solo")); if (x.who === "mom") o.push(chip("mo", "Mom")); if (x.opt) o.push(chip("op", x.opt)); return o; };
+const tagsFor = x => { const s = stat(x), o = []; if (s === "booked") o.push(chip("b", "Booked")); if (s === "todo") o.push(chip("td", "To book")); if (x.m === "star") o.push(chip("star", "Michelin star")); else if (x.m === "bib") o.push(chip("bib", "Bib Gourmand")); else if (x.m === "guide") o.push(chip("bib", "Michelin Guide")); if (x.who === "raahul") o.push(chip("so", "Raahul solo")); if (x.who === "mom") o.push(chip("mo", "Mom")); if (x.opt) o.push(chip("op", x.opt)); if (x.fix) o.unshift(chip("fx", "Be on time")); if (x.inc) o.push(chip("b", "Included")); return o; };
 const thumb = (x, cls = "th") => { const p = pics(x); return `<span class="${cls}">${p.length ? im(p[0]) : ""}${ic("i-" + (x.type || "sight"))}</span>`; };
 const mini = x => `<button class="mini" type="button" data-goto="${esc(x.id)}">${thumb(x)}<span><small>${esc(x.time)}${x.who === "mom" ? ", Mom" : x.who === "raahul" ? ", Raahul" : ""}</small><b>${esc(x.title)}</b></span>${ic("i-right", "go")}</button>`;
 const dueLabel = r => { if (!r.due) return ["", ""]; const n = inDays(r.due); return n < 0 ? ["Overdue", "hot"] : n === 0 ? ["Today", "hot"] : n === 1 ? ["Tomorrow", "soon"] : ["By " + nice(r.due), n <= 3 ? "soon" : ""]; };
@@ -98,15 +107,15 @@ const head = (eye, h, p = "") => `<div class="sh"><div class="eye">${esc(eye)}</
 function vToday() {
   const n = vn(), ti = todayIdx(), before = inDays(DAYS[0].k) > 0, over = inDays(DAYS[7].k) < 0;
   const hero = before ? ["halong", "lanterns", "huc", "saigon", "train", "japnight"] : over ? ["rivernight", "halong", "hoankiem"] : dayPics(DAYS[ti]);
-  const L = ti >= 0 ? dayItems(DAYS[ti].k) : [], nx = L.find(x => toMin(x.time) > n.m && x.opt !== "Option"), going = [...L].reverse().filter(x => toMin(x.time) <= n.m && n.m - toMin(x.time) < 120 && x.type !== "hotel" && x.opt !== "Option"), cur = going.length ? [going[0], ...(going[0].who ? going.filter(x => x.who && x.who !== going[0].who).slice(0, 1) : [])] : [];
+  const L = ti >= 0 ? plan(DAYS[ti].k) : [], nx = L.find(x => toMin(x.time) > n.m && x.opt !== "Option"), going = [...L].reverse().filter(x => toMin(x.time) <= n.m && n.m - toMin(x.time) < (mins(x) || 120) && (x.end || x.type !== "hotel") && x.opt !== "Option"), cur = going.length ? [going[0], ...(going[0].who ? going.filter(x => x.who && x.who !== going[0].who).slice(0, 1) : [])] : [];
   let hud, cards = "";
   if (before) hud = `<div class="eye">Dec 26 to Jan 2</div><h1>Vietnam<br>with Mom</h1><div class="count" id="count" role="timer" aria-label="Countdown to the flight"></div><p>until VN 680 leaves Kuala Lumpur, Sat Dec 26 at 8:10pm</p>`;
   else if (over) hud = `<div class="eye">Trip complete</div><h1>Cảm ơn,<br>Vietnam</h1><p>Eight days, four cities. Your memories are saved below.</p><div class="row"><a class="btn pri" href="#more/memories">Our memories</a></div>`;
   else { const d = DAYS[ti]; hud = `<div class="eye">Day ${ti + 1} of 8 · ${esc(d.city)}</div><h1>${esc(d.title)}</h1><p>${esc(d.blurb)}</p>`; }
   if (ti >= 0) {
-    const tm = !nx && DAYS[ti + 1] ? dayItems(DAYS[ti + 1].k)[0] : null, x = nx || tm, mins = nx ? toMin(nx.time) - n.m : 0;
+    const tm = !nx && DAYS[ti + 1] ? plan(DAYS[ti + 1].k)[0] : null, x = nx || tm, wait = nx ? toMin(nx.time) - n.m : 0, lg = x && legOf(x);
     if (cur.length) cards += `<section class="now"><span class="k"><i class="dot"></i>Now</span>${cur.map(mini).join("")}</section>`;
-    if (x) { const p = pics(x), g = guide(x.id); cards += `<section class="next">${p.length ? `<div class="nimg">${im(p[0], 1)}</div>` : ""}<div class="nb"><span class="k">${tm ? "Tomorrow, " + esc(DAYS[ti + 1].d) : "Next up"}</span><div class="big">${esc(x.time)}${nx ? `<small>${mins >= 60 ? `in ${Math.floor(mins / 60)}h ${mins % 60}m` : `in ${mins} min`}</small>` : ""}</div><h3>${esc(x.title)}</h3><p>${esc(x.sub || "")}</p>${codes[x.id] ? `<button class="codebig" type="button" data-copy="${esc(codes[x.id])}"><small>Your code</small>${esc(codes[x.id])}</button>` : ""}${g.x ? `<p class="hint">${esc(g.x)}</p>` : ""}<div class="row">${x.q ? `<a class="btn pri" href="${gdir(x.q)}" target="_blank" rel="noopener">Directions</a><button class="btn" type="button" data-grab="${esc(x.q)}">Grab</button>` : ""}<button class="btn" type="button" data-goto="${esc(x.id)}">Details</button></div></div></section>`; }
+    if (x) { const p = pics(x), g = guide(x.id); cards += `<section class="next">${p.length ? `<div class="nimg">${im(p[0], 1)}</div>` : ""}<div class="nb"><span class="k">${tm ? "Tomorrow, " + esc(DAYS[ti + 1].d) : "Next up"}</span><div class="big">${esc(x.time)}${nx ? `<small>in ${dur(wait)}</small>` : ""}</div><h3>${esc(x.title)}</h3>${lg && lg.lv ? `<p class="lvby">Leave at ${esc(lg.lv)}${lg.n ? " · " + esc(legWords(lg)) : ""}</p>` : ""}<p>${esc(x.sub || "")}</p>${codes[x.id] ? `<button class="codebig" type="button" data-copy="${esc(codes[x.id])}"><small>Your code</small>${esc(codes[x.id])}</button>` : ""}${g.x ? `<p class="hint">${esc(g.x)}</p>` : ""}<div class="row">${x.q ? `<a class="btn pri" href="${gdir(x.q)}" target="_blank" rel="noopener">Directions</a><button class="btn" type="button" data-grab="${esc(x.q)}">Grab</button>` : ""}<button class="btn" type="button" data-goto="${esc(x.id)}">Details</button></div></div></section>`; }
     const later = L.filter(z => toMin(z.time) > n.m && z !== nx).slice(0, 6);
     if (later.length) cards += `<section class="pnl"><h3>Later today</h3><div class="minis">${later.map(mini).join("")}</div></section>`;
   }
@@ -130,24 +139,32 @@ const logRow = l => `<li><i class="ld ${esc(l.kind || "")}"></i><div><b>${esc(l.
 const FIL = [["all", "Everything"], ["mom", "Mom's day"], ["raahul", "Raahul's day"], ["booked", "Reservations"], ["food", "Food"], ["coffee", "Coffee"], ["sight", "Sights"]];
 const pass = x => { const f = ui.filter; return f === "all" || (f === "mom" ? x.who !== "raahul" : f === "raahul" ? x.who !== "mom" : f === "booked" ? x.status !== "idea" : x.type === f); };
 function vDays() {
-  const d = DAYS[ui.day], L = dayItems(d.k), w = dayWx(ui.day), ti = todayIdx(), nb = L.filter(x => stat(x) === "booked").length, nt = L.filter(x => stat(x) === "todo").length;
+  const d = DAYS[ui.day], every = dayItems(d.k), L = every.filter(x => !x.spare), extra = every.filter(x => x.spare), w = dayWx(ui.day), ti = todayIdx(), nb = L.filter(x => stat(x) === "booked").length, nt = L.filter(x => stat(x) === "todo").length;
   const stops = [...new Set(L.filter(x => x.q && x.who !== "raahul" && !["flight", "spa"].includes(x.type)).map(x => x.q))].slice(0, 10);
   let route = ""; if (stops.length > 1) { const u = new URL("https://www.google.com/maps/dir/"); u.searchParams.set("api", "1"); u.searchParams.set("origin", stops[0]); u.searchParams.set("destination", stops.at(-1)); if (stops.length > 2) u.searchParams.set("waypoints", stops.slice(1, -1).join("|")); route = u.toString(); }
-  const shown = L.filter(pass), pr = DAYS[ui.day - 1], nxd = DAYS[ui.day + 1];
-  return `<div class="strip in" role="tablist" aria-label="Trip days">${DAYS.map((x, i) => { const A = dayItems(x.k), n = A.filter(z => (mem[z.id] || {}).done).length; return `<button class="dbtn c-${x.cc}" role="tab" aria-selected="${i === ui.day}" data-day="${i}">${i === ti ? "<em>Today</em>" : ""}<small>${x.dow}</small><b>${x.d}</b><span>${esc(x.city)}</span><i style="width:${A.length ? n / A.length * 100 : 0}%"></i></button>`; }).join("")}</div>
+  const shown = L.filter(pass), legs = L.filter(x => x.who !== "raahul").map(legOf).filter(Boolean), walk = legs.filter(g => g.m === "walk").reduce((s, g) => s + g.km, 0), rides = legs.filter(g => g.m === "grab").length + L.filter(x => x.type === "car" && /Grab/.test(x.title)).length, out = legs.find(g => g.lv && (ui.day === 0 || toMin(g.lv) < 720)), fixed = L.filter(x => x.fix), pr = DAYS[ui.day - 1], nxd = DAYS[ui.day + 1];
+  return `<div class="strip in" role="tablist" aria-label="Trip days">${DAYS.map((x, i) => { const A = plan(x.k), n = A.filter(z => (mem[z.id] || {}).done).length; return `<button class="dbtn c-${x.cc}" role="tab" aria-selected="${i === ui.day}" data-day="${i}">${i === ti ? "<em>Today</em>" : ""}<small>${x.dow}</small><b>${x.d}</b><span>${esc(x.city)}</span><i style="width:${A.length ? n / A.length * 100 : 0}%"></i></button>`; }).join("")}</div>
 <div class="in">
 <section class="cover">${gal(dayPics(d), "cg", 1)}<div class="ctx"><div class="eye">${d.dow} ${d.d} · ${esc(d.city)}</div><h2>${esc(d.title)}</h2><p>${esc(d.blurb)}</p>
 <div class="facts"><span><b>${L.length}</b> stops</span><span><b>${nb}</b> booked</span>${nt ? `<span class="wn"><b>${nt}</b> to book</span>` : ""}${w ? `<span>${ic(w.c[0])}<b>${w.hi}</b> ${w.lo}</span><span>Sunset <b>${w.down}</b></span>` : ""}</div>
 <div class="row"><button class="btn pri" type="button" data-play>${ic("i-play")}Play the day</button>${route ? `<a class="btn" href="${esc(route)}" target="_blank" rel="noopener">Full route ↗</a>` : ""}</div></div></section>
+<div class="dayb"><div class="facts">${out ? `<span>Out the door <b>${esc(out.lv)}</b></span>` : ""}${d.back ? `<span>Back <b>${esc(d.back.replace(/^About/, "about"))}</b></span>` : ""}${walk ? `<span>Walking <b>${dist(Math.round(walk * 10) / 10)}</b></span>` : ""}${rides ? `<span>Grab rides <b>${rides}</b></span>` : ""}</div>${fixed.length ? `<p><b>Can't be late:</b> ${fixed.map(x => esc(x.time + " " + x.title)).join(" · ")}</p>` : ""}</div>
 <div class="tip"><b>Know before you go</b>${esc(d.tip)}${w && w.rain ? ` <span>Rain is likely ${w.rain}.</span>` : ""}</div>
 <div class="bar"><div class="seg" role="group" aria-label="View"><button type="button" data-mode="list" aria-pressed="${ui.mode === "list"}">${ic("i-cal")}Plan</button><button type="button" data-mode="map" aria-pressed="${ui.mode === "map"}">${ic("i-pin")}Map</button></div><div class="fil" role="group" aria-label="Show">${FIL.map(f => `<button type="button" aria-pressed="${f[0] === ui.filter}" data-f="${f[0]}">${esc(f[1])}</button>`).join("")}</div></div>
-${ui.mode === "map" ? `<div class="mapw"><div id="map"></div><p class="dim" id="mapn"></p></div>` : `<ol class="tl">${shown.length ? shown.map(card).join("") : `<li class="none">Nothing here for this day. <button class="tb" type="button" data-f="all">Show everything</button></li>`}</ol>`}
+${ui.mode === "map" ? `<div class="mapw"><div id="map"></div><p class="dim" id="mapn"></p></div>` : `<ol class="tl">${shown.length ? shown.map(x => (ui.filter === "all" || ui.filter === "mom" || ui.filter === "raahul" ? legRow(x, L) : "") + card(x)).join("") : `<li class="none">Nothing here for this day. <button class="tb" type="button" data-f="all">Show everything</button></li>`}</ol>${extra.length ? `<details class="xtra" ${extra.some(x => x.id === ui.openId) ? "open" : ""}><summary>Swaps and extras · ${extra.length}<small>Not in the timed plan</small></summary><ol class="tl">${extra.map(card).join("")}</ol></details>` : ""}<p class="dim fine">Times between stops come from OpenStreetMap routes. Grab times are about double the map's, to cover traffic and the wait.</p>`}
 <div class="pn">${pr ? `<button type="button" class="c-${pr.cc}" data-day="${ui.day - 1}" data-top>${ic("i-left")}<span><small>${pr.d}</small><b>${esc(pr.city)}</b></span></button>` : "<span></span>"}${nxd ? `<button type="button" class="c-${nxd.cc} r" data-day="${ui.day + 1}" data-top><span><small>${nxd.d}</small><b>${esc(nxd.city)}</b></span>${ic("i-right")}</button>` : ""}</div>
 </div>`;
 }
+function legRow(x, L) {
+  const g = legOf(x); if (!g) return "";
+  const prev = L.slice(0, L.indexOf(x)).reverse().find(z => z.q && z.who !== "raahul"), from = g.from || (prev && prev.q) || "", solo = x.who === "raahul" && ui.filter !== "raahul";
+  const u = from && x.q && from !== x.q && ["walk", "grab", "car"].includes(g.m) ? `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(from)}&destination=${encodeURIComponent(x.q)}&travelmode=${g.m === "walk" ? "walking" : "driving"}` : "";
+  const say = g.m === "wait" ? (g.n ? `About ${g.n} min` : "") : legWords(g) + (g.km ? " · " + dist(g.km) : "");
+  return `<li class="leg"><span class="li">${ic(LEG[g.m][0])}</span><div>${g.lv && g.m !== "pickup" ? `<b>${solo ? "Raahul: leave" : "Leave"} ${esc(g.lv)}</b> ` : ""}${esc(say)}${u ? ` <a class="tb" href="${esc(u)}" target="_blank" rel="noopener">Directions ↗</a>` : ""}${g.m === "grab" && x.q ? ` <button class="tb" type="button" data-grab="${esc(x.q)}">Grab</button>` : ""}${g.note ? `<small>${esc(g.note)}</small>` : ""}</div></li>`;
+}
 function card(x) {
-  const g = guide(x.id), m = mem[x.id] || {}, open = ui.openId === x.id, n = vn(), past = x.day < n.k || (x.day === n.k && toMin(x.time) < n.m - 120), tags = tagsFor(x), tz = g.l || (g.f && g.f[0]);
-  return `<li class="st ${stat(x)}${open ? " open" : ""}${m.done ? " did" : ""}${past && !m.done ? " past" : ""}" id="s-${esc(x.id)}"><div class="tm"><b>${esc(x.time)}</b></div><article class="card"><button class="hd" type="button" data-o="${esc(x.id)}" aria-expanded="${open}">${thumb(x, "th big")}<span class="tx"><span class="h">${esc(x.title)}${m.love ? ic("i-heart", "lv") : ""}</span><span class="s">${esc(x.sub || "")}</span>${tz && !open ? `<span class="tease">${esc(tz)}</span>` : ""}${tags.length ? `<span class="chips">${tags.join("")}</span>` : ""}</span></button>${open ? body(x) : ""}</article></li>`;
+  const g = guide(x.id), m = mem[x.id] || {}, open = ui.openId === x.id, n = vn(), past = x.day < n.k || (x.day === n.k && toMin(x.time) < n.m - (mins(x) || 120)), tags = tagsFor(x), tz = g.l || (g.f && g.f[0]);
+  return `<li class="st ${stat(x)}${open ? " open" : ""}${m.done ? " did" : ""}${past && !m.done ? " past" : ""}" id="s-${esc(x.id)}"><div class="tm">${x.spare ? "<b>Extra</b>" : `<b>${esc(x.time)}</b>${x.end ? `<small>to ${esc(x.end)}</small><small>${dur(mins(x))}</small>` : ""}`}</div><article class="card"><button class="hd" type="button" data-o="${esc(x.id)}" aria-expanded="${open}">${thumb(x, "th big")}<span class="tx"><span class="h">${esc(x.title)}${m.love ? ic("i-heart", "lv") : ""}</span>${x.spare ? `<span class="why">${esc(x.spare)}</span>` : ""}<span class="s">${esc(x.sub || "")}</span>${tz && !open ? `<span class="tease">${esc(tz)}</span>` : ""}${tags.length ? `<span class="chips">${tags.join("")}</span>` : ""}</span></button>${open ? body(x) : ""}</article></li>`;
 }
 function body(x) {
   const g = guide(x.id), m = mem[x.id] || {}, B = [], r = TODO().find(r => LINK[r.id] === x.id && !isDone(r)), fl = /\b([A-Z]{2}) ?(\d{3,4})\b/.exec(x.sub || "");
@@ -171,13 +188,13 @@ async function drawMap() {
   const el = $("map"); if (!el) return; if (map) { map.remove(); map = null; }
   let L; try { L = await loadLeaflet(); } catch { el.textContent = "The map couldn't load. Try again when you have signal."; return; }
   if ($("map") !== el) return;
-  const d = DAYS[ui.day], pts = dayItems(d.k).filter(pass).filter(x => ph.ll[x.id]), by = new Map(); pts.forEach((x, i) => { const k = ph.ll[x.id].join(); (by.get(k) || by.set(k, []).get(k)).push([x, i + 1]); });
+  const d = DAYS[ui.day], pts = plan(d.k).filter(pass).filter(x => ph.ll[x.id]), by = new Map(); pts.forEach((x, i) => { const k = ph.ll[x.id].join(); (by.get(k) || by.set(k, []).get(k)).push([x, i + 1]); });
   map = L.map(el, { zoomControl: false, attributionControl: true, scrollWheelZoom: false }); L.control.zoom({ position: "bottomright" }).addTo(map);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
   const line = pts.filter(x => x.who !== "raahul").map(x => ph.ll[x.id]); if (line.length > 1) L.polyline(line, { color: "#e03650", weight: 3, opacity: .6, dashArray: "6 8" }).addTo(map);
   for (const [k, xs] of by) { const x = xs[0][0], lab = xs.map(z => z[1]).join("·"); L.marker(k.split(",").map(Number), { title: x.title, alt: x.title, icon: L.divIcon({ className: "", iconSize: [34, 34], html: `<div class="mk1 ${stat(x)}${lab.length > 2 ? " w" : ""}">${lab}</div>` }) }).addTo(map).bindPopup(xs.map(([z]) => `<button type="button" class="pop" data-goto="${esc(z.id)}">${pics(z).length ? im(pics(z)[0]) : ""}<span><small>${esc(z.time)}</small><b>${esc(z.title)}</b></span></button>`).join(""), { closeButton: false, minWidth: 220 }); }
   const all = [...by.keys()].map(k => k.split(",").map(Number)); if (all.length) map.fitBounds(all, { padding: [44, 44], maxZoom: 15 }); else map.setView([16, 107], 5);
-  const miss = dayItems(d.k).filter(pass).length - pts.length, ap = pts.some(x => (ph.approx || []).includes(x.id));
+  const miss = plan(d.k).filter(pass).length - pts.length, ap = pts.some(x => (ph.approx || []).includes(x.id));
   $("mapn").textContent = [pts.length ? `${plural(pts.length, "stop")} in order.` : "No pins for this view.", miss ? `${miss} more without a fixed spot ${miss === 1 ? "is" : "are"} in the plan.` : "", ap ? "A few pins mark the street, not the door. Directions always go to the exact place." : ""].join(" ");
 }
 
@@ -279,7 +296,7 @@ function driver(i) { const h = HOT[i], line = `Làm ơn chở tôi đến ${h.vn
 
 let sI = 0, sL = [], sT = null, sEnd = 0, sLeft = 0;
 const SEC = 7000;
-function storyOpen() { sL = dayItems(DAYS[ui.day].k).filter(x => pics(x).length || guide(x.id).f || x.order); if (!sL.length) return; sI = 0; $("story").className = "ov c-" + DAYS[ui.day].cc; $("story").innerHTML = " "; openOv("story"); storyShow(); }
+function storyOpen() { sL = plan(DAYS[ui.day].k).filter(x => pics(x).length || guide(x.id).f || x.order); if (!sL.length) return; sI = 0; $("story").className = "ov c-" + DAYS[ui.day].cc; $("story").innerHTML = " "; openOv("story"); storyShow(); }
 function storyShow() {
   clearTimeout(sT); const x = sL[sI]; if (!x) { closeOv(); return; }
   const g = guide(x.id), p = pics(x), k = p[0] || dayPics(DAYS[ui.day])[0];
@@ -313,7 +330,7 @@ const icsE = s => String(s || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").re
 function fold(l) { const b = new TextEncoder(), o = []; let c = "", n = 0; for (const ch of l) { const s = b.encode(ch).length; if (n + s > 73) { o.push(c); c = " "; n = 1; } c += ch; n += s; } o.push(c); return o.join("\r\n"); }
 function ics(which) {
   const l = items.filter(x => instant(x) && (which === "*" || (which === "booked" ? x.status !== "idea" : x.id === which))); if (!l.length) { toast("No fixed time for that one"); return; }
-  const ev = x => { const a = instant(x), m = /lands (\d+:\d+[ap]m)/.exec(x.sub || ""); let e = a + (x.type === "hotel" ? 30 : 60) * 6e4; if (m) { const o = x.id === "mh759" ? 8 : 7, z = Date.parse(x.day + "T00:00:00Z") + toMin(m[1]) * 6e4 - o * 36e5; if (z > a) e = z; } return ["BEGIN:VEVENT", `UID:${x.id}-vietnam-2026@raahul2211.github.io`, `DTSTAMP:${icsT(Date.now())}`, `DTSTART:${icsT(a)}`, `DTEND:${icsT(e)}`, `SUMMARY:${icsE((stat(x) === "todo" ? "To book: " : "") + x.title)}`, x.q ? `LOCATION:${icsE(x.q)}` : "", `DESCRIPTION:${icsE([x.sub, x.order ? "Order: " + x.order : ""].filter(Boolean).join("\n"))}`, ...(x.type === "flight" ? ["BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:Flight", "TRIGGER:-PT3H", "END:VALARM"] : []), "END:VEVENT"].filter(Boolean); };
+  const ev = x => { const a = instant(x), m = /lands (\d+:\d+[ap]m)/.exec(x.sub || ""); let e = a + (mins(x) || (x.type === "hotel" ? 30 : 60)) * 6e4; if (m) { const o = x.id === "mh759" ? 8 : 7, z = Date.parse(x.day + "T00:00:00Z") + toMin(m[1]) * 6e4 - o * 36e5; if (z > a) e = z; } return ["BEGIN:VEVENT", `UID:${x.id}-vietnam-2026@raahul2211.github.io`, `DTSTAMP:${icsT(Date.now())}`, `DTSTART:${icsT(a)}`, `DTEND:${icsT(e)}`, `SUMMARY:${icsE((stat(x) === "todo" ? "To book: " : "") + x.title)}`, x.q ? `LOCATION:${icsE(x.q)}` : "", `DESCRIPTION:${icsE([x.sub, x.order ? "Order: " + x.order : ""].filter(Boolean).join("\n"))}`, ...(x.type === "flight" ? ["BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:Flight", "TRIGGER:-PT3H", "END:VALARM"] : []), "END:VEVENT"].filter(Boolean); };
   const t = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Vietnam with Mom//EN", "CALSCALE:GREGORIAN", "X-WR-CALNAME:Vietnam with Mom", ...l.flatMap(ev), "END:VCALENDAR"].map(fold).join("\r\n") + "\r\n";
   const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([t], { type: "text/calendar;charset=utf-8" })); a.download = which === "*" || which === "booked" ? "vietnam-with-mom.ics" : `${which}.ics`; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 2e4); toast(l.length > 1 ? `${l.length} events ready to add` : "Event ready to add");
 }

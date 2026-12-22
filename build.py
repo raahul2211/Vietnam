@@ -19,7 +19,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-ITEM = ["day", "time", "type", "status", "title", "sub", "cancel", "q", "hidden", "who", "opt", "order", "cost", "m"]
+ITEM = ["day", "time", "type", "status", "title", "sub", "cancel", "q", "hidden", "who", "opt", "order", "cost", "m", "end", "leg", "spare", "fix", "inc"]
 TODO = ["t", "how", "due", "for", "u", "ul", "tel", "tl", "hidden"]
 SEAT = re.compile(r"\s*·\s*(?:Mom's |Raahul's )?seats? \d+[A-K](?:(?:,| and) \d+[A-K])*", re.I)
 SECRET = [(re.compile(p, f), n) for p, f, n in [
