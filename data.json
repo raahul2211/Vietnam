@@ -138,7 +138,7 @@
    "type": "hotel"
   },
   "shuttle": {
-   "sub": "Pickup 8:00 to 8:30am, about 2.5 hours to the bay · BestPrice still has La Siesta on file: send them the new hotel, Lucien, 2 Cau Go Alley",
+   "sub": "Pickup 8:00 to 8:30am, about 2.5 hours to the bay · emailed BestPrice the new hotel (Lucien, 2 Cau Go Alley) on Dec 20, waiting for them to confirm",
    "title": "Cruise shuttle picks us up at Lucien"
   },
   "tehdar": {
@@ -152,12 +152,12 @@
   }
  },
  "rate": {
-  "at": "Dec 21",
-  "rate": 26250,
+  "at": "Dec 22",
+  "rate": 26340,
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 21, 7:58am ET"
+  "at": "Dec 21, 8:08pm ET"
  },
  "todo": {
   "t-bal": true,
