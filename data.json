@@ -26,6 +26,9 @@
   "car-hoian": {
    "sub": "Bel Marina's airport car is 380,000 dong one-way (2 people max) · book it 48 hours ahead, by Dec 28 · or Grab"
   },
+  "car-hph": {
+   "sub": "Private 7-seat car through BestPrice · you said yes on Dec 22, waiting for Janet to confirm · about 55 min to lunch, then 20 min to the airport · still to ask: the 2-hour lunch stop"
+  },
   "cd31": {
    "opt": "",
    "q": "An Hoi Sculpture Garden, Hoi An",
@@ -107,7 +110,9 @@
    "title": "Lucien Hanoi Lakeside",
    "type": "hotel"
   },
-  "moncheri": {},
+  "moncheri": {
+   "sub": "Both passports in hand, they check you in with them · Lounge 34, Tuan Chau Marina · boat out to the ship at noon, safety talk, welcome drink · Ocean Suite Balcony · Janet at BestPrice, WhatsApp +84 797 668 678"
+  },
   "mulberry": {
    "hidden": true
   },
@@ -138,7 +143,7 @@
    "type": "hotel"
   },
   "shuttle": {
-   "sub": "Pickup 8:00 to 8:30am, about 2.5 hours to the bay · emailed BestPrice the new hotel (Lucien, 2 Cau Go Alley) on Dec 20, waiting for them to confirm",
+   "sub": "Pickup around 8:00am, about 2.5 hours to the bay · Janet sends the transfer details the night before, Dec 28 · she has the Lucien address, still to say yes to it",
    "title": "Cruise shuttle picks us up at Lucien"
   },
   "tehdar": {
@@ -164,5 +169,24 @@
   "t-bal": true,
   "t-tehdar": false
  },
- "todos": {}
+ "todos": {
+  "r-bpconfirm": {
+   "how": "Cruise fully paid, pickup at Lucien, no beef on board · asked Dec 22, her reply didn't cover them",
+   "t": "Get Janet's yes on three things"
+  },
+  "r-passports": {
+   "how": "Sent on WhatsApp Dec 22, she has them"
+  },
+  "r-visadates": {
+   "due": "2026-12-23",
+   "for": "Dec 29",
+   "how": "She asked on Dec 22 · the dates are on the e-visa letters",
+   "t": "Send Janet both e-visa expiry dates",
+   "tel": "+84 797 668 678",
+   "tl": "Janet on WhatsApp"
+  },
+  "t-car": {
+   "how": "You said yes on Dec 22, waiting for Janet to confirm · ask if it can wait 2 hours at lunch, 51 Lach Tray, and reach the airport by 2:10pm"
+  }
+ }
 }
