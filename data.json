@@ -1,0 +1,166 @@
+{
+ "items": {
+  "arrive": {
+   "sub": "Lucien's airport car (528,000 dong) so we beat the midnight check-in cutoff · ask 48 hours ahead"
+  },
+  "belmarina": {
+   "cancel": "Nonrefundable",
+   "day": "2026-12-30",
+   "q": "Bel Marina Hoi An Resort, Hoi An",
+   "status": "booked",
+   "sub": "127 Nguyen Phuc Tan, An Hoi, on the river · 2 nights · Premier Deluxe River View, balcony · bed type subject to availability, ask for twin · +84 235 393 8888",
+   "time": "6:45pm",
+   "title": "Bel Marina Hoi An Resort",
+   "type": "hotel"
+  },
+  "cafeapt": {
+   "day": "2027-01-01",
+   "order": "Mom: a tea; you: cà phê muối (salt coffee)",
+   "q": "The Cafe Apartment, 42 Nguyen Hue, Ho Chi Minh City",
+   "status": "idea",
+   "sub": "42 Nguyen Hue, a few minutes from the hotel · old apartment block stacked with cafes, best lit up at night · pick one with a balcony over the street · Katinat has branches all over District 1 if you'd rather",
+   "time": "8:45pm",
+   "title": "Nguyen Hue walking street and the Cafe Apartment",
+   "type": "coffee"
+  },
+  "car-hoian": {
+   "sub": "Bel Marina's airport car is 380,000 dong one-way (2 people max) · book it 48 hours ahead, by Dec 28 · or Grab"
+  },
+  "cd31": {
+   "opt": "",
+   "q": "An Hoi Sculpture Garden, Hoi An",
+   "sub": "Countdown stage is at An Hoi Sculpture Garden; fireworks go up over the river at midnight for about 15 min · watch from the An Hoi side, no bridge to cross after · if Mom's done early, the river-view balcony is the fallback · watch for mopeds and pickpockets",
+   "title": "Midnight fireworks from the An Hoi bank"
+  },
+  "co1": {
+   "sub": "Driver meets us at the hotel with bags · book a 4-hour car (Klook from about $30) or ask Bel Marina, ending at the airport",
+   "title": "Check out of Bel Marina, car to Da Nang"
+  },
+  "crawl1": {
+   "hidden": true
+  },
+  "crawl2": {
+   "opt": "If still up",
+   "time": "10:00pm",
+   "title": "Late snack: Ốc Oanh on Vinh Khanh snail street"
+  },
+  "crawl3": {
+   "hidden": true
+  },
+  "emerald": {
+   "cancel": "Free until Dec 26, 11:59pm (Flexible rate only)",
+   "day": "2026-12-30",
+   "hidden": true,
+   "q": "Emerald Hoi An Riverside Resort, Hoi An",
+   "status": "todo",
+   "sub": "127 Ngo Quyen, An Hoi · 2 nights · Twin Deluxe Pool View, ground floor, breakfast · book the Flexible rate, about 6.5M dong with VAT · 4 to 5 min walk to the river, Teh Dar and the countdown stage",
+   "time": "6:45pm",
+   "title": "Emerald Hoi An Riverside Resort",
+   "type": "hotel"
+  },
+  "fasttrack": {
+   "day": "2026-12-26",
+   "q": "Noi Bai International Airport, Hanoi",
+   "status": "todo",
+   "sub": "Book by Dec 23 on Klook (about $15 each, 4.6 from 336 reviews) · staff with a WELCOME TO NỘI BÀI sign walk us to the priority lane · give them VN 680 and message them 48 hours ahead with the order number · have the e-visas printed",
+   "time": "10:30pm",
+   "title": "Fast track through immigration at Noi Bai",
+   "type": "ticket"
+  },
+  "hoatuc": {
+   "cost": "₫₫ on Michelin's scale",
+   "day": "2027-01-01",
+   "order": "Pink pomelo salad with crab and shrimp; skip the bò lá lốt (it's beef)",
+   "q": "Hoa Tuc, 74/7 Hai Ba Trung, Ho Chi Minh City",
+   "status": "todo",
+   "sub": "74/7 Hai Ba Trung, District 1, in a courtyard off the street · short Grab from the hotel · open 11am to 10pm · Jan 1 is a holiday, reserve ahead",
+   "time": "7:15pm",
+   "title": "Dinner at Hoa Túc, Michelin-listed",
+   "type": "food"
+  },
+  "huynhhoa": {
+   "day": "2027-01-02",
+   "order": "The house bánh mì: pâté and cold cuts, all pork",
+   "q": "Banh Mi Huynh Hoa, 26 Le Thi Rieng, Ho Chi Minh City",
+   "status": "idea",
+   "sub": "26 Le Thi Rieng, District 1 · Grab about 10 min · opens 6am, the line moves fast · one is huge, split it",
+   "time": "7:30am",
+   "title": "Bánh mì Huỳnh Hoa",
+   "type": "food"
+  },
+  "i27": {
+   "day": "2026-12-30",
+   "opt": "If up for it",
+   "sub": "Float a candle from the An Hoi bank, steps from the hotel · agree the price first, about 150,000 dong · tonight, not NYE, when the river is packed",
+   "time": "9:45pm"
+  },
+  "lasiesta": {
+   "hidden": true
+  },
+  "lucien": {
+   "cancel": "Free cancel before Dec 23",
+   "day": "2026-12-26",
+   "q": "Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
+   "status": "booked",
+   "sub": "Junior city view, 3 nights · 2 Cau Go Alley, Hoan Kiem · NO check-in after midnight and VN 680 lands 10:30pm: message the hotel and book their airport car (528,000 dong, 3 max) · breakfast extra, about 270,000 dong",
+   "time": "2:00pm",
+   "title": "Lucien Hanoi Lakeside",
+   "type": "hotel"
+  },
+  "moncheri": {},
+  "mulberry": {
+   "hidden": true
+  },
+  "nap28": {
+   "title": "Rest at Lucien"
+  },
+  "nye": {
+   "sub": "Short walk over the bridge into the Old Town · reserve ahead · head back to the An Hoi side by about 11:15pm, before the bridge jams"
+  },
+  "pizza4ps": {
+   "day": "2027-01-02",
+   "opt": "Optional",
+   "order": "Burrata pizza; their house cheese is the point",
+   "q": "Pizza 4P's, District 1, Ho Chi Minh City",
+   "status": "idea",
+   "sub": "Several District 1 branches near the hotel · instead of the Dong Khoi shops · check hours and book, it fills up · leave by 12:15pm for the airport",
+   "time": "11:15am",
+   "title": "Early lunch at Pizza 4P's",
+   "type": "food"
+  },
+  "rest31": {
+   "day": "2026-12-31",
+   "q": "Bel Marina Hoi An Resort, Hoi An",
+   "status": "idea",
+   "sub": "Teh Dar lets out around 7pm and the hotel is on the same island · recharge before dinner and a midnight finish",
+   "time": "7:15pm",
+   "title": "Back to the hotel to rest",
+   "type": "hotel"
+  },
+  "shuttle": {
+   "sub": "Pickup 8:00 to 8:30am, about 2.5 hours to the bay · BestPrice still has La Siesta on file: send them the new hotel, Lucien, 2 Cau Go Alley",
+   "title": "Cruise shuttle picks us up at Lucien"
+  },
+  "tehdar": {
+   "q": "Lune Center for the Performing Arts, 1A Nguyen Phuc Chu, Hoi An",
+   "sub": "Lune Center, 1A Nguyen Phuc Chu, on An Hoi, a short walk from the hotel · 1 hour, seated · confirm the Dec 31 6pm show · luneproduction.com"
+  },
+  "ws2": {
+   "sub": "27 Ngo Duc Ke, upstairs in an old building · a few minutes from the hotel · coffee after the bánh mì",
+   "time": "8:15am",
+   "title": "Coffee at The Workshop"
+  }
+ },
+ "rate": {
+  "at": "Dec 21",
+  "rate": 26250,
+  "src": "Vietcombank"
+ },
+ "sync": {
+  "at": "Dec 21, 7:58am ET"
+ },
+ "todo": {
+  "t-bal": true,
+  "t-tehdar": false
+ }
+}
