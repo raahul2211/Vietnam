@@ -77,6 +77,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 23, 6:26pm Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Rate updated to 26,250."
+  },
+  {
    "at": "Dec 23, 6:21am Vietnam",
    "ok": true,
    "note": "No new trip emails. Free cancellation at Lucien has ended."
