@@ -77,6 +77,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 24, 6:21pm Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Rate unchanged at 26,250."
+  },
+  {
    "at": "Dec 24, 6:21am Vietnam",
    "ok": true,
    "note": "No new trip emails. Rate unchanged at 26,250."
