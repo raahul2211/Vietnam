@@ -158,11 +158,11 @@
  },
  "rate": {
   "at": "Dec 24",
-  "rate": 26250,
+  "rate": 26150,
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 24, 6:21pm Vietnam"
+  "at": "Dec 25, 6:20am Vietnam"
  },
  "todo": {
   "r-passports": true,

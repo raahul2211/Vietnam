@@ -1,6 +1,12 @@
 {
  "needs": [
   {
+   "text": "Check in online for tomorrow's flight to Hanoi",
+   "why": "Vietnam Airlines opens it 24 hours before, so 8:10pm tonight in KL (7:10pm Vietnam). If it won't let one of you, use the airport counter.",
+   "id": "vn680",
+   "until": "2026-12-26"
+  },
+  {
    "text": "Janet needs both e-visa expiry dates",
    "why": "They're on the e-visa letters. Send them on WhatsApp.",
    "id": "moncheri",
@@ -76,6 +82,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 25, 6:22am Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Rate updated to 26,150."
+  },
   {
    "at": "Dec 24, 6:21pm Vietnam",
    "ok": true,
