@@ -157,12 +157,12 @@
   }
  },
  "rate": {
-  "at": "Dec 24",
-  "rate": 26150,
+  "at": "Dec 25",
+  "rate": 26080,
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 25, 6:20am Vietnam"
+  "at": "Dec 25, 6:20pm Vietnam"
  },
  "todo": {
   "r-passports": true,
@@ -187,6 +187,14 @@
   },
   "t-car": {
    "how": "You said yes on Dec 22, waiting for Janet to confirm · ask if it can wait 2 hours at lunch, 51 Lach Tray, and reach the airport by 2:10pm"
+  },
+  "t-visa": {
+   "due": "2026-12-25",
+   "for": "Dec 26",
+   "how": "Immigration wants Raahul's full passport photo page again, bottom two lines included · upload it from the link in their Dec 25 email, then look up Mom's too",
+   "t": "Fix Raahul's e-visa, check Mom's, print both",
+   "u": "https://evisa.gov.vn/e-visa/search",
+   "ul": "evisa.gov.vn"
   }
  }
 }

@@ -1,14 +1,27 @@
 {
  "needs": [
   {
+   "text": "Raahul's e-visa isn't approved yet, upload the passport page again now",
+   "why": "Use the link in immigration's Dec 25 email. Show the whole photo page with the two lines of letters at the bottom. The review only restarts after the upload, so also ask Vietnam Airlines about moving the flight.",
+   "id": "vn680",
+   "todo": "t-visa",
+   "until": "2026-12-26"
+  },
+  {
+   "text": "Check that Mom's e-visa is approved",
+   "why": "Only her Nov 27 payment receipt is in the mail, and that isn't a visa. Look it up at evisa.gov.vn.",
+   "id": "vn680",
+   "until": "2026-12-26"
+  },
+  {
    "text": "Check in online for tomorrow's flight to Hanoi",
-   "why": "Vietnam Airlines opens it 24 hours before, so 8:10pm tonight in KL (7:10pm Vietnam). If it won't let one of you, use the airport counter.",
+   "why": "Vietnam Airlines opens it 24 hours before, so 8:10pm tonight in KL (7:10pm Vietnam). Sort the e-visas first. If it won't let one of you, use the airport counter.",
    "id": "vn680",
    "until": "2026-12-26"
   },
   {
    "text": "Janet needs both e-visa expiry dates",
-   "why": "They're on the e-visa letters. Send them on WhatsApp.",
+   "why": "They're on the e-visa letters. Send them on WhatsApp once both are approved.",
    "id": "moncheri",
    "todo": "r-visadates",
    "until": "2026-12-29"
@@ -29,6 +42,12 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-25",
+   "kind": "waiting",
+   "text": "Immigration sent Raahul's e-visa back: they need the full passport photo page again, bottom two lines included",
+   "id": "vn680"
+  },
   {
    "at": "2026-12-23",
    "kind": "info",
@@ -82,6 +101,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 25, 6:22pm Vietnam",
+   "ok": true,
+   "note": "Raahul's e-visa was sent back for a new passport photo page. Rate updated to 26,080."
+  },
   {
    "at": "Dec 25, 6:22am Vietnam",
    "ok": true,
