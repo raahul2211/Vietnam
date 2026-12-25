@@ -23,6 +23,18 @@
  "log": [
   {
    "at": "2026-12-25",
+   "kind": "info",
+   "text": "Lucien confirmed the late check-in for Dec 26 by phone",
+   "id": "lucien"
+  },
+  {
+   "at": "2026-12-25",
+   "kind": "changed",
+   "text": "Taking a Grab from Noi Bai on Dec 26 instead of the hotel car",
+   "id": "arrive"
+  },
+  {
+   "at": "2026-12-25",
    "kind": "booked",
    "text": "Private car from Tuan Chau harbor to Cat Bi Airport is booked for Dec 30",
    "id": "car-hph"
@@ -98,6 +110,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 25, 9:01pm Vietnam",
+   "ok": true,
+   "note": "Lucien confirmed the late check-in by phone. Taking a Grab from the airport."
+  },
   {
    "at": "Dec 25, 7:39pm Vietnam",
    "ok": true,

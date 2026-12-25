@@ -1,7 +1,9 @@
 {
  "items": {
   "arrive": {
-   "sub": "Lucien's airport car (528,000 dong) so we beat the midnight check-in cutoff · ask 48 hours ahead"
+   "status": "idea",
+   "sub": "Book it in the app once you have your bags and match the plate · ask the driver for the closest spot to 2 Cau Go Alley, streets nearby may be closed to cars",
+   "title": "Grab into the city, about 40 min"
   },
   "belmarina": {
    "cancel": "Nonrefundable",
@@ -106,7 +108,7 @@
    "day": "2026-12-26",
    "q": "Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "status": "booked",
-   "sub": "3 nights, junior city view, breakfast included · 2 Cau Go Alley, Hoan Kiem · landing 10:30pm puts you here right around the midnight cutoff, so get a written yes that they'll check you in late · Cau Go is in the weekend car-free streets, so ask where the car stops · +84 24 3379 6666",
+   "sub": "3 nights, junior city view, breakfast included · 2 Cau Go Alley, Hoan Kiem · late check-in confirmed by phone on Dec 25 · front desk +84 24 3379 6666",
    "time": "11:55pm",
    "title": "Lucien Hanoi Lakeside",
    "type": "hotel"
@@ -163,9 +165,10 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 25, 7:45pm Vietnam"
+  "at": "Dec 25, 9:02pm Vietnam"
  },
  "todo": {
+  "r-lucien": true,
   "r-passports": true,
   "r-visadates": true,
   "t-bal": true,
@@ -179,6 +182,10 @@
   "r-fasttrack": {
    "due": "2026-12-25",
    "how": "Standard, International Arrival, 2 people, VN 680, about $13 · visas are in hand, so book now if Klook still takes tomorrow"
+  },
+  "r-lucien": {
+   "how": "Confirmed by phone on Dec 25 · taking a Grab from the airport",
+   "t": "Lucien: OK for a late check-in"
   },
   "r-passports": {
    "how": "Sent on WhatsApp Dec 22, she has them"
