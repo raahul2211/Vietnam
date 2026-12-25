@@ -7,18 +7,6 @@
    "until": "2026-12-26"
   },
   {
-   "text": "Ask Lucien where the Grab should stop tonight",
-   "why": "No answer yet to your email from 8:53pm on Dec 25, which also asked for twin beds. Quickest is to call +84 24 3379 6666.",
-   "id": "lucien",
-   "until": "2026-12-26"
-  },
-  {
-   "text": "See if the backup rush visa order can be cancelled",
-   "why": "Raahul's official e-visa came through about half an hour after that order started. They expect their result Monday at 9am, so ask before then.",
-   "id": "vn680",
-   "until": "2026-12-28"
-  },
-  {
    "text": "Get the Dec 30 pickup details from Janet",
    "why": "Pickup time, meeting spot, driver's number, and whether the car can stop for lunch. Asked on WhatsApp Dec 25.",
    "id": "car-hph",
@@ -134,6 +122,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 26, 6:31am Vietnam",
+   "ok": true,
+   "note": "Grab drop-off and the rush visa are settled. Added Mom's Malaysia arrival card to the to-dos."
+  },
   {
    "at": "Dec 26, 6:22am Vietnam",
    "ok": true,

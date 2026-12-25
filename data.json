@@ -201,9 +201,17 @@
   "t-car": {
    "how": "Booked through BestPrice on Dec 25"
   },
+  "t-mdac": {
+   "due": "2027-01-01",
+   "for": "Jan 2",
+   "how": "Free, opens 3 days before she lands on Jan 2 · skip it if she has Malaysian permanent residence or a long-term pass",
+   "t": "Mom's Malaysia arrival card (MDAC)",
+   "u": "https://imigresen-online.imi.gov.my/mdac/main",
+   "ul": "MDAC form"
+  },
   "t-prearrival": {
-   "how": "One form went through on Dec 25 at 8:49pm, but the email doesn't say who it covers · if it's only one of you, fill in the other before you land · keep the QR code from the email on your phone",
-   "t": "Pre-arrival form: check it covers both of you"
+   "how": "One form went through on Dec 25 at 8:49pm · if it covers only one of you, fill in the other before you fly · keep both QR codes on your phone",
+   "t": "Pre-arrival form: one QR code each"
   },
   "t-visa": {
    "due": "2026-12-26",
