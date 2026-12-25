@@ -1,41 +1,38 @@
 {
  "needs": [
   {
-   "text": "Confirm Raahul's e-visa on the official site",
-   "why": "Look it up at evisa.gov.vn and make sure it shows as granted, then print both.",
-   "id": "vn680",
-   "todo": "t-visa",
-   "until": "2026-12-26"
-  },
-  {
    "text": "Check in online for tomorrow's flight to Hanoi",
    "why": "It opened at 8:10pm in KL tonight, 24 hours before. If it won't let one of you, use the airport counter with the printed e-visas.",
    "id": "vn680",
    "until": "2026-12-26"
   },
   {
-   "text": "Send Janet both e-visa copies and expiry dates",
-   "why": "She asked on Dec 22, and you have both letters now. WhatsApp is quickest.",
-   "id": "moncheri",
-   "todo": "r-visadates",
-   "until": "2026-12-29"
-  },
-  {
-   "text": "Janet still has to confirm the Dec 30 car",
-   "why": "Ask if it can wait 2 hours at lunch in Hai Phong.",
+   "text": "Get the Dec 30 pickup details from Janet",
+   "why": "Pickup time, meeting spot, driver's number, and whether the car can stop for lunch. Asked on WhatsApp Dec 25.",
    "id": "car-hph",
-   "todo": "t-car",
    "until": "2026-12-30"
   },
   {
    "text": "Janet hasn't said yes to three things yet",
-   "why": "Cruise fully paid, pickup at Lucien, no beef on board. No email reply since you wrote on Dec 21, so ask on WhatsApp.",
+   "why": "Cruise fully paid, pickup at Lucien, no beef on board. Asked again on WhatsApp Dec 25.",
    "id": "shuttle",
    "todo": "r-bpconfirm",
    "until": "2026-12-29"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-25",
+   "kind": "booked",
+   "text": "Private car from Tuan Chau harbor to Cat Bi Airport is booked for Dec 30",
+   "id": "car-hph"
+  },
+  {
+   "at": "2026-12-25",
+   "kind": "info",
+   "text": "Immigration emailed that Raahul's e-visa has been processed",
+   "id": "vn680"
+  },
   {
    "at": "2026-12-25",
    "kind": "info",
@@ -101,6 +98,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 25, 7:39pm Vietnam",
+   "ok": true,
+   "note": "Dec 30 car to Cat Bi Airport is booked. Both e-visas are through."
+  },
   {
    "at": "Dec 25, 7:17pm Vietnam",
    "ok": true,

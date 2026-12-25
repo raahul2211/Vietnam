@@ -27,7 +27,8 @@
    "sub": "Bel Marina's airport car is 380,000 dong one-way (2 people max) · book it 48 hours ahead, by Dec 28 · or Grab"
   },
   "car-hph": {
-   "sub": "Private 7-seat car through BestPrice · you said yes on Dec 22, waiting for Janet to confirm · about 55 min to lunch, then 20 min to the airport · still to ask: the 2-hour lunch stop"
+   "status": "booked",
+   "sub": "Private 7-seat car through BestPrice, Tuan Chau harbor to Cat Bi Airport · Janet still has to send the pickup time, meeting spot and driver's number · lunch stop asked for, not agreed yet"
   },
   "cd31": {
    "opt": "",
@@ -162,16 +163,17 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 25, 7:20pm Vietnam"
+  "at": "Dec 25, 7:45pm Vietnam"
  },
  "todo": {
   "r-passports": true,
+  "r-visadates": true,
   "t-bal": true,
   "t-tehdar": false
  },
  "todos": {
   "r-bpconfirm": {
-   "how": "Cruise fully paid, pickup at Lucien, no beef on board · asked Dec 22, her reply didn't cover them",
+   "how": "Cruise fully paid, pickup at Lucien, no beef on board · asked again on WhatsApp Dec 25",
    "t": "Get Janet's yes on three things"
   },
   "r-fasttrack": {
@@ -190,12 +192,12 @@
    "tl": "Janet on WhatsApp"
   },
   "t-car": {
-   "how": "You said yes on Dec 22, waiting for Janet to confirm · ask if it can wait 2 hours at lunch, 51 Lach Tray, and reach the airport by 2:10pm"
+   "how": "Booked through BestPrice on Dec 25"
   },
   "t-visa": {
    "due": "2026-12-26",
    "for": "Dec 26",
-   "how": "Both letters are in hand, good for entry from Dec 26 · first look Raahul's up on the official site and make sure it shows as granted · two copies each, in the carry-on",
+   "how": "Both are through · open Raahul's from the link in immigration's 7:18pm email on Dec 25 and print that copy · two copies each, in the carry-on",
    "t": "Print both e-visas",
    "u": "https://evisa.gov.vn/e-visa/search",
    "ul": "evisa.gov.vn"
