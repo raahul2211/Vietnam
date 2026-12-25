@@ -162,7 +162,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 25, 6:20pm Vietnam"
+  "at": "Dec 25, 7:20pm Vietnam"
  },
  "todo": {
   "r-passports": true,
@@ -174,13 +174,17 @@
    "how": "Cruise fully paid, pickup at Lucien, no beef on board · asked Dec 22, her reply didn't cover them",
    "t": "Get Janet's yes on three things"
   },
+  "r-fasttrack": {
+   "due": "2026-12-25",
+   "how": "Standard, International Arrival, 2 people, VN 680, about $13 · visas are in hand, so book now if Klook still takes tomorrow"
+  },
   "r-passports": {
    "how": "Sent on WhatsApp Dec 22, she has them"
   },
   "r-visadates": {
-   "due": "2026-12-23",
+   "due": "2026-12-26",
    "for": "Dec 29",
-   "how": "She asked on Dec 22 · the dates are on the e-visa letters",
+   "how": "Both letters are in hand now, the expiry date is on each one · send her copies too",
    "t": "Send Janet both e-visa expiry dates",
    "tel": "+84 797 668 678",
    "tl": "Janet on WhatsApp"
@@ -189,10 +193,10 @@
    "how": "You said yes on Dec 22, waiting for Janet to confirm · ask if it can wait 2 hours at lunch, 51 Lach Tray, and reach the airport by 2:10pm"
   },
   "t-visa": {
-   "due": "2026-12-25",
+   "due": "2026-12-26",
    "for": "Dec 26",
-   "how": "Immigration wants Raahul's full passport photo page again, bottom two lines included · upload it from the link in their Dec 25 email, then look up Mom's too",
-   "t": "Fix Raahul's e-visa, check Mom's, print both",
+   "how": "Both letters are in hand, good for entry from Dec 26 · first look Raahul's up on the official site and make sure it shows as granted · two copies each, in the carry-on",
+   "t": "Print both e-visas",
    "u": "https://evisa.gov.vn/e-visa/search",
    "ul": "evisa.gov.vn"
   }
