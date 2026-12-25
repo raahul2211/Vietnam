@@ -160,12 +160,12 @@
   }
  },
  "rate": {
-  "at": "Dec 25",
-  "rate": 26080,
+  "at": "Dec 26",
+  "rate": 26100,
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 25, 9:02pm Vietnam"
+  "at": "Dec 26, 6:26am Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -181,7 +181,7 @@
   },
   "r-fasttrack": {
    "due": "2026-12-25",
-   "how": "Standard, International Arrival, 2 people, VN 680, about $13 · visas are in hand, so book now if Klook still takes tomorrow"
+   "how": "Standard, International Arrival, 2 people, VN 680, about $13 · for tonight, so book now if Klook still takes it"
   },
   "r-lucien": {
    "how": "Confirmed by phone on Dec 25 · taking a Grab from the airport",
@@ -200,6 +200,10 @@
   },
   "t-car": {
    "how": "Booked through BestPrice on Dec 25"
+  },
+  "t-prearrival": {
+   "how": "One form went through on Dec 25 at 8:49pm, but the email doesn't say who it covers · if it's only one of you, fill in the other before you land · keep the QR code from the email on your phone",
+   "t": "Pre-arrival form: check it covers both of you"
   },
   "t-visa": {
    "due": "2026-12-26",

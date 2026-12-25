@@ -1,10 +1,22 @@
 {
  "needs": [
   {
-   "text": "Check in online for tomorrow's flight to Hanoi",
-   "why": "It opened at 8:10pm in KL tonight, 24 hours before. If it won't let one of you, use the airport counter with the printed e-visas.",
+   "text": "Check in online for tonight's flight to Hanoi",
+   "why": "No check-in email has come through. It opened at 8:10pm in KL last night. If it won't let one of you, use the airport counter with the printed e-visas.",
    "id": "vn680",
    "until": "2026-12-26"
+  },
+  {
+   "text": "Ask Lucien where the Grab should stop tonight",
+   "why": "No answer yet to your email from 8:53pm on Dec 25, which also asked for twin beds. Quickest is to call +84 24 3379 6666.",
+   "id": "lucien",
+   "until": "2026-12-26"
+  },
+  {
+   "text": "See if the backup rush visa order can be cancelled",
+   "why": "Raahul's official e-visa came through about half an hour after that order started. They expect their result Monday at 9am, so ask before then.",
+   "id": "vn680",
+   "until": "2026-12-28"
   },
   {
    "text": "Get the Dec 30 pickup details from Janet",
@@ -21,6 +33,18 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-26",
+   "kind": "info",
+   "text": "A pre-arrival form for Vietnam went through, the email doesn't say who it covers",
+   "id": "vn680"
+  },
+  {
+   "at": "2026-12-26",
+   "kind": "waiting",
+   "text": "You emailed Lucien about twin beds and where the Grab should drop you off",
+   "id": "lucien"
+  },
   {
    "at": "2026-12-25",
    "kind": "info",
@@ -110,6 +134,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 26, 6:22am Vietnam",
+   "ok": true,
+   "note": "One pre-arrival form is in. No word yet from Lucien or Janet by email. Rate updated to 26,100."
+  },
   {
    "at": "Dec 25, 9:01pm Vietnam",
    "ok": true,
