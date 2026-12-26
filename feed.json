@@ -11,6 +11,12 @@
   {
    "at": "2026-12-26",
    "kind": "booked",
+   "text": "Water puppets booked for Dec 27 at 5:20pm, waiting for the voucher",
+   "id": "puppet"
+  },
+  {
+   "at": "2026-12-26",
+   "kind": "booked",
    "text": "Teh Dar booked for Dec 31 at 6:00pm",
    "id": "tehdar"
   },
@@ -182,6 +188,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 26, 4:32pm Vietnam",
+   "ok": true,
+   "note": "Water puppets are booked for tomorrow at 5:20pm."
+  },
+  {
    "at": "Dec 26, 4:23pm Vietnam",
    "ok": true,
    "note": "Teh Dar is booked for New Year's Eve at 6pm."
@@ -275,11 +286,6 @@
    "at": "Dec 22, 12:14pm Vietnam",
    "ok": true,
    "note": "Added Janet's WhatsApp reply about the cruise."
-  },
-  {
-   "at": "Dec 22, 8:08am Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Rate updated."
   }
  ]
 }

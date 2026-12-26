@@ -211,6 +211,11 @@
    "title": "Early lunch at Pizza 4P's",
    "type": "food"
   },
+  "puppet": {
+   "cancel": "No refund",
+   "status": "booked",
+   "sub": "Booked on Pelago for 2, rows 6 to 10, waiting for the voucher · collect the paper tickets at 31 Lo Su 30 min before, or at the theatre 15 min before · about 50 min"
+  },
   "r27": {
    "end": "8:50am",
    "leg": "walk|5|0.35|8:00am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
@@ -251,7 +256,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 26, 4:25pm Vietnam"
+  "at": "Dec 26, 4:35pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
