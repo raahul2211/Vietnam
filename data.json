@@ -172,6 +172,20 @@
    "title": "Lucien Hanoi Lakeside",
    "type": "hotel"
   },
+  "luklak": {
+   "day": "2026-12-28",
+   "end": "8:45pm",
+   "fix": 1,
+   "leg": "grab|15||6:45pm||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
+   "m": "bib",
+   "order": "Grilled Sapa pork belly with mắc mật leaves, plus a few dishes to share. Say no beef",
+   "q": "Luk Lak, 4A Le Thanh Tong, Hanoi",
+   "status": "booked",
+   "sub": "4A Le Thanh Tong · table for 2, booked by Luna at Lucien · listed closing time is 9:30pm",
+   "time": "7:00pm",
+   "title": "Dinner at Luk Lak, Michelin Bib Gourmand",
+   "type": "food"
+  },
   "lun30": {
    "end": "1:45pm",
    "sub": "Hai Phong's crab noodle soup, 51 Lach Tray, open 7am to 10pm · about 80 min, the driver waits · back in the car by 1:45pm for the airport",
@@ -200,6 +214,9 @@
   "nye": {
    "status": "booked",
    "sub": "Table for 2 confirmed at the original, 106 Nguyen Thai Hoc · over the bridge into the Old Town · leave by 10:50 to beat the midnight crowd on the bridge"
+  },
+  "pack28": {
+   "end": "6:45pm"
   },
   "pizza4ps": {
    "day": "2027-01-02",
@@ -246,6 +263,9 @@
    "title": "Massages for both of you at Omamori",
    "who": ""
   },
+  "tamvi": {
+   "hidden": true
+  },
   "tehdar": {
    "q": "Lune Center for the Performing Arts, 1A Nguyen Phuc Chu, Hoi An",
    "status": "booked",
@@ -268,7 +288,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 26, 6:26pm Vietnam"
+  "at": "Dec 26, 7:05pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -345,6 +365,7 @@
    "t": "Mom's massage in Hoi An"
   },
   "t-tamvi": {
+   "hidden": true,
    "how": "Asked Luna at Lucien to book it on Dec 26 · 7:30pm, or anything from 5:00 to 8:30pm, no beef · waiting to hear"
   },
   "t-visa": {

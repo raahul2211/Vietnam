@@ -6,16 +6,15 @@
    "id": "fasttrack",
    "todo": "r-fasttrack",
    "until": "2026-12-26"
-  },
-  {
-   "text": "Hear back from Luna about Tầm Vị",
-   "why": "She was asked to book Dec 28 at 7:30pm. If it's full, pick another dinner.",
-   "id": "tamvi",
-   "todo": "t-tamvi",
-   "until": "2026-12-28"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-26",
+   "kind": "booked",
+   "text": "Luna at Lucien booked Luk Lak for Dec 28 at 7:00pm. Tầm Vị is full until Jan 1",
+   "id": "luklak"
+  },
   {
    "at": "2026-12-26",
    "kind": "info",
@@ -220,6 +219,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 26, 7:00pm Vietnam",
+   "ok": true,
+   "note": "Monday dinner is now Luk Lak at 7:00pm. Tầm Vị was full."
+  },
+  {
    "at": "Dec 26, 6:22pm Vietnam",
    "ok": true,
    "note": "No new trip emails. Added the fast track operator's WhatsApp number from the voucher."
@@ -313,11 +317,6 @@
    "at": "Dec 24, 6:21am Vietnam",
    "ok": true,
    "note": "No new trip emails. Rate unchanged at 26,250."
-  },
-  {
-   "at": "Dec 23, 6:26pm Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Rate updated to 26,250."
   }
  ]
 }
