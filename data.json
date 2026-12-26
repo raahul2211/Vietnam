@@ -31,6 +31,12 @@
    "time": "7:30am",
    "title": "Breakfast at Lucien"
   },
+  "bk31": {
+   "end": "7:55am",
+   "sub": "6:30 to 10am · keep it light, you'll cook and eat a full lunch",
+   "time": "7:15am",
+   "title": "Breakfast at Bel Marina"
+  },
   "cafeapt": {
    "day": "2027-01-01",
    "order": "Mom: a tea; you: cà phê muối (salt coffee)",
@@ -63,6 +69,16 @@
    "status": "idea",
    "sub": "Bags packed before breakfast, hotel checkout is noon · schedule the Grab the night before, it's a public holiday · bags come with you to lunch",
    "title": "Check out of Bel Marina, Grab to Da Nang"
+  },
+  "cook": {
+   "cancel": "Free until 24 hours before",
+   "end": "1:00pm",
+   "leg": "grab|15||8:00am|Be there 10 min early|Bel Marina Hoi An Resort, Hoi An",
+   "order": "The menu is chicken pho, spring rolls, fish, papaya salad and rice pancake; remind them no beef",
+   "status": "booked",
+   "sub": "Booked on Klook for 2 · meet at 120 Ly Thuong Kiet by 8:20am, the hotel is outside their free pickup area · they message the evening before, 8 to 9pm, to confirm · market, basket boat, then cook and eat lunch",
+   "time": "8:30am",
+   "title": "Market, basket boat and cooking class"
   },
   "crawl1": {
    "hidden": true
@@ -161,6 +177,12 @@
    "sub": "Hai Phong's crab noodle soup, 51 Lach Tray, open 7am to 10pm · about 80 min, the driver waits · back in the car by 1:45pm for the airport",
    "time": "12:25pm"
   },
+  "mid31": {
+   "end": "2:30pm",
+   "leg": "grab|15||1:05pm||120 Ly Thuong Kiet, Hoi An",
+   "sub": "The class drops you back at the meeting point, then a short Grab · it's a long night ahead",
+   "time": "1:20pm"
+  },
   "mkt27": {
    "end": "12:00pm",
    "leg": "grab|10|1|11:16am|About a 12 min walk otherwise, so ride|",
@@ -228,7 +250,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 26, 4:15pm Vietnam"
+  "at": "Dec 26, 4:20pm Vietnam"
  },
  "todo": {
   "r-lucien": true,

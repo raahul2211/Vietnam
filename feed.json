@@ -10,6 +10,12 @@
  "log": [
   {
    "at": "2026-12-26",
+   "kind": "booked",
+   "text": "Market, basket boat and cooking class booked for Dec 31 at 8:30am",
+   "id": "cook"
+  },
+  {
+   "at": "2026-12-26",
    "kind": "changed",
    "text": "Grab instead of booked cars on Dec 30 and Jan 1",
    "id": "co1"
@@ -169,6 +175,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 26, 4:17pm Vietnam",
+   "ok": true,
+   "note": "The Dec 31 cooking class is booked for 8:30am, so breakfast that day is at 7:15am."
+  },
   {
    "at": "Dec 26, 4:07pm Vietnam",
    "ok": true,
