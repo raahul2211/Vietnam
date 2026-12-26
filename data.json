@@ -20,6 +20,9 @@
    "title": "Bel Marina Hoi An Resort",
    "type": "hotel"
   },
+  "binhtay": {
+   "hidden": true
+  },
   "bk27": {
    "end": "10:00am",
    "sub": "Buffet, 6:30 to 10am · a slow start after the late landing",
@@ -153,6 +156,11 @@
    "leg": "walk|8||10:25am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "time": "10:35am"
   },
+  "i41": {
+   "end": "9:20am",
+   "leg": "grab|10||8:50am||Hotel Grand Saigon, 8 Dong Khoi, Ho Chi Minh City",
+   "time": "9:00am"
+  },
   "i5": {
    "end": "12:45pm"
   },
@@ -272,6 +280,18 @@
    "title": "Massages for both of you at Omamori",
    "who": ""
   },
+  "taka": {
+   "day": "2027-01-02",
+   "end": "10:30am",
+   "leg": "walk|5||9:20am||66 Ton That Thiep, District 1, Ho Chi Minh City",
+   "order": "Boxed sweets and gifts from the food hall to take home",
+   "q": "Takashimaya, Saigon Centre, 65 Le Loi, Ho Chi Minh City",
+   "status": "idea",
+   "sub": "Saigon Centre, 65 Le Loi · fixed prices, no haggling · opens 9:30 or 10:00am, sources differ, so check the night before",
+   "time": "9:30am",
+   "title": "Takashimaya department store",
+   "type": "shop"
+  },
   "tamvi": {
    "hidden": true
   },
@@ -286,6 +306,7 @@
    "time": "8:45pm"
   },
   "ws2": {
+   "leg": "walk|12||10:32am|Or a short Grab with shopping bags|Takashimaya, Saigon Centre, 65 Le Loi, Ho Chi Minh City",
    "sub": "27 Ngo Duc Ke, upstairs in an old building · coffee and a bite before the airport",
    "time": "10:45am",
    "title": "Coffee at The Workshop"
@@ -297,7 +318,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 27, 12:55am Vietnam"
+  "at": "Dec 27, 1:00am Vietnam"
  },
  "todo": {
   "r-lucien": true,

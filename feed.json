@@ -4,6 +4,12 @@
   {
    "at": "2026-12-27",
    "kind": "changed",
+   "text": "Takashimaya, with fixed prices, replaces Binh Tay Market on Jan 2",
+   "id": "taka"
+  },
+  {
+   "at": "2026-12-27",
+   "kind": "changed",
    "text": "Sunday now starts at 10:25am with egg coffee, and the lake and temple move to 3:00pm after the massages",
    "id": "i2"
   },
@@ -217,6 +223,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 27, 12:56am Vietnam",
+   "ok": true,
+   "note": "Saturday in Saigon now has Takashimaya instead of Binh Tay Market."
+  },
+  {
    "at": "Dec 27, 12:49am Vietnam",
    "ok": true,
    "note": "You've landed. Sunday starts slower: breakfast, then leave at 10:25am."
@@ -310,11 +321,6 @@
    "at": "Dec 25, 6:22am Vietnam",
    "ok": true,
    "note": "No new trip emails. Rate updated to 26,150."
-  },
-  {
-   "at": "Dec 24, 6:21pm Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Rate unchanged at 26,250."
   }
  ]
 }
