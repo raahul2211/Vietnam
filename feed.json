@@ -5,9 +5,27 @@
    "why": "They have your details on WhatsApp. Ask them to print both e-visas too.",
    "id": "fasttrack",
    "until": "2026-12-26"
+  },
+  {
+   "text": "Tell Morning Glory which restaurant",
+   "why": "They asked on WhatsApp. Say the original, 106 Nguyen Thai Hoc.",
+   "id": "nye",
+   "until": "2026-12-27"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-26",
+   "kind": "booked",
+   "text": "Omamori confirmed two 90-minute massages for Dec 27 at 1:15pm",
+   "id": "spa27"
+  },
+  {
+   "at": "2026-12-26",
+   "kind": "booked",
+   "text": "Water puppet voucher arrived for Dec 27 at 5:20pm",
+   "id": "puppet"
+  },
   {
    "at": "2026-12-26",
    "kind": "booked",
@@ -188,6 +206,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 26, 4:43pm Vietnam",
+   "ok": true,
+   "note": "Massages for both of you are booked for tomorrow at 1:15pm, and the puppet voucher is in."
+  },
+  {
    "at": "Dec 26, 4:32pm Vietnam",
    "ok": true,
    "note": "Water puppets are booked for tomorrow at 5:20pm."
@@ -281,11 +304,6 @@
    "at": "Dec 22, 6:22pm Vietnam",
    "ok": true,
    "note": "No new trip emails. Rate unchanged."
-  },
-  {
-   "at": "Dec 22, 12:14pm Vietnam",
-   "ok": true,
-   "note": "Added Janet's WhatsApp reply about the cruise."
   }
  ]
 }

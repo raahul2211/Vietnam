@@ -214,7 +214,7 @@
   "puppet": {
    "cancel": "No refund",
    "status": "booked",
-   "sub": "Booked on Pelago for 2, rows 6 to 10, waiting for the voucher · collect the paper tickets at 31 Lo Su 30 min before, or at the theatre 15 min before · about 50 min"
+   "sub": "Booked for 2, rows 7 to 11 · the voucher isn't the ticket: swap it at 31 Lo Su by 4:50pm, or message the operator and be at the theatre by 5:05pm · about 50 min"
   },
   "r27": {
    "end": "8:50am",
@@ -233,6 +233,17 @@
   "shuttle": {
    "sub": "Pickup around 8:00am at Lucien, confirmed by Janet · about 2.5 hours to the bay · she sends the transfer details before you leave",
    "title": "Cruise shuttle picks us up at Lucien"
+  },
+  "solo27": {
+   "spare": "You're getting a massage too now. Swap in one coffee during the 3:00 to 5:00pm rest if you like"
+  },
+  "spa27": {
+   "fix": 1,
+   "order": "Raahul: Deep Tissue, firm · Mom: Swedish, soft and gentle",
+   "status": "booked",
+   "sub": "48 Ngo Huyen, near St. Joseph's · 90 minutes each, separate rooms requested · cash or card, no tipping",
+   "title": "Massages for both of you at Omamori",
+   "who": ""
   },
   "tehdar": {
    "q": "Lune Center for the Performing Arts, 1A Nguyen Phuc Chu, Hoi An",
@@ -256,7 +267,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 26, 4:35pm Vietnam"
+  "at": "Dec 26, 4:55pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -311,7 +322,7 @@
    "ul": "MDAC form"
   },
   "t-nye": {
-   "how": "WhatsApp or call to reserve, say 2 people, 9:00pm, no beef",
+   "how": "They replied on Dec 26 asking which restaurant · say the original, 106 Nguyen Thai Hoc, 2 people, 9:00pm, no beef",
    "tel": "+84 914 044 034",
    "tl": "Morning Glory on WhatsApp"
   },
@@ -323,6 +334,12 @@
    "how": "Deluxe seats, rows 6 to 10 · choose the 17:20 show · no refund this close to the date",
    "u": "https://www.pelago.com/en-NZ/activity/p027zndd0-thang-long-water-puppet-show-ticket-VN/",
    "ul": "Pelago"
+  },
+  "t-spa": {
+   "due": "2026-12-30",
+   "for": "Dec 31",
+   "how": "Omamori is booked for Dec 27 · still to book: Five Senses, Dec 31 at 2:45pm, 90 min",
+   "t": "Mom's massage in Hoi An"
   },
   "t-visa": {
    "due": "2026-12-26",
