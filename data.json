@@ -23,6 +23,12 @@
   "binhtay": {
    "hidden": true
   },
+  "bk02": {
+   "inc": 0,
+   "q": "JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
+   "sub": "Buffet, listed until 10:30am · not included, about 556,000 dong each · or swap for a bánh mì at Huỳnh Hoa",
+   "title": "Breakfast at JW Marriott"
+  },
   "bk27": {
    "end": "10:00am",
    "sub": "Buffet, 6:30 to 10am · a slow start after the late landing",
@@ -42,10 +48,11 @@
   },
   "cafeapt": {
    "day": "2027-01-01",
+   "leg": "walk|9|0.65|9:00pm|After, it's about 15 min on foot to the hotel, or a short Grab|",
    "order": "Mom: a tea; you: cà phê muối (salt coffee)",
    "q": "The Cafe Apartment, 42 Nguyen Hue, Ho Chi Minh City",
    "status": "idea",
-   "sub": "42 Nguyen Hue, a few minutes from the hotel · old apartment block stacked with cafes, best lit up at night · pick one with a balcony over the street · Katinat has branches all over District 1 if you'd rather",
+   "sub": "42 Nguyen Hue, about 15 min on foot from the hotel · old apartment block stacked with cafes, best lit up at night · pick one with a balcony over the street · Katinat has branches all over District 1 if you'd rather",
    "time": "9:10pm",
    "title": "Nguyen Hue walking street and the Cafe Apartment",
    "type": "coffee"
@@ -116,13 +123,17 @@
    "title": "Fast track through immigration at Noi Bai",
    "type": "ticket"
   },
+  "grand": {
+   "hidden": true
+  },
   "hoatuc": {
    "cost": "₫₫ on Michelin's scale",
    "day": "2027-01-01",
+   "leg": "walk|8|0.5|7:35pm|Or a short Grab|JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
    "order": "Pink pomelo salad with crab and shrimp; skip the bò lá lốt (it's beef)",
    "q": "Hoa Tuc, 74/7 Hai Ba Trung, Ho Chi Minh City",
    "status": "todo",
-   "sub": "74/7 Hai Ba Trung, District 1, in a courtyard off the street · short Grab from the hotel · open 11am to 10pm · Jan 1 is a holiday, reserve ahead",
+   "sub": "74/7 Hai Ba Trung, District 1, in a courtyard off the street · about 8 min on foot from the hotel · open 11am to 10pm · Jan 1 is a holiday, reserve ahead",
    "time": "7:45pm",
    "title": "Dinner at Hoa Túc, Michelin-listed",
    "type": "food"
@@ -158,7 +169,7 @@
   },
   "i41": {
    "end": "9:20am",
-   "leg": "grab|10||8:50am||Hotel Grand Saigon, 8 Dong Khoi, Ho Chi Minh City",
+   "leg": "grab|10|1.4|8:50am||JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
    "time": "9:00am"
   },
   "i5": {
@@ -166,6 +177,17 @@
   },
   "i9": {
    "spare": "Swap for the hotel breakfast on the 28th"
+  },
+  "jwmarriott": {
+   "cancel": "Full refund until Dec 31, 11:59am",
+   "day": "2027-01-01",
+   "end": "7:25pm",
+   "q": "JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
+   "status": "booked",
+   "sub": "Corner of Nguyen Du and Le Van Huu, District 1 · 1 night, one-bedroom apartment with a balcony · breakfast is extra, about 556,000 dong each · no check-in after midnight · +84 28 3520 9530",
+   "time": "6:50pm",
+   "title": "JW Marriott Saigon, The Apartments",
+   "type": "hotel"
   },
   "klia": {
    "end": "8:45pm"
@@ -226,6 +248,13 @@
    "status": "booked",
    "sub": "Table for 2 confirmed at the original, 106 Nguyen Thai Hoc · over the bridge into the Old Town · leave by 10:50 to beat the midnight crowd on the bridge"
   },
+  "out02": {
+   "end": "11:45am",
+   "leg": "grab|10|1.6|11:15am||",
+   "q": "JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
+   "sub": "Checkout is noon · pack before breakfast, you leave for the airport at 11:45",
+   "time": "11:25am"
+  },
   "pack28": {
    "end": "6:45pm"
   },
@@ -263,6 +292,11 @@
    "time": "7:20pm",
    "title": "Back to the hotel to rest",
    "type": "hotel"
+  },
+  "sg01": {
+   "q": "JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
+   "sub": "Holiday-evening traffic · follow the app's pickup lane at arrivals · set the drop-off to The Apartments, corner of Nguyen Du and Le Van Huu",
+   "title": "Grab to JW Marriott, about 40 min"
   },
   "shuttle": {
    "sub": "Pickup around 8:00am at Lucien, confirmed by Janet · about 2.5 hours to the bay · she sends the transfer details before you leave",
@@ -318,7 +352,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 27, 1:00am Vietnam"
+  "at": "Dec 27, 6:25am Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -399,6 +433,14 @@
   "t-tamvi": {
    "hidden": true,
    "how": "Asked Luna at Lucien to book it on Dec 26 · 7:30pm, or anything from 5:00 to 8:30pm, no beef · waiting to hear"
+  },
+  "t-twin": {
+   "due": "2026-12-30",
+   "for": "Jan 1",
+   "how": "Trip.com lists this one-bedroom apartment with one king bed · if they can't add a bed or switch you, free cancellation ends Dec 31 at 11:59am",
+   "t": "Ask JW Marriott about a second bed",
+   "tel": "+84 28 3520 9530",
+   "tl": "JW Marriott Apartments"
   },
   "t-visa": {
    "due": "2026-12-26",

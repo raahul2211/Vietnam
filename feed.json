@@ -1,6 +1,38 @@
 {
- "needs": [],
+ "needs": [
+  {
+   "text": "Ask JW Marriott about a second bed",
+   "why": "Trip.com lists this one-bedroom apartment with one king bed. Call them, and if they can't fix it, change it before free cancellation ends Dec 31 at 11:59am.",
+   "id": "jwmarriott",
+   "todo": "t-twin",
+   "until": "2026-12-31"
+  },
+  {
+   "text": "The taxi card for Jan 1 still shows Hotel Grand Saigon",
+   "why": "That card is part of the design, so this run can't change it. Ask Claude to switch it to JW Marriott. Until then use the hotel stop: The Apartments, corner of Nguyen Du and Le Van Huu.",
+   "id": "jwmarriott",
+   "until": "2027-01-01"
+  }
+ ],
  "log": [
+  {
+   "at": "2026-12-27",
+   "kind": "booked",
+   "text": "JW Marriott Saigon, The Apartments, booked for Jan 1, one-bedroom apartment with a balcony",
+   "id": "jwmarriott"
+  },
+  {
+   "at": "2026-12-27",
+   "kind": "cancelled",
+   "text": "Hotel Grand Saigon is cancelled",
+   "id": "grand"
+  },
+  {
+   "at": "2026-12-27",
+   "kind": "changed",
+   "text": "Jan 1 and 2 directions now start and end at JW Marriott, so the Jan 2 checkout stop moves to 11:25am",
+   "id": "out02"
+  },
   {
    "at": "2026-12-27",
    "kind": "changed",
@@ -223,6 +255,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 27, 6:26am Vietnam",
+   "ok": true,
+   "note": "The Saigon hotel is now JW Marriott, The Apartments, instead of Hotel Grand Saigon."
+  },
+  {
    "at": "Dec 27, 12:56am Vietnam",
    "ok": true,
    "note": "Saturday in Saigon now has Takashimaya instead of Binh Tay Market."
@@ -316,11 +353,6 @@
    "at": "Dec 25, 6:22pm Vietnam",
    "ok": true,
    "note": "Raahul's e-visa was sent back for a new passport photo page. Rate updated to 26,080."
-  },
-  {
-   "at": "Dec 25, 6:22am Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Rate updated to 26,150."
   }
  ]
 }

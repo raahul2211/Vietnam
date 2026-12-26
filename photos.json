@@ -1822,10 +1822,10 @@
    "saigon"
   ],
   "bk02": [
-   "dongkhoi"
+   "postoffice"
   ],
   "out02": [
-   "dongkhoi"
+   "postoffice2"
   ],
   "apt02": [
    "tsn"
@@ -1835,6 +1835,10 @@
   ],
   "taka": [
    "dongkhoi"
+  ],
+  "jwmarriott": [
+   "saigon",
+   "postoffice2"
   ]
  },
  "dishes": {
@@ -2200,16 +2204,16 @@
    108.32205
   ],
   "bk02": [
-   10.77417,
-   106.70538
+   10.78116,
+   106.70066
   ],
   "out02": [
-   10.77417,
-   106.70538
+   10.78116,
+   106.70066
   ],
   "sg01": [
-   10.77417,
-   106.70538
+   10.78116,
+   106.70066
   ],
   "fit31": [
    15.87725,
@@ -2246,6 +2250,10 @@
   "taka": [
    10.7731,
    106.7009
+  ],
+  "jwmarriott": [
+   10.78116,
+   106.70066
   ]
  },
  "approx": [
@@ -2270,7 +2278,11 @@
   "i20",
   "tail1",
   "luklak",
-  "taka"
+  "taka",
+  "jwmarriott",
+  "sg01",
+  "bk02",
+  "out02"
  ],
  "guide": {
   "luklak": {
@@ -2288,6 +2300,14 @@
    ],
    "l": "The food hall, with bakery, sweets and boxed gifts that travel well.",
    "x": "Keep liquids and jars for checked bags; you go to the airport right after checkout."
+  },
+  "jwmarriott": {
+   "f": [
+    "The hotel has two addresses: the main tower at Hai Ba Trung and Le Duan, and The Apartments at Nguyen Du and Le Van Huu. You are in The Apartments.",
+    "The yellow Central Post Office is about 3 minutes on foot from the main tower, and Notre-Dame about 7."
+   ],
+   "l": "JW Garden, a rooftop garden of over 1,000 square meters.",
+   "x": "Tell the Grab driver The Apartments on Nguyen Du, not the main tower on Le Duan."
   }
  }
 }
