@@ -17,6 +17,17 @@
    "title": "Bel Marina Hoi An Resort",
    "type": "hotel"
   },
+  "bk27": {
+   "end": "9:45am",
+   "sub": "Buffet, 6:30 to 10am · a slow start after the late landing",
+   "time": "9:00am"
+  },
+  "bk28": {
+   "end": "8:15am",
+   "sub": "Buffet, 6:30 to 10am · sit down for it, the first stop is 8:50am",
+   "time": "7:30am",
+   "title": "Breakfast at Lucien"
+  },
   "cafeapt": {
    "day": "2027-01-01",
    "order": "Mom: a tea; you: cà phê muối (salt coffee)",
@@ -102,11 +113,27 @@
    "title": "Bánh mì Huỳnh Hoa",
    "type": "food"
   },
+  "i10": {
+   "leg": "grab|15||8:35am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi"
+  },
+  "i2": {
+   "end": "10:35am",
+   "leg": "walk|5|0.35|10:00am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
+   "time": "10:05am"
+  },
   "i27": {
    "day": "2026-12-30",
    "opt": "If up for it",
    "sub": "Float a candle from the An Hoi bank, steps from the hotel · agree the price first, about 150,000 dong · tonight, not NYE, when the river is packed",
    "time": "9:45pm"
+  },
+  "i3": {
+   "end": "11:15am",
+   "leg": "walk|8|0.6|10:36am||",
+   "time": "10:45am"
+  },
+  "i9": {
+   "spare": "Swap for the hotel breakfast on the 28th"
   },
   "klia": {
    "end": "8:45pm"
@@ -128,6 +155,11 @@
    "end": "1:45pm",
    "sub": "Hai Phong's crab noodle soup, 51 Lach Tray, open 7am to 10pm · about 80 min, the driver waits · back in the car by 1:45pm for the airport",
    "time": "12:25pm"
+  },
+  "mkt27": {
+   "end": "12:00pm",
+   "leg": "grab|10|1|11:16am|About a 12 min walk otherwise, so ride|",
+   "time": "11:30am"
   },
   "moncheri": {
    "sub": "Fully paid, confirmed by BestPrice on Dec 26 · both passports in hand, they check you in with them · Lounge 34, Tuan Chau Marina · boat out to the ship at noon, safety talk, welcome drink · Ocean Suite Balcony · Janet at BestPrice, WhatsApp +84 797 668 678"
@@ -151,6 +183,11 @@
    "time": "11:15am",
    "title": "Early lunch at Pizza 4P's",
    "type": "food"
+  },
+  "r27": {
+   "end": "8:50am",
+   "leg": "walk|5|0.35|8:00am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
+   "time": "8:05am"
   },
   "rest31": {
    "day": "2026-12-31",

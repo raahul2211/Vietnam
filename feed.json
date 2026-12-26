@@ -1,13 +1,31 @@
 {
  "needs": [
   {
-   "text": "WhatsApp the fast track operator before you fly",
-   "why": "They have to register you with the airport first, and they need the new 11:05pm landing time. The number is on the voucher.",
+   "text": "Get the fast track operator's yes for 11:05pm",
+   "why": "They asked for your e-visas on WhatsApp. They have to register you before you fly, and send the meeting point.",
    "id": "fasttrack",
    "until": "2026-12-26"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-26",
+   "kind": "changed",
+   "text": "Dec 27 starts at 10:00am, with breakfast at Lucien first",
+   "id": "bk27"
+  },
+  {
+   "at": "2026-12-26",
+   "kind": "changed",
+   "text": "Dec 28 has a full hotel breakfast, bánh cuốn is now optional",
+   "id": "bk28"
+  },
+  {
+   "at": "2026-12-26",
+   "kind": "info",
+   "text": "The fast track operator has your booking and is registering you",
+   "id": "fasttrack"
+  },
   {
    "at": "2026-12-26",
    "kind": "changed",
@@ -145,6 +163,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 26, 3:55pm Vietnam",
+   "ok": true,
+   "note": "Tomorrow starts at 10:00am after breakfast. Every day now has time for the hotel breakfast."
+  },
   {
    "at": "Dec 26, 3:41pm Vietnam",
    "ok": true,
