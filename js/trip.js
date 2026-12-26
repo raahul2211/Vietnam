@@ -3,7 +3,7 @@ const H = "Hanoi", HA = "Hoi An", S = "Ho Chi Minh City";
 export const DAYS = [
  {k:"2026-12-26",dow:"Sat",d:"Dec 26",city:"Hanoi",cc:"hanoi",title:"Land in Hanoi",blurb:"A late landing, a fast track through immigration and the hotel car straight to the lake. Tonight is just about getting in before midnight.",stops:["hanoi"],tip:"Landing at 10:30pm and a midnight check-in cutoff leaves no slack. Before you fly, get Lucien to confirm in writing that they'll wait for you."},
  {k:"2026-12-27",dow:"Sun",d:"Dec 27",city:"Hanoi",cc:"hanoi",title:"Old Quarter, markets and water puppets",blurb:"The lake at dawn, egg coffee where it was invented, the old guild streets, then a thousand-year-old art form on water.",stops:["hanoi"],tip:"The lake and theatre streets are car-free all Sunday. Walk to the edge of the zone for a Grab.",back:"About 8:45pm"},
- {k:"2026-12-28",dow:"Mon",d:"Dec 28",city:"Hanoi",cc:"hanoi",title:"Literature, pottery and a Michelin star",blurb:"Vietnam's first university, a village that has fired ceramics for centuries, sunset on a French-era bridge and dinner at Tầm Vị.",stops:["hanoi"],tip:"Bat Trang is 40 min each way. Leave there by 1:00pm and the rest of the day stays relaxed.",back:"About 9:20pm"},
+ {k:"2026-12-28",dow:"Mon",d:"Dec 28",city:"Hanoi",cc:"hanoi",title:"Literature, pottery and dinner at Luk Lak",blurb:"Vietnam's first university, a village that has fired ceramics for centuries, sunset on a French-era bridge and a Michelin-listed Vietnamese dinner.",stops:["hanoi"],tip:"Bat Trang is 40 min each way. Leave there by 1:00pm and the rest of the day stays relaxed.",back:"About 9:20pm"},
  {k:"2026-12-29",dow:"Tue",d:"Dec 29",city:"Ha Long Bay",cc:"halong",title:"Overnight among the karsts",blurb:"Two and a half hours east to the sea, then a night on Mon Cheri among limestone towers rising straight out of the water.",stops:["halong"],tip:"Be in Lucien's lobby by 7:50am. Times on board come from Mon Cheri's published program; the crew confirms them.",back:"On the boat"},
  {k:"2026-12-30",dow:"Wed",d:"Dec 30",city:"Hoi An",cc:"hoian",title:"From the bay to the lanterns",blurb:"Off the boat, a car to Hai Phong, a short hop to Da Nang and by dark you're on An Hoi island under the lanterns.",stops:["halong","hph","dad","hoian"],tip:"Ashore about 10:30am, flight at 4:15pm. The long lunch in Hai Phong is your cushion if the boat runs late.",back:"About 9:40pm"},
  {k:"2026-12-31",dow:"Thu",d:"Dec 31",city:"Hoi An",cc:"hoian",title:"Basket boats, bamboo circus, fireworks",blurb:"Cook in the coconut palms, rest, see Teh Dar on the island, dinner across the bridge and the countdown over the river.",stops:["hoian"],tip:"A long one, so the afternoon rest matters. Cross back to the An Hoi side at 10:50pm and there's no bridge to fight after midnight.",back:"About 12:30am"},
@@ -238,7 +238,7 @@ export const DISH = [
 ];
 
 export const HIT = [
- {c:"Hanoi",k:"eat",n:"Tầm Vị",a:"4B Yen The",o:"Shared northern plates",m:"star"},
+ {c:"Hanoi",k:"eat",n:"Luk Lak",a:"4A Le Thanh Tong",o:"Grilled Sapa pork belly",m:"bib"},
  {c:"Hanoi",k:"street",n:"Phở Gà Nguyệt",a:"5B Phu Doan",o:"Phở gà with quẩy",m:"bib"},
  {c:"Hanoi",k:"street",n:"Tuyết Bún Chả 34",a:"34 Hang Than",o:"Bún chả and nem",m:"bib"},
  {c:"Hanoi",k:"street",n:"Bánh Cuốn Thanh Vân",a:"11 Hang Ga",o:"Bánh cuốn with chả",m:"bib"},

@@ -1829,6 +1829,9 @@
   ],
   "apt02": [
    "tsn"
+  ],
+  "luklak": [
+   "tray"
   ]
  },
  "dishes": {
@@ -2232,6 +2235,10 @@
   "moncheri": [
    20.92263,
    106.99065
+  ],
+  "luklak": [
+   21.0243,
+   105.8582
   ]
  },
  "approx": [
@@ -2254,6 +2261,17 @@
   "leather",
   "fit31",
   "i20",
-  "tail1"
- ]
+  "tail1",
+  "luklak"
+ ],
+ "guide": {
+  "luklak": {
+   "f": [
+    "Luk Lak opened in 2018 across three floors, with Madame Binh as chef. It has a sister restaurant in Da Nang.",
+    "It's a Michelin Bib Gourmand pick, the award for good food at a fair price."
+   ],
+   "l": "The mắc mật leaves served with the grilled Sapa pork belly, the dish Michelin points to.",
+   "x": "Tell them no beef when you sit down, too."
+  }
+ }
 }
