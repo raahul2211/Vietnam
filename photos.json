@@ -1832,6 +1832,9 @@
   ],
   "luklak": [
    "tray"
+  ],
+  "taka": [
+   "dongkhoi"
   ]
  },
  "dishes": {
@@ -1895,7 +1898,7 @@
   ],
   "2027-01-02": [
    "saigon",
-   "binhtay2",
+   "chettiar",
    "postoffice"
   ]
  },
@@ -2239,6 +2242,10 @@
   "luklak": [
    21.0243,
    105.8582
+  ],
+  "taka": [
+   10.7731,
+   106.7009
   ]
  },
  "approx": [
@@ -2262,7 +2269,8 @@
   "fit31",
   "i20",
   "tail1",
-  "luklak"
+  "luklak",
+  "taka"
  ],
  "guide": {
   "luklak": {
@@ -2272,6 +2280,14 @@
    ],
    "l": "The mắc mật leaves served with the grilled Sapa pork belly, the dish Michelin points to.",
    "x": "Tell them no beef when you sit down, too."
+  },
+  "taka": {
+   "f": [
+    "Takashimaya is a Japanese department store inside the Saigon Centre tower, with more than 200 Japanese and international brands.",
+    "Prices are on the tags, so nobody has to bargain."
+   ],
+   "l": "The food hall, with bakery, sweets and boxed gifts that travel well.",
+   "x": "Keep liquids and jars for checked bags; you go to the airport right after checkout."
   }
  }
 }
