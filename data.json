@@ -108,7 +108,7 @@
    "end": "11:35pm",
    "q": "Noi Bai International Airport, Hanoi",
    "status": "booked",
-   "sub": "Confirmed, the voucher is in your email · tell Pelago the new 11:05pm landing · Standard Arrival, 2 adults · passports and printed e-visas in hand, then bags",
+   "sub": "The voucher only says Arrival Hall, so ask the operator where to meet: WhatsApp +84 936 348 856 · check they have the new 11:05pm landing · Standard Arrival, 2 adults · show the voucher from your email, passports and printed e-visas in hand, then bags",
    "time": "11:15pm",
    "title": "Fast track through immigration at Noi Bai",
    "type": "ticket"
@@ -268,7 +268,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 26, 5:10pm Vietnam"
+  "at": "Dec 26, 6:26pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -290,8 +290,10 @@
    "tl": "Janet on WhatsApp"
   },
   "r-fasttrack": {
-   "due": "2026-12-25",
-   "how": "Booked on Pelago for tonight · tell them the new 11:05pm landing and wait for the voucher"
+   "due": "2026-12-26",
+   "how": "Booked on Pelago for tonight, voucher is in your email · message the operator for the meeting point and give them the 11:05pm landing",
+   "tel": "+84 936 348 856",
+   "tl": "Fast track operator on WhatsApp"
   },
   "r-lucien": {
    "how": "Confirmed by phone on Dec 25 · taking a Grab from the airport",

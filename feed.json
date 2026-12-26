@@ -1,19 +1,27 @@
 {
  "needs": [
   {
-   "text": "Get the fast track operator's meeting point",
-   "why": "They have your details on WhatsApp. Ask them to print both e-visas too.",
+   "text": "Message the fast track operator before you board",
+   "why": "The voucher only says Arrival Hall. On WhatsApp at +84 936 348 856, ask where to meet and give them the 11:05pm landing. Ask them to print both e-visas too.",
    "id": "fasttrack",
+   "todo": "r-fasttrack",
    "until": "2026-12-26"
   },
   {
    "text": "Hear back from Luna about Tầm Vị",
    "why": "She was asked to book Dec 28 at 7:30pm. If it's full, pick another dinner.",
    "id": "tamvi",
+   "todo": "t-tamvi",
    "until": "2026-12-28"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-26",
+   "kind": "info",
+   "text": "The fast track voucher only says Arrival Hall, so the operator's WhatsApp number is now on the stop",
+   "id": "fasttrack"
+  },
   {
    "at": "2026-12-26",
    "kind": "booked",
@@ -212,6 +220,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 26, 6:22pm Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Added the fast track operator's WhatsApp number from the voucher."
+  },
+  {
    "at": "Dec 26, 5:08pm Vietnam",
    "ok": true,
    "note": "New Year's Eve dinner at Morning Glory is confirmed for 9:00pm."
@@ -305,11 +318,6 @@
    "at": "Dec 23, 6:26pm Vietnam",
    "ok": true,
    "note": "No new trip emails. Rate updated to 26,250."
-  },
-  {
-   "at": "Dec 23, 6:21am Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Free cancellation at Lucien has ended."
   }
  ]
 }
