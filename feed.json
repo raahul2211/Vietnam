@@ -2,25 +2,30 @@
  "needs": [
   {
    "text": "Check in online for tonight's flight to Hanoi",
-   "why": "No check-in email has come through. It opened at 8:10pm in KL last night. If it won't let one of you, use the airport counter with the printed e-visas.",
+   "why": "No check-in email has come through. If it won't let one of you, use the airport counter with the printed e-visas.",
    "id": "vn680",
    "until": "2026-12-26"
-  },
-  {
-   "text": "Get the Dec 30 pickup details from Janet",
-   "why": "Pickup time, meeting spot, driver's number, and whether the car can stop for lunch. Asked on WhatsApp Dec 25.",
-   "id": "car-hph",
-   "until": "2026-12-30"
-  },
-  {
-   "text": "Janet hasn't said yes to three things yet",
-   "why": "Cruise fully paid, pickup at Lucien, no beef on board. Asked again on WhatsApp Dec 25.",
-   "id": "shuttle",
-   "todo": "r-bpconfirm",
-   "until": "2026-12-29"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-26",
+   "kind": "info",
+   "text": "BestPrice confirmed the cruise and the Dec 30 car are fully paid",
+   "id": "moncheri"
+  },
+  {
+   "at": "2026-12-26",
+   "kind": "info",
+   "text": "Janet confirmed the Dec 29 pickup at Lucien, around 8:00am",
+   "id": "shuttle"
+  },
+  {
+   "at": "2026-12-26",
+   "kind": "changed",
+   "text": "Dec 30 car meets you at the harbor around 11:30am, 40 minutes later than planned, so lunch is about 80 minutes",
+   "id": "car-hph"
+  },
   {
    "at": "2026-12-26",
    "kind": "info",
@@ -122,6 +127,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 26, 11:11am Vietnam",
+   "ok": true,
+   "note": "Janet confirmed the cruise payment, the Lucien pickup and the Dec 30 car with a lunch stop."
+  },
   {
    "at": "Dec 26, 6:31am Vietnam",
    "ok": true,

@@ -29,8 +29,12 @@
    "sub": "Bel Marina's airport car is 380,000 dong one-way (2 people max) · book it 48 hours ahead, by Dec 28 · or Grab"
   },
   "car-hph": {
+   "end": "12:25pm",
+   "leg": "wait|60|0||Ashore about 10:30, so there's about an hour at the harbor with your bags|",
    "status": "booked",
-   "sub": "Private 7-seat car through BestPrice, Tuan Chau harbor to Cat Bi Airport · Janet still has to send the pickup time, meeting spot and driver's number · lunch stop asked for, not agreed yet"
+   "sub": "Driver meets you at Tuan Chau harbor around 11:30am · 7-seat car through BestPrice, about 55 min to lunch, then Cat Bi Airport · the lunch stop is agreed, pay the driver any extra for it · Janet sends the driver's name, number and car that morning",
+   "time": "11:30am",
+   "title": "Private car to Hai Phong, with a lunch stop"
   },
   "cd31": {
    "opt": "",
@@ -113,8 +117,13 @@
    "title": "Lucien Hanoi Lakeside",
    "type": "hotel"
   },
+  "lun30": {
+   "end": "1:45pm",
+   "sub": "Hai Phong's crab noodle soup, 51 Lach Tray, open 7am to 10pm · about 80 min, the driver waits · back in the car by 1:45pm for the airport",
+   "time": "12:25pm"
+  },
   "moncheri": {
-   "sub": "Both passports in hand, they check you in with them · Lounge 34, Tuan Chau Marina · boat out to the ship at noon, safety talk, welcome drink · Ocean Suite Balcony · Janet at BestPrice, WhatsApp +84 797 668 678"
+   "sub": "Fully paid, confirmed by BestPrice on Dec 26 · both passports in hand, they check you in with them · Lounge 34, Tuan Chau Marina · boat out to the ship at noon, safety talk, welcome drink · Ocean Suite Balcony · Janet at BestPrice, WhatsApp +84 797 668 678"
   },
   "mulberry": {
    "hidden": true
@@ -146,7 +155,7 @@
    "type": "hotel"
   },
   "shuttle": {
-   "sub": "Pickup around 8:00am, about 2.5 hours to the bay · Janet sends the transfer details the night before, Dec 28 · she has the Lucien address, still to say yes to it",
+   "sub": "Pickup around 8:00am at Lucien, confirmed by Janet · about 2.5 hours to the bay · she sends the transfer details before you leave",
    "title": "Cruise shuttle picks us up at Lucien"
   },
   "tehdar": {
@@ -165,7 +174,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 26, 6:26am Vietnam"
+  "at": "Dec 26, 11:14am Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -176,8 +185,12 @@
  },
  "todos": {
   "r-bpconfirm": {
-   "how": "Cruise fully paid, pickup at Lucien, no beef on board · asked again on WhatsApp Dec 25",
-   "t": "Get Janet's yes on three things"
+   "due": "2026-12-26",
+   "for": "Dec 29",
+   "how": "She confirmed the payment, the Lucien pickup and the Dec 30 car on Dec 26, and asked for your diet · also ask if the driver can come at 11:00",
+   "t": "Tell Janet you two don't eat beef",
+   "tel": "+84 797 668 678",
+   "tl": "Janet on WhatsApp"
   },
   "r-fasttrack": {
    "due": "2026-12-25",
@@ -199,7 +212,7 @@
    "tl": "Janet on WhatsApp"
   },
   "t-car": {
-   "how": "Booked through BestPrice on Dec 25"
+   "how": "Booked through BestPrice · 11:30am at the harbor, lunch stop agreed"
   },
   "t-mdac": {
    "due": "2027-01-01",
