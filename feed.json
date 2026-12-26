@@ -11,6 +11,12 @@
   {
    "at": "2026-12-26",
    "kind": "booked",
+   "text": "Teh Dar booked for Dec 31 at 6:00pm",
+   "id": "tehdar"
+  },
+  {
+   "at": "2026-12-26",
+   "kind": "booked",
    "text": "Market, basket boat and cooking class booked for Dec 31 at 8:30am",
    "id": "cook"
   },
@@ -175,6 +181,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 26, 4:23pm Vietnam",
+   "ok": true,
+   "note": "Teh Dar is booked for New Year's Eve at 6pm."
+  },
   {
    "at": "Dec 26, 4:17pm Vietnam",
    "ok": true,
