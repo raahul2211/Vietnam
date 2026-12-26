@@ -7,13 +7,19 @@
    "until": "2026-12-26"
   },
   {
-   "text": "Tell Morning Glory which restaurant",
-   "why": "They asked on WhatsApp. Say the original, 106 Nguyen Thai Hoc.",
-   "id": "nye",
-   "until": "2026-12-27"
+   "text": "Hear back from Luna about Tầm Vị",
+   "why": "She was asked to book Dec 28 at 7:30pm. If it's full, pick another dinner.",
+   "id": "tamvi",
+   "until": "2026-12-28"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-26",
+   "kind": "booked",
+   "text": "Morning Glory confirmed New Year's Eve dinner, 9:00pm for 2 at the original",
+   "id": "nye"
+  },
   {
    "at": "2026-12-26",
    "kind": "booked",
@@ -206,6 +212,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 26, 5:08pm Vietnam",
+   "ok": true,
+   "note": "New Year's Eve dinner at Morning Glory is confirmed for 9:00pm."
+  },
+  {
    "at": "Dec 26, 4:43pm Vietnam",
    "ok": true,
    "note": "Massages for both of you are booked for tomorrow at 1:15pm, and the puppet voucher is in."
@@ -299,11 +310,6 @@
    "at": "Dec 23, 6:21am Vietnam",
    "ok": true,
    "note": "No new trip emails. Free cancellation at Lucien has ended."
-  },
-  {
-   "at": "Dec 22, 6:22pm Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Rate unchanged."
   }
  ]
 }

@@ -198,7 +198,8 @@
    "title": "Rest at Lucien"
   },
   "nye": {
-   "sub": "Over the bridge into the Old Town · leave by 10:50 to beat the midnight crowd on the bridge"
+   "status": "booked",
+   "sub": "Table for 2 confirmed at the original, 106 Nguyen Thai Hoc · over the bridge into the Old Town · leave by 10:50 to beat the midnight crowd on the bridge"
   },
   "pizza4ps": {
    "day": "2027-01-02",
@@ -267,7 +268,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 26, 4:55pm Vietnam"
+  "at": "Dec 26, 5:10pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -322,7 +323,7 @@
    "ul": "MDAC form"
   },
   "t-nye": {
-   "how": "They replied on Dec 26 asking which restaurant · say the original, 106 Nguyen Thai Hoc, 2 people, 9:00pm, no beef",
+   "how": "Confirmed on WhatsApp on Dec 26 · the original, 2 people, 9:00pm",
    "tel": "+84 914 044 034",
    "tl": "Morning Glory on WhatsApp"
   },
@@ -340,6 +341,9 @@
    "for": "Dec 31",
    "how": "Omamori is booked for Dec 27 · still to book: Five Senses, Dec 31 at 2:45pm, 90 min",
    "t": "Mom's massage in Hoi An"
+  },
+  "t-tamvi": {
+   "how": "Asked Luna at Lucien to book it on Dec 26 · 7:30pm, or anything from 5:00 to 8:30pm, no beef · waiting to hear"
   },
   "t-visa": {
    "due": "2026-12-26",
