@@ -1,14 +1,12 @@
 {
- "needs": [
-  {
-   "text": "Message the fast track operator before you board",
-   "why": "The voucher only says Arrival Hall. On WhatsApp at +84 936 348 856, ask where to meet and give them the 11:05pm landing. Ask them to print both e-visas too.",
-   "id": "fasttrack",
-   "todo": "r-fasttrack",
-   "until": "2026-12-26"
-  }
- ],
+ "needs": [],
  "log": [
+  {
+   "at": "2026-12-27",
+   "kind": "change",
+   "text": "Sunday now starts at 10:25am with egg coffee, and the lake and temple move to 3:00pm after the massages",
+   "id": "i2"
+  },
   {
    "at": "2026-12-26",
    "kind": "booked",
@@ -219,6 +217,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 27, 12:49am Vietnam",
+   "ok": true,
+   "note": "You've landed. Sunday starts slower: breakfast, then leave at 10:25am."
+  },
+  {
    "at": "Dec 26, 7:00pm Vietnam",
    "ok": true,
    "note": "Monday dinner is now Luk Lak at 7:00pm. Tầm Vị was full."
@@ -310,11 +313,6 @@
   },
   {
    "at": "Dec 24, 6:21pm Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Rate unchanged at 26,250."
-  },
-  {
-   "at": "Dec 24, 6:21am Vietnam",
    "ok": true,
    "note": "No new trip emails. Rate unchanged at 26,250."
   }

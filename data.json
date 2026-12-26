@@ -21,9 +21,9 @@
    "type": "hotel"
   },
   "bk27": {
-   "end": "9:45am",
+   "end": "10:00am",
    "sub": "Buffet, 6:30 to 10am · a slow start after the late landing",
-   "time": "9:00am"
+   "time": "9:15am"
   },
   "bk28": {
    "end": "8:15am",
@@ -138,9 +138,9 @@
    "leg": "grab|15||8:35am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi"
   },
   "i2": {
-   "end": "10:35am",
-   "leg": "walk|5|0.35|10:00am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
-   "time": "10:05am"
+   "end": "3:45pm",
+   "leg": "walk|12||2:48pm|Or a short Grab if Mom's sleepy|Omamori Spa, 48 Ngo Huyen, Hanoi",
+   "time": "3:00pm"
   },
   "i27": {
    "day": "2026-12-30",
@@ -149,9 +149,12 @@
    "time": "9:45pm"
   },
   "i3": {
-   "end": "11:15am",
-   "leg": "walk|8|0.6|10:36am||",
-   "time": "10:45am"
+   "end": "11:05am",
+   "leg": "walk|8||10:25am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
+   "time": "10:35am"
+  },
+  "i5": {
+   "end": "12:45pm"
   },
   "i9": {
    "spare": "Swap for the hotel breakfast on the 28th"
@@ -199,8 +202,8 @@
   },
   "mkt27": {
    "end": "12:00pm",
-   "leg": "grab|10|1|11:16am|About a 12 min walk otherwise, so ride|",
-   "time": "11:30am"
+   "leg": "grab|10|1|11:06am|About a 12 min walk otherwise, so ride|",
+   "time": "11:20am"
   },
   "moncheri": {
    "sub": "Fully paid, confirmed by BestPrice on Dec 26 · both passports in hand, they check you in with them · Lounge 34, Tuan Chau Marina · boat out to the ship at noon, safety talk, welcome drink · Ocean Suite Balcony · Janet at BestPrice, WhatsApp +84 797 668 678"
@@ -239,6 +242,11 @@
    "leg": "walk|5|0.35|8:00am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "time": "8:05am"
   },
+  "rest27": {
+   "leg": "walk|5|0.35|3:45pm||Ngoc Son Temple, Hanoi",
+   "sub": "An hour off your feet before the show",
+   "time": "3:50pm"
+  },
   "rest31": {
    "day": "2026-12-31",
    "q": "Bel Marina Hoi An Resort, Hoi An",
@@ -257,6 +265,7 @@
   },
   "spa27": {
    "fix": 1,
+   "leg": "grab|10|1.9|12:45pm|Gets you there early for a look at St. Joseph's Cathedral, round the corner|",
    "order": "Raahul: Deep Tissue, firm · Mom: Swedish, soft and gentle",
    "status": "booked",
    "sub": "48 Ngo Huyen, near St. Joseph's · 90 minutes each, separate rooms requested · cash or card, no tipping",
@@ -288,7 +297,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 26, 7:05pm Vietnam"
+  "at": "Dec 27, 12:55am Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -311,6 +320,7 @@
   },
   "r-fasttrack": {
    "due": "2026-12-26",
+   "hidden": true,
    "how": "Booked on Pelago for tonight, voucher is in your email · message the operator for the meeting point and give them the 11:05pm landing",
    "tel": "+84 936 348 856",
    "tl": "Fast track operator on WhatsApp"
@@ -350,6 +360,7 @@
    "tl": "Morning Glory on WhatsApp"
   },
   "t-prearrival": {
+   "hidden": true,
    "how": "One form went through on Dec 25 at 8:49pm · if it covers only one of you, fill in the other before you fly · keep both QR codes on your phone",
    "t": "Pre-arrival form: one QR code each"
   },
@@ -371,6 +382,7 @@
   "t-visa": {
    "due": "2026-12-26",
    "for": "Dec 26",
+   "hidden": true,
    "how": "Both are through · open Raahul's from the link in immigration's 7:18pm email on Dec 25 and print that copy · two copies each, in the carry-on",
    "t": "Print both e-visas",
    "u": "https://evisa.gov.vn/e-visa/search",
