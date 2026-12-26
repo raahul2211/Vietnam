@@ -1,5 +1,8 @@
 {
  "items": {
+  "apt01": {
+   "leg": "grab|25|14.2|1:50pm|Order it by 1:40pm, bags with you|"
+  },
   "arrive": {
    "end": "12:30am",
    "status": "idea",
@@ -39,7 +42,8 @@
    "type": "coffee"
   },
   "car-hoian": {
-   "sub": "Bel Marina's airport car is 380,000 dong one-way (2 people max) · book it 48 hours ahead, by Dec 28 · or Grab"
+   "sub": "Book it once you have your bags, follow the app's pickup point at arrivals · drop-off is Bel Marina, 127 Nguyen Phuc Tan",
+   "title": "Grab to Hoi An, about 45 min"
   },
   "car-hph": {
    "end": "12:25pm",
@@ -56,8 +60,9 @@
    "title": "Midnight fireworks from the An Hoi bank"
   },
   "co1": {
-   "sub": "Bags packed before breakfast, hotel checkout is noon · one car that waits through lunch and ends at Da Nang airport",
-   "title": "Check out of Bel Marina, car to Da Nang"
+   "status": "idea",
+   "sub": "Bags packed before breakfast, hotel checkout is noon · schedule the Grab the night before, it's a public holiday · bags come with you to lunch",
+   "title": "Check out of Bel Marina, Grab to Da Nang"
   },
   "crawl1": {
    "hidden": true
@@ -223,7 +228,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 26, 3:45pm Vietnam"
+  "at": "Dec 26, 4:15pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -233,6 +238,9 @@
   "t-tehdar": false
  },
  "todos": {
+  "r-belcar": {
+   "hidden": true
+  },
   "r-bpconfirm": {
    "due": "2026-12-26",
    "for": "Dec 29",
@@ -262,6 +270,9 @@
   },
   "t-car": {
    "how": "Booked through BestPrice · 11:30am at the harbor, lunch stop agreed"
+  },
+  "t-dad": {
+   "hidden": true
   },
   "t-mdac": {
    "due": "2027-01-01",

@@ -1,13 +1,19 @@
 {
  "needs": [
   {
-   "text": "Get the fast track operator's yes for 11:05pm",
-   "why": "They asked for your e-visas on WhatsApp. They have to register you before you fly, and send the meeting point.",
+   "text": "Get the fast track operator's meeting point",
+   "why": "They have your details on WhatsApp. Ask them to print both e-visas too.",
    "id": "fasttrack",
    "until": "2026-12-26"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-26",
+   "kind": "changed",
+   "text": "Grab instead of booked cars on Dec 30 and Jan 1",
+   "id": "co1"
+  },
   {
    "at": "2026-12-26",
    "kind": "changed",
@@ -163,6 +169,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 26, 4:07pm Vietnam",
+   "ok": true,
+   "note": "Using Grab on Dec 30 into Hoi An and on Jan 1 to Da Nang, so no cars to book."
+  },
   {
    "at": "Dec 26, 3:55pm Vietnam",
    "ok": true,
