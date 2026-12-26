@@ -1,13 +1,31 @@
 {
  "needs": [
   {
-   "text": "Check in online for tonight's flight to Hanoi",
-   "why": "No check-in email has come through. If it won't let one of you, use the airport counter with the printed e-visas.",
-   "id": "vn680",
+   "text": "WhatsApp the fast track operator before you fly",
+   "why": "They have to register you with the airport first, and they need the new 11:05pm landing time. The number is on the voucher.",
+   "id": "fasttrack",
    "until": "2026-12-26"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-26",
+   "kind": "changed",
+   "text": "VN 680 moved to 8:45pm, landing 11:05pm in Hanoi",
+   "id": "vn680"
+  },
+  {
+   "at": "2026-12-26",
+   "kind": "booked",
+   "text": "Fast track at Noi Bai is booked for tonight",
+   "id": "fasttrack"
+  },
+  {
+   "at": "2026-12-26",
+   "kind": "info",
+   "text": "Lucien arranged a twin room, reception is open all night and staff will meet your Grab",
+   "id": "lucien"
+  },
   {
    "at": "2026-12-26",
    "kind": "info",
@@ -127,6 +145,11 @@
   }
  ],
  "runs": [
+  {
+   "at": "Dec 26, 3:41pm Vietnam",
+   "ok": true,
+   "note": "VN 680 now lands 11:05pm. Fast track is booked and Lucien has a twin room ready for a late arrival."
+  },
   {
    "at": "Dec 26, 11:11am Vietnam",
    "ok": true,

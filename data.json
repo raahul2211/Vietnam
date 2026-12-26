@@ -1,8 +1,10 @@
 {
  "items": {
   "arrive": {
+   "end": "12:30am",
    "status": "idea",
-   "sub": "Book it in the app once you have your bags and match the plate · ask the driver for the closest spot to 2 Cau Go Alley, streets nearby may be closed to cars",
+   "sub": "Book it in the app once you have your bags and match the plate · weekend streets by the hotel are closed to cars, so get dropped at the nearest open spot and message Luna, staff walk out to meet you",
+   "time": "11:45pm",
    "title": "Grab into the city, about 40 min"
   },
   "belmarina": {
@@ -69,11 +71,13 @@
    "type": "hotel"
   },
   "fasttrack": {
+   "cancel": "No cancellation",
    "day": "2026-12-26",
+   "end": "11:35pm",
    "q": "Noi Bai International Airport, Hanoi",
-   "status": "todo",
-   "sub": "Book the VIP Fast Track on Klook, about $13, Standard, International Arrival · passports and printed e-visas in hand, then bags",
-   "time": "10:45pm",
+   "status": "booked",
+   "sub": "Confirmed, the voucher is in your email · tell Pelago the new 11:05pm landing · Standard Arrival, 2 adults · passports and printed e-visas in hand, then bags",
+   "time": "11:15pm",
    "title": "Fast track through immigration at Noi Bai",
    "type": "ticket"
   },
@@ -104,6 +108,9 @@
    "sub": "Float a candle from the An Hoi bank, steps from the hotel · agree the price first, about 150,000 dong · tonight, not NYE, when the river is packed",
    "time": "9:45pm"
   },
+  "klia": {
+   "end": "8:45pm"
+  },
   "lasiesta": {
    "hidden": true
   },
@@ -112,8 +119,8 @@
    "day": "2026-12-26",
    "q": "Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "status": "booked",
-   "sub": "3 nights, junior city view, breakfast included · 2 Cau Go Alley, Hoan Kiem · late check-in confirmed by phone on Dec 25 · front desk +84 24 3379 6666",
-   "time": "11:55pm",
+   "sub": "Arriving about 12:30am, the hotel is expecting you and reception is open 24 hours · 3 nights, twin room arranged, breakfast included · 2 Cau Go Alley, Hoan Kiem · front desk +84 24 3379 6666",
+   "time": "Night",
    "title": "Lucien Hanoi Lakeside",
    "type": "hotel"
   },
@@ -162,6 +169,11 @@
    "q": "Lune Center for the Performing Arts, 1A Nguyen Phuc Chu, Hoi An",
    "sub": "Lune Center, 1A Nguyen Phuc Chu, on An Hoi · 1 hour, seated · in the door by 5:35"
   },
+  "vn680": {
+   "end": "11:05pm",
+   "sub": "Vietnam Airlines VN 680, moved from 8:10pm · lands 11:05pm Hanoi time (one hour behind KL)",
+   "time": "8:45pm"
+  },
   "ws2": {
    "sub": "27 Ngo Duc Ke, upstairs in an old building · coffee and a bite before the airport",
    "time": "10:45am",
@@ -174,7 +186,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 26, 11:14am Vietnam"
+  "at": "Dec 26, 3:45pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -194,7 +206,7 @@
   },
   "r-fasttrack": {
    "due": "2026-12-25",
-   "how": "Standard, International Arrival, 2 people, VN 680, about $13 · for tonight, so book now if Klook still takes it"
+   "how": "Booked on Pelago for tonight · tell them the new 11:05pm landing and wait for the voucher"
   },
   "r-lucien": {
    "how": "Confirmed by phone on Dec 25 · taking a Grab from the airport",
@@ -222,9 +234,19 @@
    "u": "https://imigresen-online.imi.gov.my/mdac/main",
    "ul": "MDAC form"
   },
+  "t-nye": {
+   "how": "WhatsApp or call to reserve, say 2 people, 9:00pm, no beef",
+   "tel": "+84 914 044 034",
+   "tl": "Morning Glory on WhatsApp"
+  },
   "t-prearrival": {
    "how": "One form went through on Dec 25 at 8:49pm · if it covers only one of you, fill in the other before you fly · keep both QR codes on your phone",
    "t": "Pre-arrival form: one QR code each"
+  },
+  "t-puppet": {
+   "how": "Deluxe seats, rows 6 to 10 · choose the 17:20 show · no refund this close to the date",
+   "u": "https://www.pelago.com/en-NZ/activity/p027zndd0-thang-long-water-puppet-show-ticket-VN/",
+   "ul": "Pelago"
   },
   "t-visa": {
    "due": "2026-12-26",
