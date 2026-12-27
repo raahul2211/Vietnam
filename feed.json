@@ -258,6 +258,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 28, 6:21am Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Both open items for JW Marriott on Jan 1 still stand."
+  },
+  {
    "at": "Dec 27, 7:50pm Vietnam",
    "ok": true,
    "note": "First photo of our own is on the site."
@@ -351,11 +356,6 @@
    "at": "Dec 26, 4:23pm Vietnam",
    "ok": true,
    "note": "Teh Dar is booked for New Year's Eve at 6pm."
-  },
-  {
-   "at": "Dec 26, 4:17pm Vietnam",
-   "ok": true,
-   "note": "The Dec 31 cooking class is booked for 8:30am, so breakfast that day is at 7:15am."
   }
  ]
 }
