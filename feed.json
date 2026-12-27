@@ -18,6 +18,12 @@
   {
    "at": "2026-12-27",
    "kind": "changed",
+   "text": "Lake and temple are first after all, then egg coffee and the market",
+   "id": "i2"
+  },
+  {
+   "at": "2026-12-27",
+   "kind": "changed",
    "text": "Lake and temple move to 4:25pm, right before the puppets",
    "id": "i2"
   },
@@ -247,14 +253,14 @@
    "kind": "booked",
    "text": "Bel Marina Hoi An Resort confirmed, Dec 30 to Jan 1",
    "id": "belmarina"
-  },
-  {
-   "at": "2026-12-20",
-   "kind": "cancelled",
-   "text": "Mulberry Collection Silk Eco cancelled"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 27, 10:40am Vietnam",
+   "ok": true,
+   "note": "At the lake and temple now, egg coffee at 11:20am."
+  },
   {
    "at": "Dec 27, 10:32am Vietnam",
    "ok": true,
@@ -349,11 +355,6 @@
    "at": "Dec 25, 9:01pm Vietnam",
    "ok": true,
    "note": "Lucien confirmed the late check-in by phone. Taking a Grab from the airport."
-  },
-  {
-   "at": "Dec 25, 7:39pm Vietnam",
-   "ok": true,
-   "note": "Dec 30 car to Cat Bi Airport is booked. Both e-visas are through."
   }
  ]
 }
