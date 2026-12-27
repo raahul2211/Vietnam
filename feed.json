@@ -2,7 +2,7 @@
  "needs": [
   {
    "text": "Ask JW Marriott about a second bed",
-   "why": "Trip.com lists this one-bedroom apartment with one king bed. Call them, and if they can't fix it, change it before free cancellation ends Dec 31 at 11:59am.",
+   "why": "Trip.com lists this one-bedroom apartment with one king bed, and the confirmation email doesn't say which beds you get. Call them, and if they can't fix it, change it before free cancellation ends Dec 31 at 11:59am.",
    "id": "jwmarriott",
    "todo": "t-twin",
    "until": "2026-12-31"
@@ -258,6 +258,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 27, 6:21pm Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Both open items for JW Marriott on Jan 1 still stand."
+  },
+  {
    "at": "Dec 27, 2:02pm Vietnam",
    "ok": true,
    "note": "Two cafes added: The Note Coffee tonight at 6:17pm, Hidden Gem on Monday at 4:20pm."
@@ -351,11 +356,6 @@
    "at": "Dec 26, 11:11am Vietnam",
    "ok": true,
    "note": "Janet confirmed the cruise payment, the Lucien pickup and the Dec 30 car with a lunch stop."
-  },
-  {
-   "at": "Dec 26, 6:31am Vietnam",
-   "ok": true,
-   "note": "Grab drop-off and the rush visa are settled. Added Mom's Malaysia arrival card to the to-dos."
   }
  ]
 }
