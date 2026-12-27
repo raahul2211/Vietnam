@@ -46,6 +46,17 @@
    "time": "7:15am",
    "title": "Breakfast at Bel Marina"
   },
+  "bunta27": {
+   "day": "2026-12-27",
+   "end": "8:10pm",
+   "order": "A full set to share, and nem cua bể (crab spring rolls)",
+   "q": "Bun Cha Ta, 21 Nguyen Huu Huan, Hanoi",
+   "status": "idea",
+   "sub": "21 Nguyen Huu Huan, near the hotel · open until 10pm · cash only",
+   "time": "7:10pm",
+   "title": "Bún Chả Ta",
+   "type": "food"
+  },
   "cafeapt": {
    "day": "2027-01-01",
    "leg": "walk|9|0.65|9:00pm|After, it's about 15 min on foot to the hotel, or a short Grab|",
@@ -72,7 +83,7 @@
   "cathedral": {
    "day": "2026-12-28",
    "end": "3:05pm",
-   "leg": "walk|6|0.45|2:27pm||",
+   "leg": "grab|10||2:25pm||24 Le Van Huu, Hanoi",
    "q": "St. Joseph's Cathedral, Hanoi",
    "status": "idea",
    "sub": "Usually open to visitors about 2 to 5pm on weekdays, not officially posted · go in by the side gate on the left · free · cover shoulders and knees",
@@ -174,6 +185,9 @@
   "i10": {
    "leg": "grab|15||8:35am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi"
   },
+  "i12": {
+   "hidden": true
+  },
   "i14": {
    "spare": "Swap for Hidden Gem if you'd rather have the yogurt coffee"
   },
@@ -201,7 +215,7 @@
    "leg": "grab|15||6:42pm|Walk out of the car-free zone to get picked up · bring a layer, it's about 13°C|",
    "order": "No entry fee, just buy a drink · egg coffee is about 50,000 dong",
    "q": "5 Tran Phu, Hanoi",
-   "spare": "",
+   "spare": "Skipped for bún chả tonight; there are later trains if you still want one",
    "sub": "Railway Cafe, 5 Tran Phu · trains due about 7:30 and 7:50pm, sometimes 15 min late · not an official attraction, so sit where the cafe puts you and stay off the tracks · if guards turn you away, go straight to dinner",
    "time": "7:00pm",
    "title": "Train Street, from a cafe seat",
@@ -215,12 +229,14 @@
   },
   "i5": {
    "end": "4:20pm",
+   "hidden": true,
    "leg": "walk|6|0.4|3:52pm||",
    "time": "3:58pm"
   },
   "i7": {
    "end": "9:00pm",
    "leg": "walk|10|0.75|7:58pm||",
+   "spare": "You had bún chả tonight instead",
    "time": "8:10pm"
   },
   "i8": {
@@ -340,6 +356,18 @@
   "nye": {
    "status": "booked",
    "sub": "Table for 2 confirmed at the original, 106 Nguyen Thai Hoc · over the bridge into the Old Town · leave by 10:50 to beat the midnight crowd on the bridge"
+  },
+  "obama28": {
+   "day": "2026-12-28",
+   "end": "2:25pm",
+   "leg": "grab|40||1:00pm||Bat Trang Ceramic Village, Hanoi",
+   "order": "Combo Obama: bún chả, a seafood spring roll and a Hanoi beer",
+   "q": "Bun Cha Huong Lien, 24 Le Van Huu, Hanoi",
+   "status": "idea",
+   "sub": "24 Le Van Huu, south of the lake · where Obama and Anthony Bourdain ate in 2016 · listed 8am to 8pm · takes cards",
+   "time": "1:45pm",
+   "title": "Bún chả where Obama ate, Hương Liên",
+   "type": "food"
   },
   "out02": {
    "end": "11:45am",
@@ -464,7 +492,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 27, 6:23pm Vietnam"
+  "at": "Dec 27, 7:15pm Vietnam"
  },
  "todo": {
   "r-lucien": true,

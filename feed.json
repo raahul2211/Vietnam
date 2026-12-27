@@ -18,6 +18,18 @@
   {
    "at": "2026-12-27",
    "kind": "changed",
+   "text": "Monday lunch is now Bún Chả Hương Liên, where Obama ate, at 1:45pm",
+   "id": "obama28"
+  },
+  {
+   "at": "2026-12-27",
+   "kind": "changed",
+   "text": "Dinner tonight is Bún Chả Ta, near the hotel",
+   "id": "bunta27"
+  },
+  {
+   "at": "2026-12-27",
+   "kind": "changed",
    "text": "The Note Coffee added tonight at 6:17pm, between the puppets and Train Street",
    "id": "notecoffee"
   },
@@ -242,21 +254,14 @@
    "kind": "info",
    "text": "Immigration emailed that Raahul's e-visa has been processed",
    "id": "vn680"
-  },
-  {
-   "at": "2026-12-25",
-   "kind": "info",
-   "text": "Both e-visa letters are in hand, good for entry from Dec 26",
-   "id": "vn680"
-  },
-  {
-   "at": "2026-12-25",
-   "kind": "waiting",
-   "text": "Immigration sent Raahul's e-visa back: they need the full passport photo page again, bottom two lines included",
-   "id": "vn680"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 27, 7:09pm Vietnam",
+   "ok": true,
+   "note": "Bún chả tonight at Bún Chả Ta, and the Obama one for lunch on Monday."
+  },
   {
    "at": "Dec 27, 6:21pm Vietnam",
    "ok": true,
@@ -351,11 +356,6 @@
    "at": "Dec 26, 3:41pm Vietnam",
    "ok": true,
    "note": "VN 680 now lands 11:05pm. Fast track is booked and Lucien has a twin room ready for a late arrival."
-  },
-  {
-   "at": "Dec 26, 11:11am Vietnam",
-   "ok": true,
-   "note": "Janet confirmed the cruise payment, the Lucien pickup and the Dec 30 car with a lunch stop."
   }
  ]
 }
