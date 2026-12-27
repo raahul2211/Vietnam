@@ -1866,6 +1866,15 @@
   "bunta27": [
    "buncha",
    "nem"
+  ],
+  "tart27": [
+   "oldq3"
+  ],
+  "beer27": [
+   "tahien"
+  ],
+  "once27": [
+   "oldq4"
   ]
  },
  "dishes": {
@@ -2313,6 +2322,18 @@
   "bunta27": [
    21.0337,
    105.8536
+  ],
+  "tart27": [
+   21.0345,
+   105.8495
+  ],
+  "beer27": [
+   21.0338,
+   105.8528
+  ],
+  "once27": [
+   21.03517,
+   105.84969
   ]
  },
  "approx": [
@@ -2346,7 +2367,9 @@
   "murals27",
   "swap27",
   "obama28",
-  "bunta27"
+  "bunta27",
+  "tart27",
+  "beer27"
  ],
  "guide": {
   "luklak": {
@@ -2430,6 +2453,23 @@
    ],
    "l": "Nem cua bể, the crab spring rolls named on the sign.",
    "x": "Upstairs has sunken tables where shoes come off. Ask for downstairs if that's a pain."
+  },
+  "tart27": {
+   "f": [
+    "Flaky pastry, soft egg custard and a caramel top, kept warm under brass lamps in the window."
+   ],
+   "x": "Best eaten straight away, standing on the pavement."
+  },
+  "beer27": {
+   "f": [
+    "TK says the idea came from mixing a love of golf with craft beer."
+   ],
+   "l": "Local flavors on the list, like the Passion Fruit Ale."
+  },
+  "once27": {
+   "f": [
+    "Lan Ong is the Old Quarter's street of traditional medicine, and you can smell the dried herbs from the pavement."
+   ]
   }
  }
 }
