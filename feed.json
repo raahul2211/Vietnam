@@ -18,6 +18,12 @@
   {
    "at": "2026-12-27",
    "kind": "changed",
+   "text": "Lake and temple move to 4:25pm, right before the puppets",
+   "id": "i2"
+  },
+  {
+   "at": "2026-12-27",
+   "kind": "changed",
    "text": "Sunday reshuffled: lake and temple first, bún chả at 3:00pm, dinner at 7:30pm",
    "id": "i5"
   },
@@ -246,15 +252,14 @@
    "at": "2026-12-20",
    "kind": "cancelled",
    "text": "Mulberry Collection Silk Eco cancelled"
-  },
-  {
-   "at": "2026-12-20",
-   "kind": "booked",
-   "text": "Lucien Hanoi Lakeside confirmed, Dec 26 to 29",
-   "id": "lucien"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 27, 10:32am Vietnam",
+   "ok": true,
+   "note": "Changing money first, then egg coffee and the market. Lake and temple are at 4:25pm."
+  },
   {
    "at": "Dec 27, 10:29am Vietnam",
    "ok": true,
@@ -349,11 +354,6 @@
    "at": "Dec 25, 7:39pm Vietnam",
    "ok": true,
    "note": "Dec 30 car to Cat Bi Airport is booked. Both e-visas are through."
-  },
-  {
-   "at": "Dec 25, 7:17pm Vietnam",
-   "ok": true,
-   "note": "Both e-visa letters are in hand, good for entry from Dec 26."
   }
  ]
 }

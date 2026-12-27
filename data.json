@@ -152,9 +152,9 @@
    "leg": "grab|15||8:35am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi"
   },
   "i2": {
-   "end": "11:10am",
-   "leg": "walk|5|0.35|10:28am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
-   "time": "10:35am"
+   "end": "5:00pm",
+   "leg": "walk|5|0.35|4:20pm||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
+   "time": "4:25pm"
   },
   "i27": {
    "day": "2026-12-30",
@@ -163,9 +163,9 @@
    "time": "9:45pm"
   },
   "i3": {
-   "end": "11:50am",
-   "leg": "walk|8|0.6|11:10am||Ngoc Son Temple, Hanoi",
-   "time": "11:20am"
+   "end": "11:40am",
+   "leg": "grab|10||11:05am|Lake streets are car-free, so the last bit may be on foot|27 Ha Trung, Hanoi",
+   "time": "11:15am"
   },
   "i41": {
    "end": "9:20am",
@@ -245,9 +245,9 @@
   },
   "mkt27": {
    "end": "12:45pm",
-   "leg": "grab|10|1|11:50am|About a 12 min walk otherwise, so ride|",
+   "leg": "grab|10|1|11:40am|About a 12 min walk otherwise, so ride|",
    "sub": "Dried fruit, candied ginger, tea, fabric upstairs · have a snack here, lunch is after the massages",
-   "time": "12:00pm"
+   "time": "11:50am"
   },
   "moncheri": {
    "sub": "Fully paid, confirmed by BestPrice on Dec 26 · both passports in hand, they check you in with them · Lounge 34, Tuan Chau Marina · boat out to the ship at noon, safety talk, welcome drink · Ocean Suite Balcony · Janet at BestPrice, WhatsApp +84 797 668 678"
@@ -285,6 +285,7 @@
   },
   "puppet": {
    "cancel": "No refund",
+   "leg": "walk|3||5:00pm|The theatre is just across from the temple|Ngoc Son Temple, Hanoi",
    "status": "booked",
    "sub": "Booked for 2, rows 7 to 11 · the voucher isn't the ticket: swap it at 31 Lo Su by 4:50pm, or message the operator and be at the theatre by 5:05pm · about 50 min"
   },
@@ -294,9 +295,9 @@
    "time": "8:05am"
   },
   "rest27": {
-   "end": "5:00pm",
+   "end": "4:20pm",
    "leg": "grab|10||3:45pm|Lake streets are car-free, so the last bit may be on foot|Tuyet Bun Cha 34, 34 Hang Than, Hanoi",
-   "sub": "An hour off your feet before the show",
+   "sub": "A quick break before the lake and the show",
    "time": "4:00pm"
   },
   "rest31": {
@@ -367,7 +368,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 27, 10:30am Vietnam"
+  "at": "Dec 27, 10:37am Vietnam"
  },
  "todo": {
   "r-lucien": true,
