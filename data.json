@@ -69,6 +69,17 @@
    "time": "11:30am",
    "title": "Private car to Hai Phong, with a lunch stop"
   },
+  "cathedral": {
+   "day": "2026-12-28",
+   "end": "3:05pm",
+   "leg": "walk|6|0.45|2:27pm||",
+   "q": "St. Joseph's Cathedral, Hanoi",
+   "status": "idea",
+   "sub": "Usually open to visitors about 2 to 5pm on weekdays, not officially posted · go in by the side gate on the left · free · cover shoulders and knees",
+   "time": "2:35pm",
+   "title": "St. Joseph's Cathedral",
+   "type": "sight"
+  },
   "cd31": {
    "opt": "",
    "q": "An Hoi Sculpture Garden, Hoi An",
@@ -167,23 +178,35 @@
    "leg": "walk|8|0.6|11:10am||Ngoc Son Temple, Hanoi",
    "time": "11:20am"
   },
+  "i4": {
+   "end": "7:55pm",
+   "leg": "grab|15|1.3|6:42pm|Walk out of the car-free zone to get picked up · bring a layer, it's about 13°C|",
+   "order": "No entry fee, just buy a drink · egg coffee is about 50,000 dong",
+   "q": "5 Tran Phu, Hanoi",
+   "spare": "",
+   "sub": "Railway Cafe, 5 Tran Phu · trains due about 7:30 and 7:50pm, sometimes 15 min late · not an official attraction, so sit where the cafe puts you and stay off the tracks · if guards turn you away, go straight to dinner",
+   "time": "7:00pm",
+   "title": "Train Street, from a cafe seat",
+   "type": "coffee",
+   "who": ""
+  },
   "i41": {
    "end": "9:20am",
    "leg": "grab|10|1.4|8:50am||JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
    "time": "9:00am"
   },
   "i5": {
-   "end": "3:45pm",
-   "leg": "grab|10|1.9|2:48pm||Omamori Spa, 48 Ngo Huyen, Hanoi",
-   "time": "3:00pm"
+   "end": "4:20pm",
+   "leg": "walk|6|0.4|3:52pm||",
+   "time": "3:58pm"
   },
   "i7": {
-   "end": "8:30pm",
-   "leg": "grab|10|1|7:10pm|Walk out of the car-free zone to get picked up, or stroll the whole way, 12 min and flat|",
-   "time": "7:30pm"
+   "end": "9:00pm",
+   "leg": "walk|10|0.75|7:58pm||",
+   "time": "8:10pm"
   },
   "i8": {
-   "end": "7:10pm",
+   "end": "6:40pm",
    "leg": "walk|2||6:12pm||",
    "sub": "Right outside the theatre, closed to traffic until midnight · stroll as far as Mom likes before dinner",
    "time": "6:15pm"
@@ -244,10 +267,10 @@
    "time": "1:20pm"
   },
   "mkt27": {
-   "end": "12:45pm",
-   "leg": "grab|10|1|11:50am|About a 12 min walk otherwise, so ride|",
+   "end": "2:20pm",
+   "leg": "grab|10|1|12:05pm||",
    "sub": "Dried fruit, candied ginger, tea, fabric upstairs · have a snack here, lunch is after the massages",
-   "time": "12:00pm"
+   "time": "12:15pm"
   },
   "moncheri": {
    "sub": "Fully paid, confirmed by BestPrice on Dec 26 · both passports in hand, they check you in with them · Lounge 34, Tuan Chau Marina · boat out to the ship at noon, safety talk, welcome drink · Ocean Suite Balcony · Janet at BestPrice, WhatsApp +84 797 668 678"
@@ -255,8 +278,33 @@
   "mulberry": {
    "hidden": true
   },
+  "murals27": {
+   "day": "2026-12-27",
+   "end": "3:50pm",
+   "leg": "walk|4|0.25|3:31pm||",
+   "q": "27 Phung Hung, Hanoi",
+   "status": "idea",
+   "sub": "Old Hanoi painted across the railway arches, start at 27 Phung Hung · right on the way to lunch · if the massage runs late, skip it now and look before dinner",
+   "time": "3:35pm",
+   "title": "Phung Hung mural street",
+   "type": "sight"
+  },
   "nap28": {
+   "leg": "walk|12|0.9|3:06pm||",
+   "time": "3:20pm",
    "title": "Rest at Lucien"
+  },
+  "nhaspa": {
+   "day": "2026-12-27",
+   "end": "3:30pm",
+   "leg": "walk|9|0.7|2:20pm||",
+   "order": "60 min each, at the same time · gentle for Mom: nhẹ thôi",
+   "q": "Nha Spa, 75 Hang Ma, Hanoi",
+   "status": "idea",
+   "sub": "75 Hang Ma, near the market · walk in, open until 10pm on Sundays · ask the price first and say you must be out by 3:30 · if it's full, Ngải Spa at 53B Lan Ong takes walk-ins",
+   "time": "2:30pm",
+   "title": "60-minute massages at Nhà Spa",
+   "type": "spa"
   },
   "nye": {
    "status": "booked",
@@ -285,7 +333,7 @@
   },
   "puppet": {
    "cancel": "No refund",
-   "leg": "walk|3||5:00pm|Round the corner from the hotel|Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
+   "leg": "walk|2|0.1|5:00pm||31 Lo Su, Hanoi",
    "status": "booked",
    "sub": "Booked for 2, rows 7 to 11 · the voucher isn't the ticket: swap it at 31 Lo Su by 4:50pm, or message the operator and be at the theatre by 5:05pm · about 50 min"
   },
@@ -297,6 +345,7 @@
   "rest27": {
    "end": "5:00pm",
    "leg": "grab|10||3:45pm|Lake streets are car-free, so the last bit may be on foot|Tuyet Bun Cha 34, 34 Hang Than, Hanoi",
+   "spare": "No time today. Use it if you skip the murals and lunch",
    "sub": "An hour off your feet before the show",
    "time": "4:00pm"
   },
@@ -319,16 +368,32 @@
    "title": "Cruise shuttle picks us up at Lucien"
   },
   "solo27": {
-   "spare": "You're getting a massage too now. Swap in one coffee during the 3:00 to 5:00pm rest if you like"
+   "spare": "Only if you skip something else today"
+  },
+  "solo28": {
+   "spare": "Only if you skip the cathedral"
   },
   "spa27": {
    "fix": 1,
+   "hidden": true,
    "leg": "grab|10|1.9|12:45pm|Gets you there early for a look at St. Joseph's Cathedral, round the corner|",
    "order": "Raahul: Deep Tissue, firm · Mom: Swedish, soft and gentle",
    "status": "booked",
    "sub": "48 Ngo Huyen, near St. Joseph's · 90 minutes each, separate rooms requested · cash or card, no tipping",
    "title": "Massages for both of you at Omamori",
    "who": ""
+  },
+  "swap27": {
+   "day": "2026-12-27",
+   "end": "4:50pm",
+   "fix": 1,
+   "leg": "grab|15|1.6|4:22pm|Lake streets are car-free, so the last bit may be on foot|",
+   "q": "31 Lo Su, Hanoi",
+   "status": "idea",
+   "sub": "31 Lo Su, by 4:50pm · 2 min on foot from the theatre · running late? Message the operator from the voucher and be at the theatre by 5:05pm",
+   "time": "4:40pm",
+   "title": "Swap the puppet voucher for tickets",
+   "type": "ticket"
   },
   "taka": {
    "day": "2027-01-02",
@@ -368,7 +433,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 27, 10:41am Vietnam"
+  "at": "Dec 27, 2:00pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -443,7 +508,7 @@
   "t-spa": {
    "due": "2026-12-30",
    "for": "Dec 31",
-   "how": "Omamori is booked for Dec 27 · still to book: Five Senses, Dec 31 at 2:45pm, 90 min",
+   "how": "Still to book: Five Senses, Dec 31 at 2:45pm, 90 min",
    "t": "Mom's massage in Hoi An"
   },
   "t-tamvi": {
@@ -466,6 +531,14 @@
    "t": "Print both e-visas",
    "u": "https://evisa.gov.vn/e-visa/search",
    "ul": "evisa.gov.vn"
+  },
+  "x-omamori": {
+   "due": "2026-12-27",
+   "for": "Dec 27",
+   "how": "WhatsApp them to cancel, booked for 2 under Mom's name",
+   "t": "Tell Omamori you missed the 1:15pm massages",
+   "tel": "+84 969 825 494",
+   "tl": "Omamori on WhatsApp"
   }
  }
 }

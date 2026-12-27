@@ -1839,6 +1839,18 @@
   "jwmarriott": [
    "saigon",
    "postoffice2"
+  ],
+  "nhaspa": [
+   "oldq3"
+  ],
+  "murals27": [
+   "oldq4"
+  ],
+  "swap27": [
+   "puppet2"
+  ],
+  "cathedral": [
+   "stjoseph"
   ]
  },
  "dishes": {
@@ -1936,8 +1948,8 @@
    105.84967
   ],
   "i4": [
-   21.03403,
-   105.84572
+   21.02996,
+   105.84359
   ],
   "i5": [
    21.04131,
@@ -2254,6 +2266,22 @@
   "jwmarriott": [
    10.78116,
    106.70066
+  ],
+  "nhaspa": [
+   21.037,
+   105.8453
+  ],
+  "murals27": [
+   21.03851,
+   105.84651
+  ],
+  "swap27": [
+   21.03142,
+   105.85422
+  ],
+  "cathedral": [
+   21.02865,
+   105.84886
   ]
  },
  "approx": [
@@ -2282,7 +2310,10 @@
   "jwmarriott",
   "sg01",
   "bk02",
-  "out02"
+  "out02",
+  "nhaspa",
+  "murals27",
+  "swap27"
  ],
  "guide": {
   "luklak": {
@@ -2308,6 +2339,34 @@
    ],
    "l": "JW Garden, a rooftop garden of over 1,000 square meters.",
    "x": "Tell the Grab driver The Apartments on Nguyen Du, not the main tower on Le Duan."
+  },
+  "nhaspa": {
+   "f": [
+    "Reviewers rate it 4.9 from 80 Tripadvisor reviews, and several mention same-day slots."
+   ],
+   "x": "Use the bathroom and drop your shopping bags with the desk before you start."
+  },
+  "murals27": {
+   "f": [
+    "Vietnamese and Korean artists painted the arches under the railway, and the street opened in February 2018.",
+    "There are 17 murals of old Hanoi, restored in 2024."
+   ],
+   "l": "The trains to Long Bien still run on the tracks overhead.",
+   "p": "Stand across the street to fit a whole arch in the frame."
+  },
+  "swap27": {
+   "f": [
+    "The voucher in your email isn't the ticket. The desk at 31 Lo Su swaps it."
+   ],
+   "x": "Have the voucher open on your phone before you get there."
+  },
+  "cathedral": {
+   "f": [
+    "It was consecrated on December 24, 1886, so it just turned 140.",
+    "Its pipe organ has 1,850 pipes and was a gift from the city of Itami, Japan, installed in 2022."
+   ],
+   "l": "The main doors usually open only for Mass, so look for the side gate.",
+   "x": "On weekdays Mass is around 6:15pm, if Mom would rather come for that."
   }
  }
 }
