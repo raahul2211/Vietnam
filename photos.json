@@ -1858,6 +1858,14 @@
   "hiddengem": [
    "phin",
    "tahien"
+  ],
+  "obama28": [
+   "buncha2",
+   "nem"
+  ],
+  "bunta27": [
+   "buncha",
+   "nem"
   ]
  },
  "dishes": {
@@ -2297,6 +2305,14 @@
   "hiddengem": [
    21.03359,
    105.85503
+  ],
+  "obama28": [
+   21.0181,
+   105.854
+  ],
+  "bunta27": [
+   21.0337,
+   105.8536
   ]
  },
  "approx": [
@@ -2328,7 +2344,9 @@
   "out02",
   "nhaspa",
   "murals27",
-  "swap27"
+  "swap27",
+  "obama28",
+  "bunta27"
  ],
  "guide": {
   "luklak": {
@@ -2397,6 +2415,21 @@
    ],
    "l": "The rooftop, if Mom is up for more stairs.",
    "x": "The entrance is easy to miss: look for alley 3B on Hang Tre."
+  },
+  "obama28": {
+   "f": [
+    "Barack Obama and Anthony Bourdain ate bún chả here in May 2016, sitting on plastic stools with cold Hanoi beer.",
+    "The restaurant kept their table and put it behind glass."
+   ],
+   "l": "The preserved table upstairs, and photos of the visit on the walls.",
+   "x": "The Combo Obama is bún chả, a seafood spring roll and a Hanoi beer. Cards are accepted."
+  },
+  "bunta27": {
+   "f": [
+    "Bún chả is Hanoi's own dish: grilled pork patties and belly in a light, sweet fish-sauce broth, with noodles and herbs."
+   ],
+   "l": "Nem cua bể, the crab spring rolls named on the sign.",
+   "x": "Upstairs has sunken tables where shoes come off. Ask for downstairs if that's a pain."
   }
  }
 }
