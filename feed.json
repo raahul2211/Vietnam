@@ -18,6 +18,18 @@
   {
    "at": "2026-12-27",
    "kind": "changed",
+   "text": "The Note Coffee added tonight at 6:17pm, between the puppets and Train Street",
+   "id": "notecoffee"
+  },
+  {
+   "at": "2026-12-27",
+   "kind": "changed",
+   "text": "Hidden Gem Coffee added on Monday at 4:20pm, in place of Cà Phê Duy Trí",
+   "id": "hiddengem"
+  },
+  {
+   "at": "2026-12-27",
+   "kind": "changed",
    "text": "Massages are now 60 min at Nhà Spa, 75 Hang Ma, at 2:30pm",
    "id": "nhaspa"
   },
@@ -242,21 +254,14 @@
    "kind": "waiting",
    "text": "Immigration sent Raahul's e-visa back: they need the full passport photo page again, bottom two lines included",
    "id": "vn680"
-  },
-  {
-   "at": "2026-12-23",
-   "kind": "info",
-   "text": "Free cancellation at Lucien ended at midnight, the booking is now nonrefundable",
-   "id": "lucien"
-  },
-  {
-   "at": "2026-12-22",
-   "kind": "info",
-   "text": "Janet: cruise pickup in Hanoi is around 8am on Dec 29, transfer details come the night before",
-   "id": "shuttle"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 27, 2:02pm Vietnam",
+   "ok": true,
+   "note": "Two cafes added: The Note Coffee tonight at 6:17pm, Hidden Gem on Monday at 4:20pm."
+  },
   {
    "at": "Dec 27, 1:57pm Vietnam",
    "ok": true,
@@ -351,11 +356,6 @@
    "at": "Dec 26, 6:31am Vietnam",
    "ok": true,
    "note": "Grab drop-off and the rush visa are settled. Added Mom's Malaysia arrival card to the to-dos."
-  },
-  {
-   "at": "Dec 26, 6:22am Vietnam",
-   "ok": true,
-   "note": "One pre-arrival form is in. No word yet from Lucien or Janet by email. Rate updated to 26,100."
   }
  ]
 }

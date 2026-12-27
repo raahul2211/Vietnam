@@ -1851,6 +1851,13 @@
   ],
   "cathedral": [
    "stjoseph"
+  ],
+  "notecoffee": [
+   "phin"
+  ],
+  "hiddengem": [
+   "phin",
+   "tahien"
   ]
  },
  "dishes": {
@@ -2282,6 +2289,14 @@
   "cathedral": [
    21.02865,
    105.84886
+  ],
+  "notecoffee": [
+   21.03162,
+   105.85084
+  ],
+  "hiddengem": [
+   21.03359,
+   105.85503
   ]
  },
  "approx": [
@@ -2367,6 +2382,21 @@
    ],
    "l": "The main doors usually open only for Mass, so look for the side gate.",
    "x": "On weekdays Mass is around 6:15pm, if Mom would rather come for that."
+  },
+  "notecoffee": {
+   "f": [
+    "Walls, ceiling, tables and chairs are covered in notes left by guests.",
+    "It sits on a corner looking toward Hoan Kiem Lake, with more notes on each floor."
+   ],
+   "x": "Ask for sticky notes and a pen when you order."
+  },
+  "hiddengem": {
+   "f": [
+    "The cafe is furnished with recycled knick-knacks.",
+    "You walk past parked motorbikes on the ground floor and climb to the counter."
+   ],
+   "l": "The rooftop, if Mom is up for more stairs.",
+   "x": "The entrance is easy to miss: look for alley 3B on Hang Tre."
   }
  }
 }
