@@ -10,6 +10,16 @@
    "time": "11:45pm",
    "title": "Grab into the city, about 40 min"
   },
+  "beer27": {
+   "day": "2026-12-27",
+   "end": "2:20pm",
+   "q": "TK Local Craft Beer, 12 Dinh Liet, Hanoi",
+   "status": "idea",
+   "sub": "Craft beer in the Old Quarter, before the massages · listed at 12 Dinh Liet",
+   "time": "1:45pm",
+   "title": "TK Local Craft Beer",
+   "type": "food"
+  },
   "belmarina": {
    "cancel": "Nonrefundable",
    "day": "2026-12-30",
@@ -302,7 +312,7 @@
    "time": "1:20pm"
   },
   "mkt27": {
-   "end": "2:20pm",
+   "end": "1:35pm",
    "leg": "grab|10|1|12:05pm||",
    "sub": "Dried fruit, candied ginger, tea, fabric upstairs · have a snack here, lunch is after the massages",
    "time": "12:15pm"
@@ -344,6 +354,7 @@
   "notecoffee": {
    "day": "2026-12-27",
    "end": "6:40pm",
+   "hidden": true,
    "leg": "walk|5|0.35|6:12pm||",
    "order": "Coconut coffee to share, you'll get a drink at Train Street too",
    "q": "The Note Coffee, 64 Luong Van Can, Hanoi",
@@ -368,6 +379,16 @@
    "time": "1:45pm",
    "title": "Bún chả where Obama ate, Hương Liên",
    "type": "food"
+  },
+  "once27": {
+   "day": "2026-12-27",
+   "end": "4:20pm",
+   "q": "Us by Oncê, 13 Lan Ong, Hanoi",
+   "status": "idea",
+   "sub": "13 Lan Ong, in the Old Quarter · a stop after the massages",
+   "time": "3:52pm",
+   "title": "Us by Oncê",
+   "type": "coffee"
   },
   "out02": {
    "end": "11:45am",
@@ -469,6 +490,17 @@
   "tamvi": {
    "hidden": true
   },
+  "tart27": {
+   "day": "2026-12-27",
+   "end": "12:10pm",
+   "order": "Caramel egg tart",
+   "q": "Gold Crisp Cafe, Hanoi",
+   "status": "idea",
+   "sub": "A warm egg tart on the way to the market",
+   "time": "11:55am",
+   "title": "Caramel egg tart at Gold Crisp",
+   "type": "food"
+  },
   "tehdar": {
    "q": "Lune Center for the Performing Arts, 1A Nguyen Phuc Chu, Hoi An",
    "status": "booked",
@@ -492,7 +524,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 27, 7:35pm Vietnam"
+  "at": "Dec 27, 7:45pm Vietnam"
  },
  "todo": {
   "r-lucien": true,

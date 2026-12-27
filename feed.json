@@ -18,6 +18,12 @@
   {
    "at": "2026-12-27",
    "kind": "changed",
+   "text": "Added what you really did today: egg tart at Gold Crisp, TK Local Craft Beer and Us by Oncê",
+   "id": "tart27"
+  },
+  {
+   "at": "2026-12-27",
+   "kind": "changed",
    "text": "Train Street tonight at 8:50pm, trains due about 9:15, 9:30 and 10:00pm",
    "id": "i4"
   },
@@ -248,15 +254,14 @@
    "kind": "changed",
    "text": "Taking a Grab from Noi Bai on Dec 26 instead of the hotel car",
    "id": "arrive"
-  },
-  {
-   "at": "2026-12-25",
-   "kind": "booked",
-   "text": "Private car from Tuan Chau harbor to Cat Bi Airport is booked for Dec 30",
-   "id": "car-hph"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 27, 7:43pm Vietnam",
+   "ok": true,
+   "note": "Today's page now matches what really happened, with Train Street still to come."
+  },
   {
    "at": "Dec 27, 7:35pm Vietnam",
    "ok": true,
@@ -351,11 +356,6 @@
    "at": "Dec 26, 4:07pm Vietnam",
    "ok": true,
    "note": "Using Grab on Dec 30 into Hoi An and on Jan 1 to Da Nang, so no cars to book."
-  },
-  {
-   "at": "Dec 26, 3:55pm Vietnam",
-   "ok": true,
-   "note": "Tomorrow starts at 10:00am after breakfast. Every day now has time for the hotel breakfast."
   }
  ]
 }
