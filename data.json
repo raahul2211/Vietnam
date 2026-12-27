@@ -211,13 +211,13 @@
    "time": "11:20am"
   },
   "i4": {
-   "end": "7:55pm",
-   "leg": "grab|15||6:42pm|Walk out of the car-free zone to get picked up · bring a layer, it's about 13°C|",
+   "end": "9:50pm",
+   "leg": "walk|20||8:30pm|Bring a layer, it's about 12°C. Grab home after|Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "order": "No entry fee, just buy a drink · egg coffee is about 50,000 dong",
    "q": "5 Tran Phu, Hanoi",
-   "spare": "Skipped for bún chả tonight; there are later trains if you still want one",
-   "sub": "Railway Cafe, 5 Tran Phu · trains due about 7:30 and 7:50pm, sometimes 15 min late · not an official attraction, so sit where the cafe puts you and stay off the tracks · if guards turn you away, go straight to dinner",
-   "time": "7:00pm",
+   "spare": "",
+   "sub": "Railway Cafe, 5 Tran Phu · trains due about 9:15, 9:30 and 10:00pm, often 5 to 30 min late · not an official attraction, so sit where the cafe puts you and stay off the tracks · if guards turn you away, watch from the Tran Phu crossing",
+   "time": "8:50pm",
    "title": "Train Street, from a cafe seat",
    "type": "coffee",
    "who": ""
@@ -492,7 +492,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 27, 7:15pm Vietnam"
+  "at": "Dec 27, 7:35pm Vietnam"
  },
  "todo": {
   "r-lucien": true,

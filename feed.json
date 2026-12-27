@@ -18,6 +18,12 @@
   {
    "at": "2026-12-27",
    "kind": "changed",
+   "text": "Train Street tonight at 8:50pm, trains due about 9:15, 9:30 and 10:00pm",
+   "id": "i4"
+  },
+  {
+   "at": "2026-12-27",
+   "kind": "changed",
    "text": "Monday lunch is now Bún Chả Hương Liên, where Obama ate, at 1:45pm",
    "id": "obama28"
   },
@@ -248,15 +254,14 @@
    "kind": "booked",
    "text": "Private car from Tuan Chau harbor to Cat Bi Airport is booked for Dec 30",
    "id": "car-hph"
-  },
-  {
-   "at": "2026-12-25",
-   "kind": "info",
-   "text": "Immigration emailed that Raahul's e-visa has been processed",
-   "id": "vn680"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 27, 7:35pm Vietnam",
+   "ok": true,
+   "note": "Train Street is back on tonight, after dinner."
+  },
   {
    "at": "Dec 27, 7:09pm Vietnam",
    "ok": true,
@@ -351,11 +356,6 @@
    "at": "Dec 26, 3:55pm Vietnam",
    "ok": true,
    "note": "Tomorrow starts at 10:00am after breakfast. Every day now has time for the hotel breakfast."
-  },
-  {
-   "at": "Dec 26, 3:41pm Vietnam",
-   "ok": true,
-   "note": "VN 680 now lands 11:05pm. Fast track is booked and Lucien has a twin room ready for a late arrival."
   }
  ]
 }
