@@ -1451,6 +1451,17 @@
    "w": 1400,
    "h": 1049,
    "c": "#929dab"
+  },
+  "mine-eggtart": {
+   "cap": "Raahul and a caramel egg tart",
+   "by": "Raahul and Mom",
+   "lic": "Our own photo",
+   "licurl": "",
+   "page": "https://raahul2211.github.io/Vietnam/",
+   "city": "hanoi",
+   "w": 1050,
+   "h": 1400,
+   "c": "#8b7c67"
   }
  },
  "stops": {
@@ -1868,7 +1879,7 @@
    "nem"
   ],
   "tart27": [
-   "oldq3"
+   "mine-eggtart"
   ],
   "beer27": [
    "tahien"
