@@ -167,7 +167,7 @@
    "cost": "Listed before VAT: foot massage from 290,000 dong, relaxing massage from 590,000",
    "day": "2026-12-28",
    "end": "5:40pm",
-   "leg": "walk|8||4:25pm|Or a short Grab|27 Phung Hung, Hanoi",
+   "leg": "walk|8|0.63|4:25pm||27 Phung Hung, Hanoi",
    "opt": "",
    "order": "Foot massage, or a 65-minute relaxing massage · gentle: nhẹ thôi",
    "q": "Ngai Spa, 53B Lan Ong, Hanoi",
@@ -185,12 +185,12 @@
    "day": "2026-12-28",
    "end": "5:25pm",
    "hidden": false,
-   "leg": "walk|5|0.35|4:25pm||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
+   "leg": "walk|5|0.35|4:50pm||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "order": "Coconut coffee or salt coffee",
    "q": "Hidden Gem Coffee, 3B Hang Tre, Hanoi",
    "status": "idea",
    "sub": "Down the alley at 3B Hang Tre, while Mom has her massage · built from recycled odds and ends · the counter is a few flights up · listed 7am to 10pm daily",
-   "time": "4:30pm",
+   "time": "4:55pm",
    "title": "Hidden Gem Coffee",
    "type": "coffee",
    "who": "raahul"
@@ -366,20 +366,20 @@
   "murals28": {
    "day": "2026-12-28",
    "end": "4:25pm",
-   "leg": "grab|15||3:50pm|Mom gets out here, Raahul stays in the car with the bags|Temple of Literature, Hanoi",
+   "leg": "grab|15||3:50pm|Too far to walk with bags, it's about 33 min on foot|Temple of Literature, Hanoi",
    "q": "27 Phung Hung, Hanoi",
    "status": "idea",
-   "sub": "Old Hanoi painted across the railway arches, start at 27 Phung Hung · free, outdoors · then about 8 min on foot to the spa",
+   "sub": "Old Hanoi painted across the railway arches, start at 27 Phung Hung · free, outdoors · see it together with the bags, then walk to the spa",
    "time": "4:05pm",
    "title": "Phung Hung mural street",
    "type": "sight",
-   "who": "mom"
+   "who": ""
   },
   "nap28": {
-   "end": "4:25pm",
-   "leg": "grab|10||4:05pm|Same car, add Lucien as the last stop|27 Phung Hung, Hanoi",
+   "end": "4:50pm",
+   "leg": "walk|9|0.66|4:36pm|Or a short Grab if the bags are heavy|Ngai Spa, 53B Lan Ong, Hanoi",
    "sub": "Leave the ceramics in the room, then coffee round the corner",
-   "time": "4:15pm",
+   "time": "4:45pm",
    "title": "Drop the bags at Lucien",
    "who": "raahul"
   },
@@ -443,7 +443,7 @@
   },
   "pack28": {
    "end": "6:45pm",
-   "leg": "grab|10||5:43pm|Or walk it|Ngai Spa, 53B Lan Ong, Hanoi",
+   "leg": "walk|9|0.66|5:43pm|Or a short Grab|Ngai Spa, 53B Lan Ong, Hanoi",
    "time": "5:55pm"
   },
   "pizza4ps": {
@@ -570,7 +570,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 28, 1:52pm Vietnam"
+  "at": "Dec 28, 1:54pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
