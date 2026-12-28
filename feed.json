@@ -258,6 +258,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 29, 6:21am Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Both open items for JW Marriott on Jan 1 still stand."
+  },
+  {
    "at": "Dec 28, 6:26pm Vietnam",
    "ok": true,
    "note": "No new trip emails. Both open items for JW Marriott on Jan 1 still stand."
@@ -351,11 +356,6 @@
    "at": "Dec 27, 10:29am Vietnam",
    "ok": true,
    "note": "Lunch moved to after the massages, so the lake and temple come first this morning."
-  },
-  {
-   "at": "Dec 27, 6:26am Vietnam",
-   "ok": true,
-   "note": "The Saigon hotel is now JW Marriott, The Apartments, instead of Hotel Grand Saigon."
   }
  ]
 }
