@@ -166,14 +166,14 @@
   "flex28": {
    "cost": "Listed before VAT: foot massage from 290,000 dong, relaxing massage from 590,000",
    "day": "2026-12-28",
-   "end": "5:40pm",
-   "leg": "walk|8|0.63|4:25pm||27 Phung Hung, Hanoi",
+   "end": "5:45pm",
+   "leg": "walk|8|0.63|4:30pm||27 Phung Hung, Hanoi",
    "opt": "",
    "order": "Foot massage, or a 65-minute relaxing massage · gentle: nhẹ thôi",
    "q": "Ngai Spa, 53B Lan Ong, Hanoi",
    "status": "idea",
-   "sub": "53B Lan Ong · not booked yet, WhatsApp +84 966 655 625 to hold 4:35pm · takes Visa, Mastercard and walk-ins, 11am to 10pm · backup: Orient Spa, 113 Hang Bong, also takes cards, 10am to 10pm, +84 866 903 499 · Raahul meets her here at 5:40",
-   "time": "4:35pm",
+   "sub": "53B Lan Ong · not booked yet, WhatsApp +84 966 655 625 to hold 4:40pm · takes Visa, Mastercard and walk-ins, 11am to 10pm · backup: Orient Spa, 113 Hang Bong, also takes cards, 10am to 10pm, +84 866 903 499 · Raahul meets her here at 5:45",
+   "time": "4:40pm",
    "title": "Mom's massage at Ngải Spa",
    "type": "spa",
    "who": "mom"
@@ -183,14 +183,14 @@
   },
   "hiddengem": {
    "day": "2026-12-28",
-   "end": "5:25pm",
+   "end": "5:30pm",
    "hidden": false,
-   "leg": "walk|5|0.35|4:50pm||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
+   "leg": "walk|5|0.35|4:55pm||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "order": "Coconut coffee or salt coffee",
    "q": "Hidden Gem Coffee, 3B Hang Tre, Hanoi",
    "status": "idea",
    "sub": "Down the alley at 3B Hang Tre, while Mom has her massage · built from recycled odds and ends · the counter is a few flights up · listed 7am to 10pm daily",
-   "time": "4:55pm",
+   "time": "5:00pm",
    "title": "Hidden Gem Coffee",
    "type": "coffee",
    "who": "raahul"
@@ -218,10 +218,10 @@
    "type": "food"
   },
   "i10": {
-   "end": "3:50pm",
-   "leg": "grab|15||2:40pm||24 Le Van Huu, Hanoi",
+   "end": "4:00pm",
+   "leg": "grab|15||2:55pm||24 Le Van Huu, Hanoi",
    "sub": "Vietnam's first university, flat courtyards · closes 5pm, last entry 4:30, 70,000 dong each, bring cash · you'll have the ceramics with you, so take turns sitting with the bags",
-   "time": "3:00pm"
+   "time": "3:10pm"
   },
   "i12": {
    "hidden": true
@@ -365,21 +365,21 @@
   },
   "murals28": {
    "day": "2026-12-28",
-   "end": "4:25pm",
-   "leg": "grab|15||3:50pm|Too far to walk with bags, it's about 33 min on foot|Temple of Literature, Hanoi",
+   "end": "4:30pm",
+   "leg": "grab|15||4:00pm|Too far to walk with bags, it's about 33 min on foot|Temple of Literature, Hanoi",
    "q": "27 Phung Hung, Hanoi",
    "status": "idea",
    "sub": "Old Hanoi painted across the railway arches, start at 27 Phung Hung · free, outdoors · see it together with the bags, then walk to the spa",
-   "time": "4:05pm",
+   "time": "4:15pm",
    "title": "Phung Hung mural street",
    "type": "sight",
    "who": ""
   },
   "nap28": {
-   "end": "4:50pm",
-   "leg": "walk|9|0.66|4:36pm|Or a short Grab if the bags are heavy|Ngai Spa, 53B Lan Ong, Hanoi",
+   "end": "4:55pm",
+   "leg": "walk|9|0.66|4:41pm|Or a short Grab if the bags are heavy|Ngai Spa, 53B Lan Ong, Hanoi",
    "sub": "Leave the ceramics in the room, then coffee round the corner",
-   "time": "4:45pm",
+   "time": "4:50pm",
    "title": "Drop the bags at Lucien",
    "who": "raahul"
   },
@@ -414,13 +414,13 @@
   },
   "obama28": {
    "day": "2026-12-28",
-   "end": "2:40pm",
-   "leg": "grab|40||1:20pm||Bat Trang Pottery Museum, 28 Bat Trang, Hanoi",
+   "end": "2:55pm",
+   "leg": "grab|40||1:40pm||Bat Trang Pottery Museum, 28 Bat Trang, Hanoi",
    "order": "Combo Obama: bún chả, a seafood spring roll and a Hanoi beer",
    "q": "Bun Cha Huong Lien, 24 Le Van Huu, Hanoi",
    "status": "idea",
    "sub": "24 Le Van Huu, south of the lake · where Obama and Anthony Bourdain ate in 2016 · listed 8am to 8pm · takes cards · if the line's over 20 minutes, eat nearby",
-   "time": "2:00pm",
+   "time": "2:20pm",
    "title": "Bún chả where Obama ate, Hương Liên",
    "type": "food"
   },
@@ -443,8 +443,8 @@
   },
   "pack28": {
    "end": "6:45pm",
-   "leg": "walk|9|0.66|5:43pm|Or a short Grab|Ngai Spa, 53B Lan Ong, Hanoi",
-   "time": "5:55pm"
+   "leg": "walk|9|0.66|5:48pm|Or a short Grab|Ngai Spa, 53B Lan Ong, Hanoi",
+   "time": "6:00pm"
   },
   "pizza4ps": {
    "day": "2027-01-02",
@@ -570,7 +570,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 28, 1:54pm Vietnam"
+  "at": "Dec 28, 1:58pm Vietnam"
  },
  "todo": {
   "r-lucien": true,

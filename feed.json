@@ -18,19 +18,25 @@
   {
    "at": "2026-12-28",
    "kind": "changed",
-   "text": "Phung Hung murals added today at 4:05pm, together, right after the temple",
+   "text": "Bún chả now 2:20pm, Temple of Literature 3:10pm",
+   "id": "obama28"
+  },
+  {
+   "at": "2026-12-28",
+   "kind": "changed",
+   "text": "Phung Hung murals added today at 4:15pm, together, right after the temple",
    "id": "murals28"
   },
   {
    "at": "2026-12-28",
    "kind": "changed",
-   "text": "Mom's massage moves to 4:35pm at Ngải Spa, not booked yet",
+   "text": "Mom's massage moves to 4:40pm at Ngải Spa, not booked yet",
    "id": "flex28"
   },
   {
    "at": "2026-12-28",
    "kind": "changed",
-   "text": "Hidden Gem Coffee is back at 4:30pm for Raahul",
+   "text": "Hidden Gem Coffee is back at 5:00pm for Raahul",
    "id": "hiddengem"
   },
   {
@@ -248,15 +254,14 @@
    "kind": "changed",
    "text": "Dec 28 has a full hotel breakfast, bánh cuốn is now optional",
    "id": "bk28"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "info",
-   "text": "The fast track operator has your booking and is registering you",
-   "id": "fasttrack"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 28, 1:55pm Vietnam",
+   "ok": true,
+   "note": "Lunch is now about 2:20pm, so the temple, murals and massage each move back a little."
+  },
   {
    "at": "Dec 28, 1:53pm Vietnam",
    "ok": true,
@@ -351,11 +356,6 @@
    "at": "Dec 27, 12:49am Vietnam",
    "ok": true,
    "note": "You've landed. Sunday starts slower: breakfast, then leave at 10:25am."
-  },
-  {
-   "at": "Dec 26, 7:00pm Vietnam",
-   "ok": true,
-   "note": "Monday dinner is now Luk Lak at 7:00pm. Tầm Vị was full."
   }
  ]
 }
