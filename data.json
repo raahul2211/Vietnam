@@ -46,7 +46,7 @@
   },
   "bk28": {
    "end": "9:15am",
-   "sub": "Buffet, until 10am · the first stop is 9:45am",
+   "sub": "Buffet, until 10am · leave for Bat Trang at 9:30am",
    "time": "8:35am",
    "title": "Breakfast at Lucien"
   },
@@ -57,9 +57,11 @@
    "title": "Breakfast at Bel Marina"
   },
   "bt": {
-   "end": "1:30pm",
-   "leg": "grab|40|17|11:00am|Book the ride back 10 min before you're done; fewer cars wait out here|Craft Link, 51 Van Mieu, Hanoi",
-   "time": "11:40am"
+   "end": "12:00pm",
+   "leg": "grab|40|13.7|9:30am|Book the ride back 10 min before you're done; fewer cars wait out here|Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
+   "q": "Bat Trang Pottery Museum, 28 Bat Trang, Hanoi",
+   "sub": "Set the Grab to the Bat Trang Pottery Museum, 28 Bát Tràng (Trung tâm Tinh hoa Làng nghề Việt) · pottery workshop in the basement, do that first · then browse the pottery market close by · bring cash, many stalls don't take cards",
+   "time": "10:10am"
   },
   "bunta27": {
    "day": "2026-12-27",
@@ -98,7 +100,7 @@
   "cathedral": {
    "day": "2026-12-28",
    "end": "3:25pm",
-   "leg": "grab|10||2:50pm||24 Le Van Huu, Hanoi",
+   "leg": "grab|10||2:50pm||Craft Link, 51 Van Mieu, Hanoi",
    "q": "St. Joseph's Cathedral, Hanoi",
    "status": "idea",
    "sub": "Usually open to visitors about 2 to 5pm on weekdays, not officially posted · go in by the side gate on the left · free · cover shoulders and knees",
@@ -213,9 +215,9 @@
    "type": "food"
   },
   "i10": {
-   "end": "11:00am",
-   "leg": "grab|15||9:30am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
-   "time": "9:45am"
+   "end": "2:50pm",
+   "leg": "grab|15|2.7|1:20pm||24 Le Van Huu, Hanoi",
+   "time": "1:35pm"
   },
   "i12": {
    "hidden": true
@@ -393,13 +395,13 @@
   },
   "obama28": {
    "day": "2026-12-28",
-   "end": "2:50pm",
-   "leg": "grab|40||1:30pm||Bat Trang Ceramic Village, Hanoi",
+   "end": "1:20pm",
+   "leg": "grab|40|15.2|12:00pm||Bat Trang Pottery Museum, 28 Bat Trang, Hanoi",
    "order": "Combo Obama: bún chả, a seafood spring roll and a Hanoi beer",
    "q": "Bun Cha Huong Lien, 24 Le Van Huu, Hanoi",
    "status": "idea",
-   "sub": "24 Le Van Huu, south of the lake · where Obama and Anthony Bourdain ate in 2016 · listed 8am to 8pm · takes cards · fine to miss: if you're still in Bat Trang at 2:00pm, eat there instead",
-   "time": "2:10pm",
+   "sub": "24 Le Van Huu, south of the lake · where Obama and Anthony Bourdain ate in 2016 · listed 8am to 8pm · takes cards · fine to miss: if you're still in Bat Trang at 1:00pm, eat there instead",
+   "time": "12:40pm",
    "title": "Bún chả where Obama ate, Hương Liên",
    "type": "food"
   },
@@ -547,7 +549,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 28, 9:05am Vietnam"
+  "at": "Dec 28, 9:18am Vietnam"
  },
  "todo": {
   "r-lucien": true,

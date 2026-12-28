@@ -18,6 +18,18 @@
   {
    "at": "2026-12-28",
    "kind": "changed",
+   "text": "Bat Trang is first today at 10:10am, with the drop-off corrected to the pottery museum",
+   "id": "bt"
+  },
+  {
+   "at": "2026-12-28",
+   "kind": "changed",
+   "text": "Obama's bún chả is now 12:40pm and the Temple of Literature 1:35pm",
+   "id": "obama28"
+  },
+  {
+   "at": "2026-12-28",
+   "kind": "changed",
    "text": "Flex Time added today at 5:05pm: a massage or shopping for Mom, if she wants",
    "id": "flex28"
   },
@@ -242,21 +254,14 @@
    "kind": "info",
    "text": "BestPrice confirmed the cruise and the Dec 30 car are fully paid",
    "id": "moncheri"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "info",
-   "text": "Janet confirmed the Dec 29 pickup at Lucien, around 8:00am",
-   "id": "shuttle"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "changed",
-   "text": "Dec 30 car meets you at the harbor around 11:30am, 40 minutes later than planned, so lunch is about 80 minutes",
-   "id": "car-hph"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 28, 9:11am Vietnam",
+   "ok": true,
+   "note": "Bat Trang is first today, with the right drop-off. Obama lunch is 12:40pm, the temple 1:35pm."
+  },
   {
    "at": "Dec 28, 9:03am Vietnam",
    "ok": true,
@@ -351,11 +356,6 @@
    "at": "Dec 26, 5:08pm Vietnam",
    "ok": true,
    "note": "New Year's Eve dinner at Morning Glory is confirmed for 9:00pm."
-  },
-  {
-   "at": "Dec 26, 4:43pm Vietnam",
-   "ok": true,
-   "note": "Massages for both of you are booked for tomorrow at 1:15pm, and the puppet voucher is in."
   }
  ]
 }
