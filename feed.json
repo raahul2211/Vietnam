@@ -258,6 +258,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 28, 6:26pm Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Both open items for JW Marriott on Jan 1 still stand."
+  },
+  {
    "at": "Dec 28, 2:08pm Vietnam",
    "ok": true,
    "note": "After the temple, Mom does the murals and a massage, Raahul does the cathedral and coffee."
@@ -351,11 +356,6 @@
    "at": "Dec 27, 6:26am Vietnam",
    "ok": true,
    "note": "The Saigon hotel is now JW Marriott, The Apartments, instead of Hotel Grand Saigon."
-  },
-  {
-   "at": "Dec 27, 12:56am Vietnam",
-   "ok": true,
-   "note": "Saturday in Saigon now has Takashimaya instead of Binh Tay Market."
   }
  ]
 }
