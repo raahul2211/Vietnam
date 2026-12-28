@@ -1890,6 +1890,9 @@
   "flex28": [
    "oldq3",
    "oldq4"
+  ],
+  "murals28": [
+   "oldq4"
   ]
  },
  "dishes": {
@@ -2353,6 +2356,10 @@
   "flex28": [
    21.03535,
    105.84882
+  ],
+  "murals28": [
+   21.03851,
+   105.84651
   ]
  },
  "approx": [
@@ -2388,7 +2395,8 @@
   "bunta27",
   "tart27",
   "beer27",
-  "flex28"
+  "flex28",
+  "murals28"
  ],
  "guide": {
   "luklak": {
@@ -2455,7 +2463,7 @@
     "The cafe is furnished with recycled knick-knacks.",
     "You walk past parked motorbikes on the ground floor and climb to the counter."
    ],
-   "l": "The rooftop, if Mom is up for more stairs.",
+   "l": "The rooftop, if you're up for more stairs.",
    "x": "The entrance is easy to miss: look for alley 3B on Hang Tre."
   },
   "obama28": {
@@ -2494,7 +2502,15 @@
    "f": [
     "Ngải Spa takes walk-ins, but says evenings are when a booking helps most."
    ],
-   "x": "Message them on WhatsApp at lunch to hold a 5:10pm slot, and pack the cruise bag during the 3:40 rest."
+   "x": "Message them on WhatsApp now to hold a 4:35pm slot, and ask for 60 minutes."
+  },
+  "murals28": {
+   "f": [
+    "Vietnamese and Korean artists painted the arches under the railway, and the street opened in February 2018.",
+    "There are 17 murals of old Hanoi, restored in 2024."
+   ],
+   "l": "The trains to Long Bien still run on the tracks overhead.",
+   "p": "Stand across the street to fit a whole arch in the frame."
   }
  }
 }

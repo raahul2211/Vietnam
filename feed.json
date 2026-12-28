@@ -18,6 +18,24 @@
   {
    "at": "2026-12-28",
    "kind": "changed",
+   "text": "Phung Hung murals added today at 4:05pm for Mom, while Raahul takes the bags to Lucien",
+   "id": "murals28"
+  },
+  {
+   "at": "2026-12-28",
+   "kind": "changed",
+   "text": "Mom's massage moves to 4:35pm at Ngải Spa, not booked yet",
+   "id": "flex28"
+  },
+  {
+   "at": "2026-12-28",
+   "kind": "changed",
+   "text": "Hidden Gem Coffee is back at 4:30pm for Raahul",
+   "id": "hiddengem"
+  },
+  {
+   "at": "2026-12-28",
+   "kind": "changed",
    "text": "Obama lunch is 2:00pm and the Temple of Literature 3:00pm, it closes at 5:00pm. Cathedral and Hidden Gem Coffee dropped",
    "id": "i10"
   },
@@ -236,27 +254,14 @@
    "kind": "info",
    "text": "The fast track operator has your booking and is registering you",
    "id": "fasttrack"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "changed",
-   "text": "VN 680 moved to 8:45pm, landing 11:05pm in Hanoi",
-   "id": "vn680"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "booked",
-   "text": "Fast track at Noi Bai is booked for tonight",
-   "id": "fasttrack"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "info",
-   "text": "Lucien arranged a twin room, reception is open all night and staff will meet your Grab",
-   "id": "lucien"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 28, 1:48pm Vietnam",
+   "ok": true,
+   "note": "After the temple, Mom sees the Phung Hung murals while Raahul takes the bags to Lucien."
+  },
   {
    "at": "Dec 28, 1:03pm Vietnam",
    "ok": true,
@@ -351,11 +356,6 @@
    "at": "Dec 26, 7:00pm Vietnam",
    "ok": true,
    "note": "Monday dinner is now Luk Lak at 7:00pm. Tầm Vị was full."
-  },
-  {
-   "at": "Dec 26, 6:22pm Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Added the fast track operator's WhatsApp number from the voucher."
   }
  ]
 }

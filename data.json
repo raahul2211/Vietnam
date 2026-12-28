@@ -166,15 +166,15 @@
   "flex28": {
    "cost": "Listed before VAT: foot massage from 290,000 dong, relaxing massage from 590,000",
    "day": "2026-12-28",
-   "end": "6:15pm",
-   "leg": "grab|10||4:55pm|Raahul can do the bridge at sunset meanwhile, or join her|Hidden Gem Coffee, 3B Hang Tre, Hanoi",
-   "opt": "Flex Time",
+   "end": "5:40pm",
+   "leg": "walk|8||4:25pm|Or a short Grab|27 Phung Hung, Hanoi",
+   "opt": "",
    "order": "Foot massage, or a 65-minute relaxing massage · gentle: nhẹ thôi",
    "q": "Ngai Spa, 53B Lan Ong, Hanoi",
    "status": "idea",
-   "sub": "Massage: Ngải Spa, 53B Lan Ong, takes Visa, Mastercard and walk-ins, 11am to 10pm, WhatsApp +84 966 655 625 · backup: Orient Spa, 113 Hang Bong, also takes cards, 10am to 10pm, +84 866 903 499 · Shopping: Hang Gai silk shops to about 8pm, Hang Bac silver to about 9pm, ask about cards · back at Lucien by 6:30, dinner is at 7:00",
-   "time": "5:05pm",
-   "title": "Flex Time: massage or shopping, if Mom wants",
+   "sub": "53B Lan Ong · not booked yet, WhatsApp +84 966 655 625 to hold 4:35pm · takes Visa, Mastercard and walk-ins, 11am to 10pm · backup: Orient Spa, 113 Hang Bong, also takes cards, 10am to 10pm, +84 866 903 499 · Raahul meets her here at 5:40",
+   "time": "4:35pm",
+   "title": "Mom's massage at Ngải Spa",
    "type": "spa",
    "who": "mom"
   },
@@ -183,16 +183,17 @@
   },
   "hiddengem": {
    "day": "2026-12-28",
-   "end": "4:55pm",
-   "hidden": true,
-   "leg": "walk|5|0.35|4:15pm||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
+   "end": "5:25pm",
+   "hidden": false,
+   "leg": "walk|5|0.35|4:25pm||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "order": "Coconut coffee or salt coffee",
    "q": "Hidden Gem Coffee, 3B Hang Tre, Hanoi",
    "status": "idea",
-   "sub": "Down the alley at 3B Hang Tre · built from recycled odds and ends · the counter is a few flights up, so take the stairs slowly with Mom · listed 7am to 10pm daily",
-   "time": "4:20pm",
+   "sub": "Down the alley at 3B Hang Tre, while Mom has her massage · built from recycled odds and ends · the counter is a few flights up · listed 7am to 10pm daily",
+   "time": "4:30pm",
    "title": "Hidden Gem Coffee",
-   "type": "coffee"
+   "type": "coffee",
+   "who": "raahul"
   },
   "hoatuc": {
    "cost": "₫₫ on Michelin's scale",
@@ -217,9 +218,9 @@
    "type": "food"
   },
   "i10": {
-   "end": "4:15pm",
+   "end": "3:50pm",
    "leg": "grab|15||2:40pm||24 Le Van Huu, Hanoi",
-   "sub": "Vietnam's first university, flat courtyards · closes 5pm in winter, tickets until about 4:30, bring cash · then Craft Link, 5 min on foot at 51 Van Mieu, for fair-trade textiles",
+   "sub": "Vietnam's first university, flat courtyards · closes 5pm, last entry 4:30, 70,000 dong each, bring cash · you'll have the ceramics with you, so take turns sitting with the bags",
    "time": "3:00pm"
   },
   "i12": {
@@ -229,7 +230,8 @@
    "spare": "Swap for Hidden Gem if you'd rather have the yogurt coffee"
   },
   "i15": {
-   "leg": "grab|10|1.3|4:58pm||Hidden Gem Coffee, 3B Hang Tre, Hanoi"
+   "leg": "grab|10|1.3|4:58pm||Hidden Gem Coffee, 3B Hang Tre, Hanoi",
+   "spare": "Only if you skip the coffee"
   },
   "i2": {
    "end": "11:10am",
@@ -361,11 +363,25 @@
    "title": "Phung Hung mural street",
    "type": "sight"
   },
+  "murals28": {
+   "day": "2026-12-28",
+   "end": "4:25pm",
+   "leg": "grab|15||3:50pm|Mom gets out here, Raahul stays in the car with the bags|Temple of Literature, Hanoi",
+   "q": "27 Phung Hung, Hanoi",
+   "status": "idea",
+   "sub": "Old Hanoi painted across the railway arches, start at 27 Phung Hung · free, outdoors · then about 8 min on foot to the spa",
+   "time": "4:05pm",
+   "title": "Phung Hung mural street",
+   "type": "sight",
+   "who": "mom"
+  },
   "nap28": {
-   "end": "4:55pm",
-   "leg": "grab|15||4:15pm||51 Van Mieu, Hanoi",
-   "time": "4:30pm",
-   "title": "Rest at Lucien"
+   "end": "4:25pm",
+   "leg": "grab|10||4:05pm|Same car, add Lucien as the last stop|27 Phung Hung, Hanoi",
+   "sub": "Leave the ceramics in the room, then coffee round the corner",
+   "time": "4:15pm",
+   "title": "Drop the bags at Lucien",
+   "who": "raahul"
   },
   "nhaspa": {
    "day": "2026-12-27",
@@ -426,7 +442,9 @@
    "time": "11:25am"
   },
   "pack28": {
-   "end": "6:45pm"
+   "end": "6:45pm",
+   "leg": "grab|10||5:43pm|Or walk it|Ngai Spa, 53B Lan Ong, Hanoi",
+   "time": "5:55pm"
   },
   "pizza4ps": {
    "day": "2027-01-02",
@@ -479,7 +497,7 @@
    "spare": "Only if you skip something else today"
   },
   "solo28": {
-   "spare": "Only if you skip the cathedral"
+   "spare": "Only if you skip Hidden Gem"
   },
   "spa27": {
    "fix": 1,
@@ -552,7 +570,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 28, 1:05pm Vietnam"
+  "at": "Dec 28, 1:52pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
