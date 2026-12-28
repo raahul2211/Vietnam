@@ -18,6 +18,12 @@
   {
    "at": "2026-12-28",
    "kind": "changed",
+   "text": "Obama lunch is 2:00pm and the Temple of Literature 3:00pm, it closes at 5:00pm. Cathedral and Hidden Gem Coffee dropped",
+   "id": "i10"
+  },
+  {
+   "at": "2026-12-28",
+   "kind": "changed",
    "text": "Bat Trang is first today at 10:10am, with the drop-off corrected to the pottery museum",
    "id": "bt"
   },
@@ -248,15 +254,14 @@
    "kind": "info",
    "text": "Lucien arranged a twin room, reception is open all night and staff will meet your Grab",
    "id": "lucien"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "info",
-   "text": "BestPrice confirmed the cruise and the Dec 30 car are fully paid",
-   "id": "moncheri"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 28, 1:03pm Vietnam",
+   "ok": true,
+   "note": "Running a little later: Obama lunch at 2:00pm, Temple of Literature at 3:00pm."
+  },
   {
    "at": "Dec 28, 9:11am Vietnam",
    "ok": true,
@@ -351,11 +356,6 @@
    "at": "Dec 26, 6:22pm Vietnam",
    "ok": true,
    "note": "No new trip emails. Added the fast track operator's WhatsApp number from the voucher."
-  },
-  {
-   "at": "Dec 26, 5:08pm Vietnam",
-   "ok": true,
-   "note": "New Year's Eve dinner at Morning Glory is confirmed for 9:00pm."
   }
  ]
 }
