@@ -16,6 +16,18 @@
  ],
  "log": [
   {
+   "at": "2026-12-28",
+   "kind": "changed",
+   "text": "Monday starts later: breakfast 8:35am, Temple of Literature 9:45am, Bat Trang 11:40am",
+   "id": "i10"
+  },
+  {
+   "at": "2026-12-28",
+   "kind": "changed",
+   "text": "Obama's bún chả moves to 2:10pm and is fine to miss, the cathedral is at 3:00pm",
+   "id": "obama28"
+  },
+  {
    "at": "2026-12-27",
    "kind": "info",
    "text": "Added your own photo to the egg tart stop",
@@ -242,21 +254,14 @@
    "kind": "info",
    "text": "A pre-arrival form for Vietnam went through, the email doesn't say who it covers",
    "id": "vn680"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "waiting",
-   "text": "You emailed Lucien about twin beds and where the Grab should drop you off",
-   "id": "lucien"
-  },
-  {
-   "at": "2026-12-25",
-   "kind": "info",
-   "text": "Lucien confirmed the late check-in for Dec 26 by phone",
-   "id": "lucien"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 28, 8:31am Vietnam",
+   "ok": true,
+   "note": "Later start today: breakfast now, Temple of Literature at 9:45am, bún chả at 2:10pm if there's time."
+  },
   {
    "at": "Dec 28, 6:21am Vietnam",
    "ok": true,
@@ -351,11 +356,6 @@
    "at": "Dec 26, 4:32pm Vietnam",
    "ok": true,
    "note": "Water puppets are booked for tomorrow at 5:20pm."
-  },
-  {
-   "at": "Dec 26, 4:23pm Vietnam",
-   "ok": true,
-   "note": "Teh Dar is booked for New Year's Eve at 6pm."
   }
  ]
 }
