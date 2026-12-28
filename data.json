@@ -56,6 +56,19 @@
    "time": "7:15am",
    "title": "Breakfast at Bel Marina"
   },
+  "blackbird28": {
+   "day": "2026-12-28",
+   "end": "5:30pm",
+   "leg": "walk|3||4:46pm||St. Joseph's Cathedral, Hanoi",
+   "order": "A pour-over at Blackbird, egg coffee at Loading T",
+   "q": "Blackbird Coffee, 5 Chan Cam, Hanoi",
+   "status": "idea",
+   "sub": "Blackbird, 5 Chan Cam, listed 7am to 9pm · Loading T, upstairs at 8 Chan Cam, listed 8am to 6pm · almost next door, so try both",
+   "time": "4:50pm",
+   "title": "Coffee on Chan Cam: Blackbird or Loading T",
+   "type": "coffee",
+   "who": "raahul"
+  },
   "bt": {
    "end": "1:20pm",
    "leg": "grab|40|13.7|9:30am|Book the ride back 10 min before you're done; fewer cars wait out here|Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
@@ -99,15 +112,16 @@
   },
   "cathedral": {
    "day": "2026-12-28",
-   "end": "3:25pm",
-   "hidden": true,
-   "leg": "grab|10||2:50pm||Craft Link, 51 Van Mieu, Hanoi",
+   "end": "4:45pm",
+   "hidden": false,
+   "leg": "walk|12|0.88|4:20pm||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "q": "St. Joseph's Cathedral, Hanoi",
    "status": "idea",
-   "sub": "Usually open to visitors about 2 to 5pm on weekdays, not officially posted · go in by the side gate on the left · free · cover shoulders and knees",
-   "time": "3:00pm",
+   "sub": "A 10-minute look on the way to coffee · usually open to visitors until about 5pm on weekdays, not officially posted · side gate on the left · free · cover shoulders and knees",
+   "time": "4:35pm",
    "title": "St. Joseph's Cathedral",
-   "type": "sight"
+   "type": "sight",
+   "who": "raahul"
   },
   "cd31": {
    "opt": "",
@@ -167,13 +181,13 @@
    "cost": "Listed before VAT: foot massage from 290,000 dong, relaxing massage from 590,000",
    "day": "2026-12-28",
    "end": "5:45pm",
-   "leg": "walk|8|0.63|4:30pm||27 Phung Hung, Hanoi",
+   "leg": "walk|8|0.63|4:35pm||27 Phung Hung, Hanoi",
    "opt": "",
    "order": "Foot massage, or a 65-minute relaxing massage · gentle: nhẹ thôi",
    "q": "Ngai Spa, 53B Lan Ong, Hanoi",
    "status": "idea",
-   "sub": "53B Lan Ong · not booked yet, WhatsApp +84 966 655 625 to hold 4:40pm · takes Visa, Mastercard and walk-ins, 11am to 10pm · backup: Orient Spa, 113 Hang Bong, also takes cards, 10am to 10pm, +84 866 903 499 · Raahul meets her here at 5:45",
-   "time": "4:40pm",
+   "sub": "53B Lan Ong · not booked yet, WhatsApp +84 966 655 625 to hold 4:45pm · takes Visa, Mastercard and walk-ins, 11am to 10pm · backup: Orient Spa, 113 Hang Bong, also takes cards, 10am to 10pm, +84 866 903 499 · Raahul meets her here at 5:45",
+   "time": "4:45pm",
    "title": "Mom's massage at Ngải Spa",
    "type": "spa",
    "who": "mom"
@@ -184,7 +198,7 @@
   "hiddengem": {
    "day": "2026-12-28",
    "end": "5:30pm",
-   "hidden": false,
+   "hidden": true,
    "leg": "walk|5|0.35|4:55pm||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "order": "Coconut coffee or salt coffee",
    "q": "Hidden Gem Coffee, 3B Hang Tre, Hanoi",
@@ -334,6 +348,19 @@
    "sub": "Hai Phong's crab noodle soup, 51 Lach Tray, open 7am to 10pm · about 80 min, the driver waits · back in the car by 1:45pm for the airport",
    "time": "12:25pm"
   },
+  "massage28": {
+   "day": "2026-12-28",
+   "end": "10:00pm",
+   "leg": "grab|15||8:45pm||4A Le Thanh Tong, Hanoi",
+   "order": "60 minutes, deep and firm, extra time on the upper left back",
+   "q": "Ngai Spa, 53B Lan Ong, Hanoi",
+   "status": "todo",
+   "sub": "53B Lan Ong · not booked yet, the spa is listed until 10pm, so ask if 9:00pm is OK · WhatsApp +84 966 655 625",
+   "time": "9:00pm",
+   "title": "Raahul's massage at Ngải Spa",
+   "type": "spa",
+   "who": "raahul"
+  },
   "mid31": {
    "end": "2:30pm",
    "leg": "grab|15||1:05pm||120 Ly Thuong Kiet, Hoi An",
@@ -365,21 +392,21 @@
   },
   "murals28": {
    "day": "2026-12-28",
-   "end": "4:30pm",
-   "leg": "grab|15||4:00pm|Too far to walk with bags, it's about 33 min on foot|Temple of Literature, Hanoi",
+   "end": "4:35pm",
+   "leg": "grab|15||4:00pm|Mom by Grab scooter, Raahul takes the bags|Temple of Literature, Hanoi",
    "q": "27 Phung Hung, Hanoi",
    "status": "idea",
-   "sub": "Old Hanoi painted across the railway arches, start at 27 Phung Hung · free, outdoors · see it together with the bags, then walk to the spa",
+   "sub": "Old Hanoi painted across the railway arches, start at 27 Phung Hung · free, outdoors, no ticket · then 8 min on foot to the spa",
    "time": "4:15pm",
    "title": "Phung Hung mural street",
    "type": "sight",
-   "who": ""
+   "who": "mom"
   },
   "nap28": {
-   "end": "4:55pm",
-   "leg": "walk|9|0.66|4:41pm|Or a short Grab if the bags are heavy|Ngai Spa, 53B Lan Ong, Hanoi",
-   "sub": "Leave the ceramics in the room, then coffee round the corner",
-   "time": "4:50pm",
+   "end": "4:20pm",
+   "leg": "grab|15||4:00pm||Temple of Literature, Hanoi",
+   "sub": "Leave the ceramics in the room, then coffee",
+   "time": "4:15pm",
    "title": "Drop the bags at Lucien",
    "who": "raahul"
   },
@@ -570,7 +597,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 28, 1:58pm Vietnam"
+  "at": "Dec 28, 2:10pm Vietnam"
  },
  "todo": {
   "r-lucien": true,

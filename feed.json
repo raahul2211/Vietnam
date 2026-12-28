@@ -18,26 +18,26 @@
   {
    "at": "2026-12-28",
    "kind": "changed",
-   "text": "Bún chả now 2:20pm, Temple of Literature 3:10pm",
-   "id": "obama28"
-  },
-  {
-   "at": "2026-12-28",
-   "kind": "changed",
-   "text": "Phung Hung murals added today at 4:15pm, together, right after the temple",
+   "text": "Phung Hung murals added today at 4:15pm for Mom, then her massage at 4:45pm, not booked yet",
    "id": "murals28"
   },
   {
    "at": "2026-12-28",
    "kind": "changed",
-   "text": "Mom's massage moves to 4:40pm at Ngải Spa, not booked yet",
-   "id": "flex28"
+   "text": "Raahul drops the bags, then sees the cathedral at 4:35pm and has coffee on Chan Cam",
+   "id": "blackbird28"
   },
   {
    "at": "2026-12-28",
    "kind": "changed",
-   "text": "Hidden Gem Coffee is back at 5:00pm for Raahul",
-   "id": "hiddengem"
+   "text": "Raahul's massage added tonight at 9:00pm, not booked yet",
+   "id": "massage28"
+  },
+  {
+   "at": "2026-12-28",
+   "kind": "changed",
+   "text": "Bún chả now 2:20pm, Temple of Literature 3:10pm",
+   "id": "obama28"
   },
   {
    "at": "2026-12-28",
@@ -258,6 +258,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 28, 2:08pm Vietnam",
+   "ok": true,
+   "note": "After the temple, Mom does the murals and a massage, Raahul does the cathedral and coffee."
+  },
+  {
    "at": "Dec 28, 1:55pm Vietnam",
    "ok": true,
    "note": "Lunch is now about 2:20pm, so the temple, murals and massage each move back a little."
@@ -351,11 +356,6 @@
    "at": "Dec 27, 12:56am Vietnam",
    "ok": true,
    "note": "Saturday in Saigon now has Takashimaya instead of Binh Tay Market."
-  },
-  {
-   "at": "Dec 27, 12:49am Vietnam",
-   "ok": true,
-   "note": "You've landed. Sunday starts slower: breakfast, then leave at 10:25am."
   }
  ]
 }

@@ -1893,6 +1893,13 @@
   ],
   "murals28": [
    "oldq4"
+  ],
+  "blackbird28": [
+   "phin"
+  ],
+  "massage28": [
+   "oldq3",
+   "oldq4"
   ]
  },
  "dishes": {
@@ -2360,6 +2367,14 @@
   "murals28": [
    21.03851,
    105.84651
+  ],
+  "blackbird28": [
+   21.03034,
+   105.84858
+  ],
+  "massage28": [
+   21.03535,
+   105.84882
   ]
  },
  "approx": [
@@ -2396,7 +2411,8 @@
   "tart27",
   "beer27",
   "flex28",
-  "murals28"
+  "murals28",
+  "massage28"
  ],
  "guide": {
   "luklak": {
@@ -2502,7 +2518,7 @@
    "f": [
     "Ngải Spa takes walk-ins, but says evenings are when a booking helps most."
    ],
-   "x": "Message them on WhatsApp now to hold a 4:40pm slot, and ask for 60 minutes."
+   "x": "Message them on WhatsApp now to hold a 4:45pm slot, and ask for 60 minutes."
   },
   "murals28": {
    "f": [
@@ -2511,6 +2527,18 @@
    ],
    "l": "The trains to Long Bien still run on the tracks overhead.",
    "p": "Stand across the street to fit a whole arch in the frame."
+  },
+  "blackbird28": {
+   "f": [
+    "Blackbird has two Old Quarter branches, this one and 63B Lan Ong, on the same street as the spa."
+   ],
+   "x": "Leave by 5:30pm, Mom's massage ends at 5:45."
+  },
+  "massage28": {
+   "f": [
+    "Ngải Spa takes walk-ins, but says evenings are when a booking helps most."
+   ],
+   "x": "Pack the cruise bag before dinner, pickup is around 8:00am."
   }
  }
 }
