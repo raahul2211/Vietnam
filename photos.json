@@ -1886,6 +1886,10 @@
   ],
   "once27": [
    "oldq4"
+  ],
+  "flex28": [
+   "oldq3",
+   "oldq4"
   ]
  },
  "dishes": {
@@ -2345,6 +2349,10 @@
   "once27": [
    21.03517,
    105.84969
+  ],
+  "flex28": [
+   21.03535,
+   105.84882
   ]
  },
  "approx": [
@@ -2380,7 +2388,8 @@
   "obama28",
   "bunta27",
   "tart27",
-  "beer27"
+  "beer27",
+  "flex28"
  ],
  "guide": {
   "luklak": {
@@ -2481,6 +2490,12 @@
    "f": [
     "Lan Ong is the Old Quarter's street of traditional medicine, and you can smell the dried herbs from the pavement."
    ]
+  },
+  "flex28": {
+   "f": [
+    "Ngải Spa takes walk-ins, but says evenings are when a booking helps most."
+   ],
+   "x": "Message them on WhatsApp at lunch to hold a 5:10pm slot, and pack the cruise bag during the 3:40 rest."
   }
  }
 }

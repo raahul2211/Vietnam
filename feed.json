@@ -18,6 +18,12 @@
   {
    "at": "2026-12-28",
    "kind": "changed",
+   "text": "Flex Time added today at 5:05pm: a massage or shopping for Mom, if she wants",
+   "id": "flex28"
+  },
+  {
+   "at": "2026-12-28",
+   "kind": "changed",
    "text": "Monday starts later: breakfast 8:35am, Temple of Literature 9:45am, Bat Trang 11:40am",
    "id": "i10"
   },
@@ -248,15 +254,14 @@
    "kind": "changed",
    "text": "Dec 30 car meets you at the harbor around 11:30am, 40 minutes later than planned, so lunch is about 80 minutes",
    "id": "car-hph"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "info",
-   "text": "A pre-arrival form for Vietnam went through, the email doesn't say who it covers",
-   "id": "vn680"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 28, 9:03am Vietnam",
+   "ok": true,
+   "note": "Flex Time added at 5:05pm today for a massage or shopping, with spas that take cards."
+  },
   {
    "at": "Dec 28, 8:31am Vietnam",
    "ok": true,
@@ -351,11 +356,6 @@
    "at": "Dec 26, 4:43pm Vietnam",
    "ok": true,
    "note": "Massages for both of you are booked for tomorrow at 1:15pm, and the puppet voucher is in."
-  },
-  {
-   "at": "Dec 26, 4:32pm Vietnam",
-   "ok": true,
-   "note": "Water puppets are booked for tomorrow at 5:20pm."
   }
  ]
 }
