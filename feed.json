@@ -17,6 +17,24 @@
  "log": [
   {
    "at": "2026-12-29",
+   "kind": "info",
+   "text": "Dec 30: SH Premium Lounge at Cat Bi, by Gate 1, before the Da Nang flight",
+   "id": "lounge30"
+  },
+  {
+   "at": "2026-12-29",
+   "kind": "info",
+   "text": "Jan 1: SH Premium Lounge at Da Nang, by Gate 6, before the Saigon flight",
+   "id": "lounge01"
+  },
+  {
+   "at": "2026-12-29",
+   "kind": "info",
+   "text": "Jan 2: Rose Business Lounge at Tan Son Nhat, by Gates 8 and 9, before you both fly out",
+   "id": "lounge02"
+  },
+  {
+   "at": "2026-12-29",
    "kind": "changed",
    "text": "Today on the boat: cave at 3:30pm, bamboo boat at 3:45, sunset at 5:00, squid fishing at 8:30",
    "id": "boat29"
@@ -236,27 +254,14 @@
    "kind": "booked",
    "text": "Water puppets booked for Dec 27 at 5:20pm, waiting for the voucher",
    "id": "puppet"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "booked",
-   "text": "Teh Dar booked for Dec 31 at 6:00pm",
-   "id": "tehdar"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "booked",
-   "text": "Market, basket boat and cooking class booked for Dec 31 at 8:30am",
-   "id": "cook"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "changed",
-   "text": "Grab instead of booked cars on Dec 30 and Jan 1",
-   "id": "co1"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 29, 11:58am Vietnam",
+   "ok": true,
+   "note": "Priority Pass lounges are in for all three airport stops, and boat meals now show as food."
+  },
   {
    "at": "Dec 29, 11:49am Vietnam",
    "ok": true,
@@ -351,11 +356,6 @@
    "at": "Dec 27, 10:40am Vietnam",
    "ok": true,
    "note": "At the lake and temple now, egg coffee at 11:20am."
-  },
-  {
-   "at": "Dec 27, 10:32am Vietnam",
-   "ok": true,
-   "note": "Changing money first, then egg coffee and the market. Lake and temple are at 4:25pm."
   }
  ]
 }

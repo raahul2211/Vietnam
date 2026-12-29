@@ -1,7 +1,18 @@
 {
  "items": {
   "apt01": {
-   "leg": "grab|25|14.2|1:50pm|Order it by 1:40pm, bags with you|"
+   "end": "2:50pm",
+   "leg": "grab|25|14.2|1:50pm|Order it by 1:40pm, bags with you|",
+   "sub": "2 hours before VJ 643 on a public holiday · domestic is Terminal 1 · bags and security first, then the lounge"
+  },
+  "apt02": {
+   "end": "1:55pm",
+   "sub": "International terminal (T2) for both of you · Mom's desk may open later than Raahul's, her flight is an hour after his · go through security together",
+   "title": "Tan Son Nhat: check in and passport control"
+  },
+  "apt30": {
+   "end": "2:40pm",
+   "sub": "2 hours before VJ 725 · bags and security first, the lounge is on the other side"
   },
   "arrive": {
    "end": "12:30am",
@@ -338,6 +349,43 @@
   "lasiesta": {
    "hidden": true
   },
+  "lounge01": {
+   "day": "2027-01-01",
+   "end": "3:35pm",
+   "status": "idea",
+   "sub": "Terminal 1, after security, 3rd floor, near Gate 6 · 2-hour limit · if it's full, try the Lotus Lounge (C1), also 3rd floor and on Priority Pass · head to the gate by 3:35",
+   "time": "2:55pm",
+   "title": "Priority Pass: SH Premium Lounge Da Nang",
+   "type": "food"
+  },
+  "lounge02": {
+   "day": "2027-01-02",
+   "end": "2:50pm",
+   "status": "idea",
+   "sub": "After passport control, 2nd floor, near Gates 8 and 9 · open 24 hours, 3-hour limit · backup: Jasmine Halal Lounge near Gate 17 · Raahul leaves for his gate by 2:50",
+   "time": "2:00pm",
+   "title": "Priority Pass: Rose Business Lounge, then goodbye",
+   "type": "food"
+  },
+  "lounge02m": {
+   "day": "2027-01-02",
+   "end": "3:50pm",
+   "status": "idea",
+   "sub": "Her flight is at 4:40pm · leave for the gate by 3:50 and check the gate number on the screen first",
+   "time": "2:50pm",
+   "title": "Mom stays on in the lounge",
+   "type": "food",
+   "who": "mom"
+  },
+  "lounge30": {
+   "day": "2026-12-30",
+   "end": "3:35pm",
+   "status": "idea",
+   "sub": "After security, 2nd floor, next to Gate 1 · open until 10pm, 3-hour limit · bring both Priority Pass cards and boarding passes · head to the gate by 3:35",
+   "time": "2:45pm",
+   "title": "Priority Pass: SH Premium Lounge Cat Bi",
+   "type": "food"
+  },
   "lucien": {
    "cancel": "No refund now, free cancellation ended Dec 22",
    "day": "2026-12-26",
@@ -380,6 +428,10 @@
    "type": "spa",
    "who": "raahul"
   },
+  "mc1": {
+   "sub": "Included · tell the crew no beef for every meal, and that Mom's not big on fish",
+   "type": "food"
+  },
   "mc2": {
    "end": "3:45pm",
    "inc": 1,
@@ -389,6 +441,10 @@
   "mc3": {
    "sub": "Sun sets about 5:20pm, so be up there by 4:45 for a seat · canapés included, drinks extra",
    "title": "Sunset on the top deck"
+  },
+  "mc4": {
+   "sub": "Included, drinks extra · remind them no beef · squid fishing after, at 8:30",
+   "type": "food"
   },
   "mid31": {
    "end": "2:30pm",
@@ -681,7 +737,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 29, 11:50am Vietnam"
+  "at": "Dec 29, 11:58am Vietnam"
  },
  "todo": {
   "r-lucien": true,

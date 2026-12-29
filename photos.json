@@ -1921,6 +1921,18 @@
   "mom30": [
    "karst",
    "cruise"
+  ],
+  "lounge30": [
+   "vietjet"
+  ],
+  "lounge01": [
+   "vietjet2"
+  ],
+  "lounge02": [
+   "tsn"
+  ],
+  "lounge02m": [
+   "tsn"
   ]
  },
  "dishes": {
@@ -2578,6 +2590,21 @@
   },
   "mom30": {
    "x": "Breakfast runs 7:00 to 9:30, so there's no rush."
+  },
+  "lounge30": {
+   "f": [
+    "It's the only Priority Pass lounge at Cat Bi."
+   ],
+   "x": "Lunch was at 12:25, so think drinks and a snack."
+  },
+  "lounge01": {
+   "x": "It's a public holiday, so if security is slow, skip the lounge and go to the gate."
+  },
+  "lounge02": {
+   "x": "The Jasmine lounge lists soft drinks only, so Rose is the one for a goodbye toast."
+  },
+  "lounge02m": {
+   "x": "Priority Pass lists a 3-hour limit here, so Mom has plenty of time."
   }
  }
 }
