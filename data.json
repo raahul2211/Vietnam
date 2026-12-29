@@ -50,6 +50,10 @@
    "time": "8:35am",
    "title": "Breakfast at Lucien"
   },
+  "bk30": {
+   "sub": "Served 7:00 to 9:30 · the next meal is lunch in Hai Phong at 12:25",
+   "title": "Breakfast on board, together"
+  },
   "bk31": {
    "end": "7:55am",
    "sub": "6:30 to 10am · keep it light, you'll cook and eat a full lunch",
@@ -68,6 +72,16 @@
    "title": "Coffee on Chan Cam: Blackbird or Loading T",
    "type": "coffee",
    "who": "raahul"
+  },
+  "boat29": {
+   "day": "2026-12-29",
+   "end": "4:30pm",
+   "inc": 1,
+   "status": "idea",
+   "sub": "A local rows, you both just sit · kayaking is listed as an option here too",
+   "time": "3:45pm",
+   "title": "Bamboo boat at Cua Van fishing village",
+   "type": "cruise"
   },
   "bt": {
    "end": "1:20pm",
@@ -316,6 +330,11 @@
   "klia": {
    "end": "8:45pm"
   },
+  "lag30": {
+   "sub": "You paddle yourself · ask if you get a single kayak or share one · depends on the weather",
+   "title": "Kayak at Ao Ech lagoon",
+   "who": "raahul"
+  },
   "lasiesta": {
    "hidden": true
   },
@@ -361,6 +380,16 @@
    "type": "spa",
    "who": "raahul"
   },
+  "mc2": {
+   "end": "3:45pm",
+   "inc": 1,
+   "sub": "You walk through it with the guide · ask about steps at the briefing, Mom can skip it · shoes with grip",
+   "title": "Tien Ong Cave"
+  },
+  "mc3": {
+   "sub": "Sun sets about 5:20pm, so be up there by 4:45 for a seat · canapés included, drinks extra",
+   "title": "Sunset on the top deck"
+  },
   "mid31": {
    "end": "2:30pm",
    "leg": "grab|15||1:05pm||120 Ly Thuong Kiet, Hoi An",
@@ -372,6 +401,16 @@
    "leg": "grab|10|1|12:05pm||",
    "sub": "Dried fruit, candied ginger, tea, fabric upstairs · have a snack here, lunch is after the massages",
    "time": "12:15pm"
+  },
+  "mom30": {
+   "day": "2026-12-30",
+   "end": "8:30am",
+   "status": "idea",
+   "sub": "No kayaking needed · breakfast opens at 7:00, or wait and eat with Raahul at 8:40 · ask if a rowed boat goes to the lagoon too",
+   "time": "7:30am",
+   "title": "Tea on deck, or an early breakfast",
+   "type": "coffee",
+   "who": "mom"
   },
   "moncheri": {
    "sub": "Fully paid, confirmed by BestPrice on Dec 26 · both passports in hand, they check you in with them · Lounge 34, Tuan Chau Marina · boat out to the ship at noon, safety talk, welcome drink · Ocean Suite Balcony · Janet at BestPrice, WhatsApp +84 797 668 678"
@@ -473,6 +512,15 @@
    "leg": "walk|9|0.66|5:48pm|Or a short Grab|Ngai Spa, 53B Lan Ong, Hanoi",
    "time": "6:00pm"
   },
+  "pack30": {
+   "day": "2026-12-30",
+   "end": "7:20am",
+   "status": "idea",
+   "sub": "Do it before the lagoon, cabins are due back by 10:00",
+   "time": "7:00am",
+   "title": "Pack the bags",
+   "type": "cruise"
+  },
   "pizza4ps": {
    "day": "2027-01-02",
    "opt": "Optional",
@@ -501,6 +549,16 @@
    "spare": "No time today. Use it if you skip the murals and lunch",
    "sub": "An hour off your feet before the show",
    "time": "4:00pm"
+  },
+  "rest29": {
+   "day": "2026-12-29",
+   "end": "3:20pm",
+   "opt": "Optional",
+   "status": "idea",
+   "sub": "The next outing is at 3:30 · good time to ask about massage slots, they cost extra",
+   "time": "2:15pm",
+   "title": "Balcony time, nap for Mom",
+   "type": "cruise"
   },
   "rest31": {
    "day": "2026-12-31",
@@ -535,6 +593,27 @@
    "sub": "48 Ngo Huyen, near St. Joseph's · 90 minutes each, separate rooms requested · cash or card, no tipping",
    "title": "Massages for both of you at Omamori",
    "who": ""
+  },
+  "squid29": {
+   "day": "2026-12-29",
+   "end": "9:45pm",
+   "inc": 1,
+   "opt": "If up for it",
+   "status": "idea",
+   "sub": "After dinner · then a look at the dark bay from your balcony",
+   "time": "8:30pm",
+   "title": "Squid fishing off the boat",
+   "type": "cruise"
+  },
+  "sun30": {
+   "day": "2026-12-30",
+   "end": "6:30am",
+   "opt": "Optional",
+   "status": "idea",
+   "sub": "Sun comes up about 6:28am, maybe a little later over the karsts · bring a layer",
+   "time": "6:15am",
+   "title": "Sunrise from the balcony",
+   "type": "cruise"
   },
   "swap27": {
    "day": "2026-12-27",
@@ -574,6 +653,11 @@
    "title": "Caramel egg tart at Gold Crisp",
    "type": "food"
   },
+  "tc30": {
+   "opt": "Optional",
+   "sub": "Included, no sign-up listed · straight up from the sunrise",
+   "title": "Tai chi on the sundeck"
+  },
   "tehdar": {
    "q": "Lune Center for the Performing Arts, 1A Nguyen Phuc Chu, Hoi An",
    "status": "booked",
@@ -597,7 +681,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 29, 6:21am Vietnam"
+  "at": "Dec 29, 11:50am Vietnam"
  },
  "todo": {
   "r-lucien": true,

@@ -16,6 +16,18 @@
  ],
  "log": [
   {
+   "at": "2026-12-29",
+   "kind": "changed",
+   "text": "Today on the boat: cave at 3:30pm, bamboo boat at 3:45, sunset at 5:00, squid fishing at 8:30",
+   "id": "boat29"
+  },
+  {
+   "at": "2026-12-29",
+   "kind": "changed",
+   "text": "Tomorrow: sunrise at 6:15am, tai chi at 6:30, then Raahul kayaks while Mom has tea or an early breakfast",
+   "id": "mom30"
+  },
+  {
    "at": "2026-12-28",
    "kind": "changed",
    "text": "Phung Hung murals added today at 4:15pm for Mom, then her massage at 4:45pm, not booked yet",
@@ -242,21 +254,14 @@
    "kind": "changed",
    "text": "Grab instead of booked cars on Dec 30 and Jan 1",
    "id": "co1"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "changed",
-   "text": "Dec 27 starts at 10:00am, with breakfast at Lucien first",
-   "id": "bk27"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "changed",
-   "text": "Dec 28 has a full hotel breakfast, bánh cuốn is now optional",
-   "id": "bk28"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 29, 11:49am Vietnam",
+   "ok": true,
+   "note": "The boat plan now has sunrise, tai chi, the bamboo boat and squid fishing, plus a no-kayak option for Mom."
+  },
   {
    "at": "Dec 29, 6:21am Vietnam",
    "ok": true,
@@ -351,11 +356,6 @@
    "at": "Dec 27, 10:32am Vietnam",
    "ok": true,
    "note": "Changing money first, then egg coffee and the market. Lake and temple are at 4:25pm."
-  },
-  {
-   "at": "Dec 27, 10:29am Vietnam",
-   "ok": true,
-   "note": "Lunch moved to after the massages, so the lake and temple come first this morning."
   }
  ]
 }

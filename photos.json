@@ -1788,8 +1788,7 @@
    "cruise"
   ],
   "mc2": [
-   "cave",
-   "kayak"
+   "cave"
   ],
   "mc3": [
    "karst",
@@ -1900,6 +1899,28 @@
   "massage28": [
    "oldq3",
    "oldq4"
+  ],
+  "rest29": [
+   "karst"
+  ],
+  "boat29": [
+   "floating2",
+   "stilts"
+  ],
+  "squid29": [
+   "squid",
+   "cruise"
+  ],
+  "sun30": [
+   "fog",
+   "halong"
+  ],
+  "pack30": [
+   "cruise"
+  ],
+  "mom30": [
+   "karst",
+   "cruise"
   ]
  },
  "dishes": {
@@ -2539,6 +2560,24 @@
     "Ngải Spa takes walk-ins, but says evenings are when a booking helps most."
    ],
    "x": "Pack the cruise bag before dinner, pickup is around 8:00am."
+  },
+  "rest29": {
+   "x": "Lunch ends about 2:15 and the next outing is at 3:30."
+  },
+  "boat29": {
+   "x": "Mon Cheri lists the bamboo boat as included, so there's no ticket to buy."
+  },
+  "squid29": {
+   "x": "On Mon Cheri's program from 8:30 to 9:45pm. The crew confirms it on the day."
+  },
+  "sun30": {
+   "x": "Go straight up to the sundeck after, tai chi starts at 6:30."
+  },
+  "pack30": {
+   "x": "The boat reaches the harbor about 10:30 and your car comes at 11:30."
+  },
+  "mom30": {
+   "x": "Breakfast runs 7:00 to 9:30, so there's no rush."
   }
  }
 }
