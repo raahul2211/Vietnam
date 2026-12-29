@@ -333,7 +333,7 @@
    "end": "7:25pm",
    "q": "JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
    "status": "booked",
-   "sub": "Corner of Nguyen Du and Le Van Huu, District 1 · 1 night, one-bedroom apartment with a balcony · breakfast is extra, about 556,000 dong each · no check-in after midnight · +84 28 3520 9530",
+   "sub": "Corner of Nguyen Du and Le Van Huu, District 1, use the Nguyen Du Street entrance · 1 night, one-bedroom apartment with a balcony · breakfast is extra, about 556,000 dong each · no check-in after midnight · +84 28 3520 9530",
    "time": "6:50pm",
    "title": "JW Marriott Saigon, The Apartments",
    "type": "hotel"
@@ -627,7 +627,7 @@
   },
   "sg01": {
    "q": "JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
-   "sub": "Holiday-evening traffic · follow the app's pickup lane at arrivals · set the drop-off to The Apartments, corner of Nguyen Du and Le Van Huu",
+   "sub": "Holiday-evening traffic · follow the app's pickup lane at arrivals · set the drop-off to The Apartments on Nguyen Du Street, not the main hotel's Hai Ba Trung entrance · or the hotel can send a car, from 2,550,000 dong, just reply to their Dec 29 email",
    "title": "Grab to JW Marriott, about 40 min"
   },
   "shuttle": {
@@ -733,11 +733,11 @@
  },
  "rate": {
   "at": "Dec 29",
-  "rate": 26160,
+  "rate": 26170,
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 29, 11:58am Vietnam"
+  "at": "Dec 29, 6:21pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -822,7 +822,7 @@
   "t-twin": {
    "due": "2026-12-30",
    "for": "Jan 1",
-   "how": "Trip.com lists this one-bedroom apartment with one king bed · if they can't add a bed or switch you, free cancellation ends Dec 31 at 11:59am",
+   "how": "The concierge emailed Dec 29 and takes special requests, so reply to that or call · Trip.com lists this apartment with one king bed · if they can't add a bed or switch you, free cancellation ends Dec 31 at 11:59am",
    "t": "Ask JW Marriott about a second bed",
    "tel": "+84 28 3520 9530",
    "tl": "JW Marriott Apartments"

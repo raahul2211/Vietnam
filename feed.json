@@ -1,8 +1,14 @@
 {
  "needs": [
   {
+   "text": "Check in online for tomorrow's Da Nang flight",
+   "why": "VietJet opens it 24 hours ahead and closes it an hour before, so it's open now until 3:15pm tomorrow. Use vietjetair.com with your VietJet code. Checked bags still go to the counter.",
+   "id": "vj725",
+   "until": "2026-12-30"
+  },
+  {
    "text": "Ask JW Marriott about a second bed",
-   "why": "Trip.com lists this one-bedroom apartment with one king bed, and the confirmation email doesn't say which beds you get. Call them, and if they can't fix it, change it before free cancellation ends Dec 31 at 11:59am.",
+   "why": "Their concierge emailed today and takes special requests, so just reply, or call. The email doesn't mention beds, and Trip.com lists one king bed. If they can't fix it, change it before free cancellation ends Dec 31 at 11:59am.",
    "id": "jwmarriott",
    "todo": "t-twin",
    "until": "2026-12-31"
@@ -15,6 +21,18 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-29",
+   "kind": "info",
+   "text": "JW Marriott confirmed Jan 1 by email: use the Nguyen Du Street entrance for The Apartments",
+   "id": "jwmarriott"
+  },
+  {
+   "at": "2026-12-29",
+   "kind": "info",
+   "text": "JW Marriott can send an airport car on Jan 1, from 2,550,000 dong. Grab is still the plan",
+   "id": "sg01"
+  },
   {
    "at": "2026-12-29",
    "kind": "info",
@@ -242,21 +260,14 @@
    "kind": "booked",
    "text": "Omamori confirmed two 90-minute massages for Dec 27 at 1:15pm",
    "id": "spa27"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "booked",
-   "text": "Water puppet voucher arrived for Dec 27 at 5:20pm",
-   "id": "puppet"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "booked",
-   "text": "Water puppets booked for Dec 27 at 5:20pm, waiting for the voucher",
-   "id": "puppet"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 29, 6:22pm Vietnam",
+   "ok": true,
+   "note": "JW Marriott confirmed Jan 1 and offered an airport car. Online check-in is open for tomorrow's flight."
+  },
   {
    "at": "Dec 29, 11:58am Vietnam",
    "ok": true,
@@ -351,11 +362,6 @@
    "at": "Dec 27, 1:57pm Vietnam",
    "ok": true,
    "note": "Sunday replanned: massage at 2:30pm, murals, then Train Street tonight at 7:00pm. Cathedral is Monday at 2:35pm."
-  },
-  {
-   "at": "Dec 27, 10:40am Vietnam",
-   "ok": true,
-   "note": "At the lake and temple now, egg coffee at 11:20am."
   }
  ]
 }
