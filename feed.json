@@ -1,14 +1,14 @@
 {
  "needs": [
   {
-   "text": "Check in online for tomorrow's Da Nang flight",
-   "why": "VietJet opens it 24 hours ahead and closes it an hour before, so it's open now until 3:15pm tomorrow. Use vietjetair.com with your VietJet code. Checked bags still go to the counter.",
+   "text": "Check in online for today's Da Nang flight",
+   "why": "VietJet closes online check-in an hour before, at 3:15pm. Use vietjetair.com with your VietJet code, and do it early in case the signal is weak on the boat. Checked bags still go to the counter.",
    "id": "vj725",
    "until": "2026-12-30"
   },
   {
    "text": "Ask JW Marriott about a second bed",
-   "why": "Their concierge emailed today and takes special requests, so just reply, or call. The email doesn't mention beds, and Trip.com lists one king bed. If they can't fix it, change it before free cancellation ends Dec 31 at 11:59am.",
+   "why": "Their concierge emailed Dec 29 and takes special requests, so just reply, or call. The email doesn't mention beds, and Trip.com lists one king bed. If they can't fix it, change it before free cancellation ends tomorrow, Dec 31, at 11:59am.",
    "id": "jwmarriott",
    "todo": "t-twin",
    "until": "2026-12-31"
@@ -264,6 +264,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 30, 6:21am Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Check in for today's Da Nang flight, and sort the second bed for Saigon before noon tomorrow."
+  },
+  {
    "at": "Dec 29, 6:22pm Vietnam",
    "ok": true,
    "note": "JW Marriott confirmed Jan 1 and offered an airport car. Online check-in is open for tomorrow's flight."
@@ -357,11 +362,6 @@
    "at": "Dec 27, 2:02pm Vietnam",
    "ok": true,
    "note": "Two cafes added: The Note Coffee tonight at 6:17pm, Hidden Gem on Monday at 4:20pm."
-  },
-  {
-   "at": "Dec 27, 1:57pm Vietnam",
-   "ok": true,
-   "note": "Sunday replanned: massage at 2:30pm, murals, then Train Street tonight at 7:00pm. Cathedral is Monday at 2:35pm."
   }
  ]
 }
