@@ -821,7 +821,7 @@
   "tehdar": {
    "q": "Lune Center for the Performing Arts, 1A Nguyen Phuc Chu, Hoi An",
    "status": "booked",
-   "sub": "Lune Center, 1A Nguyen Phuc Chu, on An Hoi · 1 hour, seated · doors for check-in open 4:30pm, latecomers may not get in · check in online from 6pm on Dec 30 to 3pm on Dec 31"
+   "sub": "Lune Center, 1A Nguyen Phuc Chu, on An Hoi · 1 hour, seated · checked in online, one Theater Pass each on your phones · a welcome drink is included, show the pass · be in your seats by 6:00pm, latecomers may not get in"
   },
   "vn680": {
    "end": "11:05pm",
@@ -841,7 +841,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 31, 6:22am Vietnam"
+  "at": "Dec 31, 6:30am Vietnam"
  },
  "todo": {
   "r-lucien": true,

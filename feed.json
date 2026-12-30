@@ -1,13 +1,12 @@
 {
- "needs": [
-  {
-   "text": "Check in online for Teh Dar, it closes at 3:00pm today",
-   "why": "Do it at breakfast, before the 8:10am pickup. You're in the cooking class until 1:00pm, then at the Kimmy fitting.",
-   "id": "tehdar",
-   "until": "2026-12-31"
-  }
- ],
+ "needs": [],
  "log": [
+  {
+   "at": "2026-12-31",
+   "kind": "info",
+   "text": "Checked in online for Teh Dar tonight, one Theater Pass each, welcome drink included",
+   "id": "tehdar"
+  },
   {
    "at": "2026-12-30",
    "kind": "changed",
@@ -241,15 +240,14 @@
    "kind": "changed",
    "text": "The Note Coffee added tonight at 6:17pm, between the puppets and Train Street",
    "id": "notecoffee"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Hidden Gem Coffee added on Monday at 4:20pm, in place of Cà Phê Duy Trí",
-   "id": "hiddengem"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 31, 6:26am Vietnam",
+   "ok": true,
+   "note": "Checked in for Teh Dar tonight. You each need your own Theater Pass at the door."
+  },
   {
    "at": "Dec 31, 6:21am Vietnam",
    "ok": true,
@@ -344,11 +342,6 @@
    "at": "Dec 28, 1:03pm Vietnam",
    "ok": true,
    "note": "Running a little later: Obama lunch at 2:00pm, Temple of Literature at 3:00pm."
-  },
-  {
-   "at": "Dec 28, 9:11am Vietnam",
-   "ok": true,
-   "note": "Bat Trang is first today, with the right drop-off. Obama lunch is 12:40pm, the temple 1:35pm."
   }
  ]
 }
