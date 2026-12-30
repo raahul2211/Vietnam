@@ -10,6 +10,12 @@
  "log": [
   {
    "at": "2026-12-30",
+   "kind": "info",
+   "text": "The city lists its countdown at Song Hoai Square, 10:00pm to 12:30am on New Year's Eve",
+   "id": "cd31"
+  },
+  {
+   "at": "2026-12-30",
    "kind": "changed",
    "text": "Kimmy at 7:20pm tonight is now a suit and jackets, no leather",
    "id": "i20"
@@ -241,15 +247,14 @@
    "kind": "changed",
    "text": "Phung Hung murals added at 3:35pm today, on the way to bún chả",
    "id": "murals27"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Train Street added tonight at 7:00pm, so dinner moves to 8:10pm",
-   "id": "i4"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 30, 9:41pm Vietnam",
+   "ok": true,
+   "note": "Countdown details added for New Year's Eve."
+  },
   {
    "at": "Dec 30, 6:21pm Vietnam",
    "ok": true,
@@ -344,11 +349,6 @@
    "at": "Dec 28, 8:31am Vietnam",
    "ok": true,
    "note": "Later start today: breakfast now, Temple of Literature at 9:45am, bún chả at 2:10pm if there's time."
-  },
-  {
-   "at": "Dec 28, 6:21am Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Both open items for JW Marriott on Jan 1 still stand."
   }
  ]
 }
