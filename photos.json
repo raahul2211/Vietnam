@@ -1933,6 +1933,15 @@
   ],
   "lounge02m": [
    "tsn"
+  ],
+  "jacket30": [
+   "shop"
+  ],
+  "jacket31": [
+   "shop"
+  ],
+  "jacket31b": [
+   "shop"
   ]
  },
  "dishes": {
@@ -2408,6 +2417,18 @@
   "massage28": [
    21.03535,
    105.84882
+  ],
+  "jacket30": [
+   15.8776,
+   108.3268
+  ],
+  "jacket31": [
+   15.8776,
+   108.3268
+  ],
+  "jacket31b": [
+   15.8776,
+   108.3268
   ]
  },
  "approx": [
@@ -2445,7 +2466,10 @@
   "beer27",
   "flex28",
   "murals28",
-  "massage28"
+  "massage28",
+  "jacket30",
+  "jacket31",
+  "jacket31b"
  ],
  "guide": {
   "luklak": {
@@ -2605,6 +2629,18 @@
   },
   "lounge02m": {
    "x": "Priority Pass lists a 3-hour limit here, so Mom has plenty of time."
+  },
+  "jacket30": {
+   "f": [
+    "Hoi An is warm most of the year, so choose the lining for the weather at home."
+   ],
+   "x": "Real leather looks fibrous at a cut edge. Ask for lambskin or goat if you would rather not wear cowhide."
+  },
+  "jacket31": {
+   "x": "Zip it up, lift both arms and sit down before you say yes."
+  },
+  "jacket31b": {
+   "x": "Zip it up, lift both arms and sit down before you say yes."
   }
  }
 }

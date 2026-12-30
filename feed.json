@@ -22,6 +22,30 @@
  ],
  "log": [
   {
+   "at": "2026-12-30",
+   "kind": "changed",
+   "text": "The driver comes at 11:15am today, so lunch in Hai Phong is about 12:10pm",
+   "id": "car-hph"
+  },
+  {
+   "at": "2026-12-30",
+   "kind": "changed",
+   "text": "AODA leather jacket fitting added tonight at 7:25pm, not booked yet",
+   "id": "jacket30"
+  },
+  {
+   "at": "2026-12-30",
+   "kind": "changed",
+   "text": "Tonight: bánh mì moves to 8:15pm and Yaly to 8:40pm",
+   "id": "i20"
+  },
+  {
+   "at": "2026-12-30",
+   "kind": "changed",
+   "text": "Tomorrow: try the jacket on at 1:20pm, pick it up at 7:48pm after Yaly",
+   "id": "jacket31"
+  },
+  {
    "at": "2026-12-29",
    "kind": "info",
    "text": "JW Marriott confirmed Jan 1 by email: use the Nguyen Du Street entrance for The Apartments",
@@ -236,33 +260,14 @@
    "kind": "changed",
    "text": "Sunday now starts at 10:25am with egg coffee, and the lake and temple move to 3:00pm after the massages",
    "id": "i2"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "booked",
-   "text": "Luna at Lucien booked Luk Lak for Dec 28 at 7:00pm. Tầm Vị is full until Jan 1",
-   "id": "luklak"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "info",
-   "text": "The fast track voucher only says Arrival Hall, so the operator's WhatsApp number is now on the stop",
-   "id": "fasttrack"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "booked",
-   "text": "Morning Glory confirmed New Year's Eve dinner, 9:00pm for 2 at the original",
-   "id": "nye"
-  },
-  {
-   "at": "2026-12-26",
-   "kind": "booked",
-   "text": "Omamori confirmed two 90-minute massages for Dec 27 at 1:15pm",
-   "id": "spa27"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 30, 11:08am Vietnam",
+   "ok": true,
+   "note": "Leather jacket fitting at AODA added tonight at 7:25pm, with dinner and Yaly after it."
+  },
   {
    "at": "Dec 30, 6:21am Vietnam",
    "ok": true,
@@ -357,11 +362,6 @@
    "at": "Dec 27, 6:21pm Vietnam",
    "ok": true,
    "note": "No new trip emails. Both open items for JW Marriott on Jan 1 still stand."
-  },
-  {
-   "at": "Dec 27, 2:02pm Vietnam",
-   "ok": true,
-   "note": "Two cafes added: The Note Coffee tonight at 6:17pm, Hidden Gem on Monday at 4:20pm."
   }
  ]
 }

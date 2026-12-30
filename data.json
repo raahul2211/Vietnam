@@ -128,11 +128,11 @@
    "title": "Grab to Hoi An, about 45 min"
   },
   "car-hph": {
-   "end": "12:25pm",
-   "leg": "wait|60|0||Ashore about 10:30, so there's about an hour at the harbor with your bags|",
+   "end": "12:10pm",
+   "leg": "wait|45|0||Ashore about 10:30, the driver comes at 11:15|",
    "status": "booked",
-   "sub": "Driver meets you at Tuan Chau harbor around 11:30am · 7-seat car through BestPrice, about 55 min to lunch, then Cat Bi Airport · the lunch stop is agreed, pay the driver any extra for it · Janet sends the driver's name, number and car that morning",
-   "time": "11:30am",
+   "sub": "Driver comes at 11:15am at Tuan Chau harbor · 7-seat car through BestPrice, about 55 min to lunch, then Cat Bi Airport · the lunch stop is agreed, pay the driver any extra for it",
+   "time": "11:15am",
    "title": "Private car to Hai Phong, with a lunch stop"
   },
   "cathedral": {
@@ -201,6 +201,9 @@
    "time": "11:15pm",
    "title": "Fast track through immigration at Noi Bai",
    "type": "ticket"
+  },
+  "fit31": {
+   "sub": "The middle fitting, so there's still time to fix it by morning · then pick up the jacket on the way home"
   },
   "flex28": {
    "cost": "Listed before VAT: foot massage from 290,000 dong, relaxing massage from 590,000",
@@ -277,11 +280,23 @@
    "leg": "walk|5||10:40am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "time": "10:45am"
   },
+  "i20": {
+   "end": "9:15pm",
+   "leg": "walk|4|0.31|8:35pm||Banh Mi Phuong, 2B Phan Chau Trinh, Hoi An",
+   "sub": "47 Tran Phu, open to 9:30pm · pick fabric, get measured · agree now on a fitting tomorrow at 7:20pm and pickup Jan 1 at 10am",
+   "time": "8:40pm"
+  },
+  "i21": {
+   "end": "8:35pm",
+   "leg": "walk|10|0.74|8:05pm||89 Phan Chau Trinh, Hoi An",
+   "sub": "Pork, chicken or egg; order no beef · go before Yaly, closing is listed as 9:00 or 9:30pm",
+   "time": "8:15pm"
+  },
   "i27": {
    "day": "2026-12-30",
    "opt": "If up for it",
    "sub": "Float a candle from the An Hoi bank, steps from the hotel · agree the price first, about 150,000 dong · tonight, not NYE, when the river is packed",
-   "time": "9:45pm"
+   "time": "9:55pm"
   },
   "i3": {
    "end": "11:50am",
@@ -326,6 +341,43 @@
   },
   "i9": {
    "spare": "Swap for the hotel breakfast on the 28th"
+  },
+  "jacket30": {
+   "day": "2026-12-30",
+   "end": "8:05pm",
+   "leg": "walk|12|0.86|7:10pm|Or a short Grab to the Phan Chau Trinh side|Bel Marina Hoi An Resort, Hoi An",
+   "order": "Real leather, full-grain or top-grain, not PU or bonded. Ask to see a cut edge, a light lining, and a smooth metal zip. Bring 2 or 3 photos",
+   "q": "AODA 89 Phan Châu Trinh Leather Jacket, Hoi An",
+   "status": "idea",
+   "sub": "89 Phan Chau Trinh, near the Japanese Bridge · listed 9am to 9pm · phone +84 905 517 850 · agree a try-on tomorrow at 1:20pm and pickup tomorrow at 7:50pm · get the price and times in writing · landing late? Do this first and skip Yaly",
+   "time": "7:25pm",
+   "title": "Leather jacket at AODA: get measured",
+   "type": "shop"
+  },
+  "jacket31": {
+   "day": "2026-12-31",
+   "end": "1:40pm",
+   "leg": "grab|15||1:05pm||120 Ly Thuong Kiet, Hoi An",
+   "order": "Zip it up, lift both arms, sit down, check the shoulders and sleeve length",
+   "q": "AODA 89 Phan Châu Trinh Leather Jacket, Hoi An",
+   "status": "idea",
+   "sub": "Straight from the cooking class, Mom goes back to rest · get changes marked now so they have the afternoon to fix them · then a short Grab to the hotel",
+   "time": "1:20pm",
+   "title": "Try on the jacket at AODA",
+   "type": "shop",
+   "who": "raahul"
+  },
+  "jacket31b": {
+   "day": "2026-12-31",
+   "end": "8:00pm",
+   "leg": "walk|6|0.43|7:41pm||Yaly Couture, 47 Tran Phu, Hoi An",
+   "q": "AODA 89 Phan Châu Trinh Leather Jacket, Hoi An",
+   "status": "idea",
+   "sub": "Try it on before you pay the rest · ask today if they close early for New Year's Eve · backup is tomorrow before 10am, it's 2 min from the Japanese Bridge",
+   "time": "7:48pm",
+   "title": "Pick up the jacket at AODA",
+   "type": "shop",
+   "who": "raahul"
   },
   "jwmarriott": {
    "cancel": "Full refund until Dec 31, 11:59am",
@@ -412,8 +464,8 @@
   },
   "lun30": {
    "end": "1:45pm",
-   "sub": "Hai Phong's crab noodle soup, 51 Lach Tray, open 7am to 10pm · about 80 min, the driver waits · back in the car by 1:45pm for the airport",
-   "time": "12:25pm"
+   "sub": "Hai Phong's crab noodle soup, 51 Lach Tray, open 7am to 10pm · the driver waits · back in the car by 1:45pm at the latest for the airport",
+   "time": "12:10pm"
   },
   "massage28": {
    "day": "2026-12-28",
@@ -449,7 +501,7 @@
   "mid31": {
    "end": "2:30pm",
    "leg": "grab|15||1:05pm||120 Ly Thuong Kiet, Hoi An",
-   "sub": "The class drops you back at the meeting point, then a short Grab · it's a long night ahead",
+   "sub": "The class drops you back at the meeting point, then a short Grab · Raahul stops at AODA first and is back about 1:50 · it's a long night ahead",
    "time": "1:20pm"
   },
   "mkt27": {
@@ -516,6 +568,11 @@
    "time": "2:30pm",
    "title": "60-minute massages at Nhà Spa",
    "type": "spa"
+  },
+  "nm30": {
+   "end": "9:50pm",
+   "leg": "walk|14||9:16pm|Or a short Grab|Yaly Couture, 47 Tran Phu, Hoi An",
+   "time": "9:30pm"
   },
   "notecoffee": {
    "day": "2026-12-27",
@@ -620,7 +677,7 @@
    "day": "2026-12-31",
    "q": "Bel Marina Hoi An Resort, Hoi An",
    "status": "idea",
-   "sub": "Same island · Mom heads straight back, Raahul joins by 8 after his fitting",
+   "sub": "Same island · Mom heads straight back, Raahul joins about 8:15 after his fitting and the jacket",
    "time": "7:20pm",
    "title": "Back to the hotel to rest",
    "type": "hotel"
@@ -737,7 +794,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 30, 6:21am Vietnam"
+  "at": "Dec 30, 11:09am Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -835,6 +892,14 @@
    "t": "Print both e-visas",
    "u": "https://evisa.gov.vn/e-visa/search",
    "ul": "evisa.gov.vn"
+  },
+  "x-aoda": {
+   "due": "2026-12-30",
+   "for": "Dec 30",
+   "how": "Ask the price, if 7:25pm tonight works, if it can be ready tomorrow by 7:50pm, and their Dec 31 and Jan 1 hours",
+   "t": "Message AODA about the jacket",
+   "tel": "+84 905 517 850",
+   "tl": "AODA"
   },
   "x-omamori": {
    "due": "2026-12-27",
