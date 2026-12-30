@@ -1946,6 +1946,9 @@
   "amaya": [
    "saigon",
    "postoffice2"
+  ],
+  "anthoi30": [
+   "buncha2"
   ]
  },
  "dishes": {
@@ -2437,6 +2440,10 @@
   "amaya": [
    10.78071,
    106.7049
+  ],
+  "anthoi30": [
+   15.87525,
+   108.32608
   ]
  },
  "approx": [
@@ -2658,6 +2665,12 @@
     "Kimmy is rated 4.8 out of 5 on Tripadvisor, from more than 7,900 reviews."
    ],
    "x": "Photograph the receipt with the price, what you ordered and the pickup time."
+  },
+  "anthoi30": {
+   "f": [
+    "Ăn Thôi started in Da Nang with one idea: cook what people there eat every day.",
+    "The Da Nang original has held a Michelin Bib Gourmand since 2024."
+   ]
   }
  }
 }

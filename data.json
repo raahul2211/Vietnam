@@ -11,6 +11,17 @@
    "title": "Amaya Saigon Boutique Hotel",
    "type": "hotel"
   },
+  "anthoi30": {
+   "day": "2026-12-30",
+   "end": "9:30pm",
+   "order": "What we had: grilled scallops, bún chả combo, pork skewers and two 500ml Saigon beers",
+   "q": "An Thoi, 40 Nguyen Phuc Tan, Hoi An",
+   "status": "idea",
+   "sub": "40 Nguyen Phuc Tan, An Hoi · the name means \"just eat\" · sister of the Da Nang original, a Michelin Bib Gourmand since 2024",
+   "time": "8:45pm",
+   "title": "Dinner at Ăn Thôi, we ate here",
+   "type": "food"
+  },
   "apt01": {
    "end": "2:50pm",
    "leg": "grab|25|14.2|1:50pm|Order it by 1:40pm, bags with you|",
@@ -307,6 +318,7 @@
   },
   "i21": {
    "end": "8:45pm",
+   "hidden": true,
    "leg": "walk|10|0.74|8:10pm||Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An",
    "sub": "Pork, chicken or egg; order no beef · closing is listed as 9:00 or 9:30pm",
    "time": "8:20pm"
