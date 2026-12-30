@@ -1,8 +1,8 @@
 {
  "needs": [
   {
-   "text": "Check in online for Teh Dar, opens 6:00pm tonight",
-   "why": "It's open from 6pm tonight to 3pm tomorrow. Do it tonight, because you're in the cooking class until 1pm tomorrow.",
+   "text": "Check in online for Teh Dar, it's open now",
+   "why": "It opened at 6:00pm tonight and closes at 3:00pm tomorrow. Do it tonight, because you're in the cooking class until 1:00pm tomorrow.",
    "id": "tehdar",
    "until": "2026-12-31"
   }
@@ -251,6 +251,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 30, 6:21pm Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Teh Dar online check-in is open now, until 3:00pm tomorrow."
+  },
+  {
    "at": "Dec 30, 5:55pm Vietnam",
    "ok": true,
    "note": "Kimmy tonight is for a suit and jackets, no leather."
@@ -344,11 +349,6 @@
    "at": "Dec 28, 6:21am Vietnam",
    "ok": true,
    "note": "No new trip emails. Both open items for JW Marriott on Jan 1 still stand."
-  },
-  {
-   "at": "Dec 27, 7:50pm Vietnam",
-   "ok": true,
-   "note": "First photo of our own is on the site."
   }
  ]
 }
