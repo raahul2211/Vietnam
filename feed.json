@@ -23,6 +23,18 @@
  "log": [
   {
    "at": "2026-12-30",
+   "kind": "waiting",
+   "text": "Lunch is now AEON Mall at about 12:10pm, waiting on the driver's price",
+   "id": "lun30"
+  },
+  {
+   "at": "2026-12-30",
+   "kind": "changed",
+   "text": "Back in the car by 1:35pm, at Cat Bi Airport about 1:55pm",
+   "id": "apt30"
+  },
+  {
+   "at": "2026-12-30",
    "kind": "changed",
    "text": "The driver comes at 11:15am today, so lunch in Hai Phong is about 12:10pm",
    "id": "car-hph"
@@ -248,21 +260,14 @@
    "kind": "changed",
    "text": "Jan 1 and 2 directions now start and end at JW Marriott, so the Jan 2 checkout stop moves to 11:25am",
    "id": "out02"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Takashimaya, with fixed prices, replaces Binh Tay Market on Jan 2",
-   "id": "taka"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Sunday now starts at 10:25am with egg coffee, and the lake and temple move to 3:00pm after the massages",
-   "id": "i2"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 30, 11:24am Vietnam",
+   "ok": true,
+   "note": "You left the harbor at 11:15am. AEON Mall is lunch if the driver's price is OK, otherwise straight to the airport."
+  },
   {
    "at": "Dec 30, 11:08am Vietnam",
    "ok": true,
@@ -357,11 +362,6 @@
    "at": "Dec 27, 7:09pm Vietnam",
    "ok": true,
    "note": "Bún chả tonight at Bún Chả Ta, and the Obama one for lunch on Monday."
-  },
-  {
-   "at": "Dec 27, 6:21pm Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Both open items for JW Marriott on Jan 1 still stand."
   }
  ]
 }

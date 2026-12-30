@@ -12,7 +12,9 @@
   },
   "apt30": {
    "end": "2:40pm",
-   "sub": "2 hours before VJ 725 · bags and security first, the lounge is on the other side"
+   "leg": "car|20|7.6|1:35pm|Same car, bags already in it|AEON Mall Hải Phòng Lê Chân",
+   "sub": "Bags and security first, the lounge is on the other side · coming straight here instead? You'd arrive about 12:10, so ask when VietJet's bag drop opens",
+   "time": "1:55pm"
   },
   "arrive": {
    "end": "12:30am",
@@ -131,9 +133,9 @@
    "end": "12:10pm",
    "leg": "wait|45|0||Ashore about 10:30, the driver comes at 11:15|",
    "status": "booked",
-   "sub": "Driver comes at 11:15am at Tuan Chau harbor · 7-seat car through BestPrice, about 55 min to lunch, then Cat Bi Airport · the lunch stop is agreed, pay the driver any extra for it",
+   "sub": "Left the harbor at 11:15am · 7-seat car through BestPrice · the driver is checking the price of an AEON Mall stop with his company · if it's too much, go straight to Cat Bi Airport",
    "time": "11:15am",
-   "title": "Private car to Hai Phong, with a lunch stop"
+   "title": "Private car to Hai Phong"
   },
   "cathedral": {
    "day": "2026-12-28",
@@ -463,9 +465,12 @@
    "type": "food"
   },
   "lun30": {
-   "end": "1:45pm",
-   "sub": "Hai Phong's crab noodle soup, 51 Lach Tray, open 7am to 10pm · the driver waits · back in the car by 1:45pm at the latest for the airport",
-   "time": "12:10pm"
+   "end": "1:35pm",
+   "order": "Hainanese chicken rice, no crab and no beef",
+   "q": "AEON Mall Hải Phòng Lê Chân, 10 Võ Nguyên Giáp, Hải Phòng",
+   "sub": "Only if the driver's price is OK, waiting on his company · 10 Vo Nguyen Giap · SingChicken on floor 1, listed 10am to 2pm, then the AEON supermarket on floor 1 from 12:50 · back in the car by 1:35pm, passports with you · no stop? Go straight to the airport and eat there",
+   "time": "12:10pm",
+   "title": "Lunch and quick shopping at AEON Mall"
   },
   "massage28": {
    "day": "2026-12-28",
@@ -794,7 +799,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 30, 11:09am Vietnam"
+  "at": "Dec 30, 11:25am Vietnam"
  },
  "todo": {
   "r-lucien": true,
