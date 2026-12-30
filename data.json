@@ -90,9 +90,9 @@
    "title": "Breakfast on board, together"
   },
   "bk31": {
-   "end": "7:55am",
-   "sub": "6:30 to 10am · keep it light, you'll cook and eat a full lunch",
-   "time": "7:15am",
+   "end": "7:50am",
+   "sub": "6:30 to 10am · keep it light, you'll cook and eat a full lunch · in the lobby by 8:00 for the class pickup",
+   "time": "7:10am",
    "title": "Breakfast at Bel Marina"
   },
   "blackbird28": {
@@ -186,11 +186,11 @@
   "cook": {
    "cancel": "Free until 24 hours before",
    "end": "1:00pm",
-   "leg": "grab|15||8:00am|Be there 10 min early|Bel Marina Hoi An Resort, Hoi An",
+   "leg": "pickup|0||8:10am|They pick you up at the hotel, be in the lobby by 8:00|Bel Marina Hoi An Resort, Hoi An",
    "order": "The menu is chicken pho, spring rolls, fish, papaya salad and rice pancake; remind them no beef",
    "status": "booked",
-   "sub": "Booked on Klook for 2 · meet at 120 Ly Thuong Kiet by 8:20am, the hotel is outside their free pickup area · they message the evening before, 8 to 9pm, to confirm · market, basket boat, then cook and eat lunch",
-   "time": "8:30am",
+   "sub": "Booked on Klook for 2 · pickup at Bel Marina at 8:10am, be in the lobby by 8:00 · it's a shared ride, so it can run early or late · market, basket boat, then cook and eat lunch",
+   "time": "8:10am",
    "title": "Market, basket boat and cooking class"
   },
   "crawl1": {
@@ -392,7 +392,7 @@
   "jacket31": {
    "day": "2026-12-31",
    "end": "1:40pm",
-   "leg": "grab|15||1:05pm||120 Ly Thuong Kiet, Hoi An",
+   "leg": "pickup|0|||Ask the class driver to let you off here, or Grab from the hotel|",
    "order": "Lift both arms, sit down, check the shoulders and sleeve length",
    "q": "Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An",
    "status": "idea",
@@ -540,8 +540,8 @@
   },
   "mid31": {
    "end": "2:30pm",
-   "leg": "grab|15||1:05pm||120 Ly Thuong Kiet, Hoi An",
-   "sub": "The class drops you back at the meeting point, then a short Grab · Raahul stops at Kimmy first and is back about 1:50 · it's a long night ahead",
+   "leg": "pickup|0|||Drop-off is part of the class, ask the driver to confirm|",
+   "sub": "Ask the class driver to bring you back to Bel Marina · Raahul stops at Kimmy first and is back about 1:50 · it's a long night ahead",
    "time": "1:20pm"
   },
   "mkt27": {
@@ -841,7 +841,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 30, 9:45pm Vietnam"
+  "at": "Dec 30, 10:04pm Vietnam"
  },
  "todo": {
   "r-lucien": true,

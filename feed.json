@@ -10,6 +10,18 @@
  "log": [
   {
    "at": "2026-12-30",
+   "kind": "changed",
+   "text": "Cooking class pickup is 8:10am at Bel Marina tomorrow, be in the lobby by 8:00",
+   "id": "cook"
+  },
+  {
+   "at": "2026-12-30",
+   "kind": "changed",
+   "text": "Breakfast tomorrow is 7:10am at the hotel",
+   "id": "bk31"
+  },
+  {
+   "at": "2026-12-30",
    "kind": "info",
    "text": "The city lists its countdown at Song Hoai Square, 10:00pm to 12:30am on New Year's Eve",
    "id": "cd31"
@@ -235,21 +247,14 @@
    "kind": "changed",
    "text": "Hidden Gem Coffee added on Monday at 4:20pm, in place of Cà Phê Duy Trí",
    "id": "hiddengem"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Massages are now 60 min at Nhà Spa, 75 Hang Ma, at 2:30pm",
-   "id": "nhaspa"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Phung Hung murals added at 3:35pm today, on the way to bún chả",
-   "id": "murals27"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 30, 10:02pm Vietnam",
+   "ok": true,
+   "note": "Cooking class picks you up at the hotel at 8:10am tomorrow. Breakfast is 7:10am."
+  },
   {
    "at": "Dec 30, 9:41pm Vietnam",
    "ok": true,
@@ -344,11 +349,6 @@
    "at": "Dec 28, 9:03am Vietnam",
    "ok": true,
    "note": "Flex Time added at 5:05pm today for a massage or shopping, with spas that take cards."
-  },
-  {
-   "at": "Dec 28, 8:31am Vietnam",
-   "ok": true,
-   "note": "Later start today: breakfast now, Temple of Literature at 9:45am, bún chả at 2:10pm if there's time."
   }
  ]
 }
