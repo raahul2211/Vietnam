@@ -1,26 +1,31 @@
 {
  "needs": [
   {
-   "text": "Check in online for today's Da Nang flight",
-   "why": "VietJet closes online check-in an hour before, at 3:15pm. Use vietjetair.com with your VietJet code, and do it early in case the signal is weak on the boat. Checked bags still go to the counter.",
-   "id": "vj725",
-   "until": "2026-12-30"
-  },
-  {
-   "text": "Ask JW Marriott about a second bed",
-   "why": "Their concierge emailed Dec 29 and takes special requests, so just reply, or call. The email doesn't mention beds, and Trip.com lists one king bed. If they can't fix it, change it before free cancellation ends tomorrow, Dec 31, at 11:59am.",
-   "id": "jwmarriott",
-   "todo": "t-twin",
+   "text": "Check in online for Teh Dar, opens 6:00pm tonight",
+   "why": "It's open from 6pm tonight to 3pm tomorrow. Do it tonight, because you're in the cooking class until 1pm tomorrow.",
+   "id": "tehdar",
    "until": "2026-12-31"
-  },
-  {
-   "text": "The taxi card for Jan 1 still shows Hotel Grand Saigon",
-   "why": "That card is part of the design, so this run can't change it. Ask Claude to switch it to JW Marriott. Until then use the hotel stop: The Apartments, corner of Nguyen Du and Le Van Huu.",
-   "id": "jwmarriott",
-   "until": "2027-01-01"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-30",
+   "kind": "booked",
+   "text": "Amaya Saigon Boutique Hotel booked for Jan 1, Deluxe room with 2 twin beds",
+   "id": "amaya"
+  },
+  {
+   "at": "2026-12-30",
+   "kind": "cancelled",
+   "text": "JW Marriott Saigon is cancelled, inside its free cancellation window",
+   "id": "jwmarriott"
+  },
+  {
+   "at": "2026-12-30",
+   "kind": "changed",
+   "text": "Jan 1 and 2 directions and the taxi card now use Amaya",
+   "id": "amaya"
+  },
   {
    "at": "2026-12-30",
    "kind": "waiting",
@@ -242,27 +247,14 @@
    "kind": "changed",
    "text": "Sunday reshuffled: lake and temple first, bún chả at 3:00pm, dinner at 7:30pm",
    "id": "i5"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "booked",
-   "text": "JW Marriott Saigon, The Apartments, booked for Jan 1, one-bedroom apartment with a balcony",
-   "id": "jwmarriott"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "cancelled",
-   "text": "Hotel Grand Saigon is cancelled",
-   "id": "grand"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Jan 1 and 2 directions now start and end at JW Marriott, so the Jan 2 checkout stop moves to 11:25am",
-   "id": "out02"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 30, 4:17pm Vietnam",
+   "ok": true,
+   "note": "Amaya Saigon is booked for Jan 1 and JW Marriott is cancelled. Directions, breakfast and the taxi card now use Amaya."
+  },
   {
    "at": "Dec 30, 11:24am Vietnam",
    "ok": true,
@@ -357,11 +349,6 @@
    "at": "Dec 27, 7:35pm Vietnam",
    "ok": true,
    "note": "Train Street is back on tonight, after dinner."
-  },
-  {
-   "at": "Dec 27, 7:09pm Vietnam",
-   "ok": true,
-   "note": "Bún chả tonight at Bún Chả Ta, and the Obama one for lunch on Monday."
   }
  ]
 }

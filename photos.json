@@ -1942,6 +1942,10 @@
   ],
   "jacket31b": [
    "shop"
+  ],
+  "amaya": [
+   "saigon",
+   "postoffice2"
   ]
  },
  "dishes": {
@@ -2307,16 +2311,16 @@
    108.32205
   ],
   "bk02": [
-   10.78116,
-   106.70066
+   10.78071,
+   106.7049
   ],
   "out02": [
-   10.78116,
-   106.70066
+   10.78071,
+   106.7049
   ],
   "sg01": [
-   10.78116,
-   106.70066
+   10.78071,
+   106.7049
   ],
   "fit31": [
    15.87725,
@@ -2429,6 +2433,10 @@
   "jacket31b": [
    15.8776,
    108.3268
+  ],
+  "amaya": [
+   10.78071,
+   106.7049
   ]
  },
  "approx": [
@@ -2468,7 +2476,8 @@
   "massage28",
   "jacket30",
   "jacket31",
-  "jacket31b"
+  "jacket31b",
+  "amaya"
  ],
  "guide": {
   "luklak": {
@@ -2640,6 +2649,13 @@
   },
   "jacket31b": {
    "x": "Zip it up, lift both arms and sit down before you say yes."
+  },
+  "amaya": {
+   "f": [
+    "Amaya is in the Michelin Guide's hotel selection.",
+    "It's on Le Thanh Ton, about 8 minutes on foot from the Opera House."
+   ],
+   "x": "Pay the service fee and deposit at check-in, and get the 1,000,000 dong deposit back at checkout."
   }
  }
 }

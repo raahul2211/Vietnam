@@ -1,5 +1,16 @@
 {
  "items": {
+  "amaya": {
+   "cancel": "Nonrefundable",
+   "day": "2027-01-01",
+   "end": "7:25pm",
+   "q": "Amaya Saigon Boutique Hotel, Le Thanh Ton, Ho Chi Minh City",
+   "status": "booked",
+   "sub": "15F Le Thanh Ton, District 1 · 1 night, Deluxe room with 2 twin beds and a window · service fee and a 1,000,000 dong deposit due at check-in, bring passports and a card · no check-in after midnight · checkout by noon · +84 28 3939 3636",
+   "time": "6:50pm",
+   "title": "Amaya Saigon Boutique Hotel",
+   "type": "hotel"
+  },
   "apt01": {
    "end": "2:50pm",
    "leg": "grab|25|14.2|1:50pm|Order it by 1:40pm, bags with you|",
@@ -47,10 +58,10 @@
    "hidden": true
   },
   "bk02": {
-   "inc": 0,
-   "q": "JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
-   "sub": "Buffet, listed until 10:30am · not included, about 556,000 dong each · or swap for a bánh mì at Huỳnh Hoa",
-   "title": "Breakfast at JW Marriott"
+   "inc": 1,
+   "q": "Amaya Saigon Boutique Hotel, Le Thanh Ton, Ho Chi Minh City",
+   "sub": "Listed as included, ask at check-in to be sure and for the hours · or swap for a bánh mì at Huỳnh Hoa",
+   "title": "Breakfast at Amaya"
   },
   "bk27": {
    "end": "10:00am",
@@ -116,11 +127,11 @@
   },
   "cafeapt": {
    "day": "2027-01-01",
-   "leg": "walk|9|0.65|9:00pm|After, it's about 15 min on foot to the hotel, or a short Grab|",
+   "leg": "walk|9|0.65|9:00pm|After, it's about 14 min on foot to the hotel, or a short Grab|",
    "order": "Mom: a tea; you: cà phê muối (salt coffee)",
    "q": "The Cafe Apartment, 42 Nguyen Hue, Ho Chi Minh City",
    "status": "idea",
-   "sub": "42 Nguyen Hue, about 15 min on foot from the hotel · old apartment block stacked with cafes, best lit up at night · pick one with a balcony over the street · Katinat has branches all over District 1 if you'd rather",
+   "sub": "42 Nguyen Hue, about 14 min on foot from the hotel · old apartment block stacked with cafes, best lit up at night · pick one with a balcony over the street · Katinat has branches all over District 1 if you'd rather",
    "time": "9:10pm",
    "title": "Nguyen Hue walking street and the Cafe Apartment",
    "type": "coffee"
@@ -242,11 +253,11 @@
   "hoatuc": {
    "cost": "₫₫ on Michelin's scale",
    "day": "2027-01-01",
-   "leg": "walk|8|0.5|7:35pm|Or a short Grab|JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
+   "leg": "walk|6|0.47|7:37pm|Or a short Grab|Amaya Saigon Boutique Hotel, Le Thanh Ton, Ho Chi Minh City",
    "order": "Pink pomelo salad with crab and shrimp; skip the bò lá lốt (it's beef)",
    "q": "Hoa Tuc, 74/7 Hai Ba Trung, Ho Chi Minh City",
    "status": "todo",
-   "sub": "74/7 Hai Ba Trung, District 1, in a courtyard off the street · about 8 min on foot from the hotel · open 11am to 10pm · Jan 1 is a holiday, reserve ahead",
+   "sub": "74/7 Hai Ba Trung, District 1, in a courtyard off the street · about 6 min on foot from the hotel · open 11am to 10pm · Jan 1 is a holiday, reserve ahead",
    "time": "7:45pm",
    "title": "Dinner at Hoa Túc, Michelin-listed",
    "type": "food"
@@ -319,7 +330,7 @@
   },
   "i41": {
    "end": "9:20am",
-   "leg": "grab|10|1.4|8:50am||JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
+   "leg": "grab|10|1.3|8:50am||Amaya Saigon Boutique Hotel, Le Thanh Ton, Ho Chi Minh City",
    "time": "9:00am"
   },
   "i5": {
@@ -385,6 +396,7 @@
    "cancel": "Full refund until Dec 31, 11:59am",
    "day": "2027-01-01",
    "end": "7:25pm",
+   "hidden": true,
    "q": "JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
    "status": "booked",
    "sub": "Corner of Nguyen Du and Le Van Huu, District 1, use the Nguyen Du Street entrance · 1 night, one-bedroom apartment with a balcony · breakfast is extra, about 556,000 dong each · no check-in after midnight · +84 28 3520 9530",
@@ -620,8 +632,8 @@
   },
   "out02": {
    "end": "11:45am",
-   "leg": "grab|10|1.6|11:15am||",
-   "q": "JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
+   "leg": "grab|10|1.5|11:15am||",
+   "q": "Amaya Saigon Boutique Hotel, Le Thanh Ton, Ho Chi Minh City",
    "sub": "Checkout is noon · pack before breakfast, you leave for the airport at 11:45",
    "time": "11:25am"
   },
@@ -688,9 +700,9 @@
    "type": "hotel"
   },
   "sg01": {
-   "q": "JW Marriott Hotel & Suites Saigon, The Apartments, Nguyen Du, Ho Chi Minh City",
-   "sub": "Holiday-evening traffic · follow the app's pickup lane at arrivals · set the drop-off to The Apartments on Nguyen Du Street, not the main hotel's Hai Ba Trung entrance · or the hotel can send a car, from 2,550,000 dong, just reply to their Dec 29 email",
-   "title": "Grab to JW Marriott, about 40 min"
+   "q": "Amaya Saigon Boutique Hotel, Le Thanh Ton, Ho Chi Minh City",
+   "sub": "Holiday-evening traffic · follow the app's pickup lane at arrivals · set the drop-off to Amaya Saigon Boutique Hotel, 15F Le Thanh Ton",
+   "title": "Grab to Amaya Saigon, about 40 min"
   },
   "shuttle": {
    "sub": "Pickup around 8:00am at Lucien, confirmed by Janet · about 2.5 hours to the bay · she sends the transfer details before you leave",
@@ -799,7 +811,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 30, 11:25am Vietnam"
+  "at": "Dec 30, 4:19pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -882,12 +894,12 @@
    "how": "Asked Luna at Lucien to book it on Dec 26 · 7:30pm, or anything from 5:00 to 8:30pm, no beef · waiting to hear"
   },
   "t-twin": {
-   "due": "2026-12-30",
+   "due": "2026-12-31",
    "for": "Jan 1",
-   "how": "The concierge emailed Dec 29 and takes special requests, so reply to that or call · Trip.com lists this apartment with one king bed · if they can't add a bed or switch you, free cancellation ends Dec 31 at 11:59am",
-   "t": "Ask JW Marriott about a second bed",
-   "tel": "+84 28 3520 9530",
-   "tl": "JW Marriott Apartments"
+   "how": "Ask if the window faces outside, that it's 2 twin beds, and that breakfast for two is included · say you'll arrive about 7pm",
+   "t": "Call Amaya about the window and breakfast",
+   "tel": "+84 28 3939 3636",
+   "tl": "Amaya Saigon"
   },
   "t-visa": {
    "due": "2026-12-26",
