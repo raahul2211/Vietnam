@@ -1,8 +1,8 @@
 {
  "needs": [
   {
-   "text": "Check in online for Teh Dar, it's open now",
-   "why": "It opened at 6:00pm tonight and closes at 3:00pm tomorrow. Do it tonight, because you're in the cooking class until 1:00pm tomorrow.",
+   "text": "Check in online for Teh Dar, it closes at 3:00pm today",
+   "why": "Do it at breakfast, before the 8:10am pickup. You're in the cooking class until 1:00pm, then at the Kimmy fitting.",
    "id": "tehdar",
    "until": "2026-12-31"
   }
@@ -251,6 +251,11 @@
  ],
  "runs": [
   {
+   "at": "Dec 31, 6:21am Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Teh Dar online check-in closes at 3:00pm today, so do it before the 8:10am class pickup."
+  },
+  {
    "at": "Dec 30, 10:02pm Vietnam",
    "ok": true,
    "note": "Cooking class picks you up at the hotel at 8:10am tomorrow. Breakfast is 7:10am."
@@ -344,11 +349,6 @@
    "at": "Dec 28, 9:11am Vietnam",
    "ok": true,
    "note": "Bat Trang is first today, with the right drop-off. Obama lunch is 12:40pm, the temple 1:35pm."
-  },
-  {
-   "at": "Dec 28, 9:03am Vietnam",
-   "ok": true,
-   "note": "Flex Time added at 5:05pm today for a massage or shopping, with spas that take cards."
   }
  ]
 }
