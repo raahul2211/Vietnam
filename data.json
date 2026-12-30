@@ -299,11 +299,11 @@
   "i20": {
    "end": "8:10pm",
    "leg": "grab|10|1.36|7:10pm|Or 15 min on foot|Bel Marina Hoi An Resort, Hoi An",
-   "order": "Bring 2 or 3 photos. For leather: full-grain or top-grain, not PU or bonded, and ask to see a cut edge",
+   "order": "Suit first, then a jacket or two. Show 2 or 3 photos of each, and ask what the fabric is made of and what the lining is",
    "q": "Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An",
-   "sub": "70 Tran Hung Dao · listed to 9pm · suits, shirts and dresses, and ask about leather jackets · no leather? AODA is 4 min on foot at 89 Phan Chau Trinh · agree a fitting tomorrow at 1:20pm and pickup tomorrow at 7:20pm · get the price and times in writing",
+   "sub": "70 Tran Hung Dao · listed to 9pm · pick fabric, get measured · agree a fitting tomorrow at 1:20pm and pickup tomorrow at 7:20pm · the suit comes first if they can't finish it all · get the price and times in writing",
    "time": "7:20pm",
-   "title": "Kimmy Tailor: everything in one stop"
+   "title": "Kimmy Tailor: suit and jackets"
   },
   "i21": {
    "end": "8:45pm",
@@ -829,7 +829,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 30, 5:43pm Vietnam"
+  "at": "Dec 30, 5:58pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -934,7 +934,7 @@
   "x-aoda": {
    "due": "2026-12-30",
    "for": "Dec 30",
-   "how": "Ask if they make leather jackets, if it can be ready tomorrow by 7:20pm, and their Dec 31 and Jan 1 hours",
+   "how": "Ask if a suit and a jacket can be ready tomorrow by 7:20pm with a 1:20pm fitting, and their Dec 31 and Jan 1 hours",
    "t": "Call Kimmy Tailor before you go",
    "tel": "+84 235 3862 063",
    "tl": "Kimmy Tailor"

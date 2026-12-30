@@ -11,6 +11,12 @@
   {
    "at": "2026-12-30",
    "kind": "changed",
+   "text": "Kimmy at 7:20pm tonight is now a suit and jackets, no leather",
+   "id": "i20"
+  },
+  {
+   "at": "2026-12-30",
+   "kind": "changed",
    "text": "Kimmy Tailor at 7:20pm tonight replaces AODA and Yaly, not booked",
    "id": "i20"
   },
@@ -241,15 +247,14 @@
    "kind": "changed",
    "text": "Train Street added tonight at 7:00pm, so dinner moves to 8:10pm",
    "id": "i4"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "St. Joseph's Cathedral added on Monday at 2:35pm",
-   "id": "cathedral"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 30, 5:55pm Vietnam",
+   "ok": true,
+   "note": "Kimmy tonight is for a suit and jackets, no leather."
+  },
   {
    "at": "Dec 30, 5:42pm Vietnam",
    "ok": true,
@@ -344,11 +349,6 @@
    "at": "Dec 27, 7:50pm Vietnam",
    "ok": true,
    "note": "First photo of our own is on the site."
-  },
-  {
-   "at": "Dec 27, 7:43pm Vietnam",
-   "ok": true,
-   "note": "Today's page now matches what really happened, with Train Street still to come."
   }
  ]
 }
