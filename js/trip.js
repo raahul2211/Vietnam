@@ -305,7 +305,7 @@ export const HOT = [
  {from:"2026-12-26",to:"2026-12-28",en:"Lucien Hanoi Lakeside Hotel",vn:"Khách sạn Lucien Hanoi Lakeside",ad:"Số 2 Ngõ Cầu Gỗ, phố Hàng Bạc, quận Hoàn Kiếm, Hà Nội",tel:"+84 24 3379 6666",note:"In the Old Quarter, one block from Hoan Kiem Lake"},
  {from:"2026-12-29",to:"2026-12-29",en:"Mon Cheri cruise, Tuan Chau marina",vn:"Du thuyền Mon Chéri · Cảng tàu khách quốc tế Tuần Châu",ad:"Tuần Châu, Hạ Long, Quảng Ninh",tel:"+84 904 699 428",note:"You sleep on the boat; BestPrice's WhatsApp is the contact"},
  {from:"2026-12-30",to:"2026-12-31",en:"Bel Marina Hoi An Resort",vn:"Bel Marina Hội An Resort",ad:"127 Nguyễn Phúc Tần, Hội An",tel:"+84 235 393 8888",note:"On An Hoi island, across the footbridge from the Old Town"},
- {from:"2027-01-01",to:"2027-01-01",en:"Hotel Grand Saigon",vn:"Khách sạn Grand Sài Gòn",ad:"8 Đồng Khởi, Quận 1, TP. Hồ Chí Minh",tel:"+84 28 3915 5555",note:"District 1, by the Saigon River"},
+ {from:"2027-01-01",to:"2027-01-01",en:"Amaya Saigon Boutique Hotel",vn:"Khách sạn Amaya Saigon Boutique",ad:"15F Lê Thánh Tôn, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh",tel:"+84 28 3939 3636",note:"District 1, on Le Thanh Ton"},
  {from:"2027-01-02",to:"2027-01-02",en:"Tan Son Nhat airport, international terminal",vn:"Sân bay Tân Sơn Nhất · Ga quốc tế",ad:"Tân Sơn Nhất, TP. Hồ Chí Minh",tel:"",note:"Both flights leave from the international terminal"}
 ];
 
