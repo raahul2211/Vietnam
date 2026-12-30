@@ -216,7 +216,10 @@
    "type": "ticket"
   },
   "fit31": {
-   "sub": "The middle fitting, so there's still time to fix it by morning · then pick up the jacket on the way home"
+   "leg": "walk|10|0.77|7:05pm||Lune Center for the Performing Arts, 1A Nguyen Phuc Chu, Hoi An",
+   "q": "Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An",
+   "sub": "70 Tran Hung Dao · try everything on before you pay the rest · ask tonight if they close early for New Year's Eve · Grab or walk back by 8",
+   "title": "Pick up at Kimmy"
   },
   "flex28": {
    "cost": "Listed before VAT: foot massage from 290,000 dong, relaxing massage from 590,000",
@@ -294,22 +297,28 @@
    "time": "10:45am"
   },
   "i20": {
-   "end": "9:15pm",
-   "leg": "walk|4|0.31|8:35pm||Banh Mi Phuong, 2B Phan Chau Trinh, Hoi An",
-   "sub": "47 Tran Phu, open to 9:30pm · pick fabric, get measured · agree now on a fitting tomorrow at 7:20pm and pickup Jan 1 at 10am",
-   "time": "8:40pm"
+   "end": "8:10pm",
+   "leg": "grab|10|1.36|7:10pm|Or 15 min on foot|Bel Marina Hoi An Resort, Hoi An",
+   "order": "Bring 2 or 3 photos. For leather: full-grain or top-grain, not PU or bonded, and ask to see a cut edge",
+   "q": "Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An",
+   "sub": "70 Tran Hung Dao · listed to 9pm · suits, shirts and dresses, and ask about leather jackets · no leather? AODA is 4 min on foot at 89 Phan Chau Trinh · agree a fitting tomorrow at 1:20pm and pickup tomorrow at 7:20pm · get the price and times in writing",
+   "time": "7:20pm",
+   "title": "Kimmy Tailor: everything in one stop"
   },
   "i21": {
-   "end": "8:35pm",
-   "leg": "walk|10|0.74|8:05pm||89 Phan Chau Trinh, Hoi An",
-   "sub": "Pork, chicken or egg; order no beef · go before Yaly, closing is listed as 9:00 or 9:30pm",
-   "time": "8:15pm"
+   "end": "8:45pm",
+   "leg": "walk|10|0.74|8:10pm||Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An",
+   "sub": "Pork, chicken or egg; order no beef · closing is listed as 9:00 or 9:30pm",
+   "time": "8:20pm"
+  },
+  "i26": {
+   "leg": "walk|5|0.38|10:25am||Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An"
   },
   "i27": {
    "day": "2026-12-30",
    "opt": "If up for it",
    "sub": "Float a candle from the An Hoi bank, steps from the hotel · agree the price first, about 150,000 dong · tonight, not NYE, when the river is packed",
-   "time": "9:55pm"
+   "time": "9:40pm"
   },
   "i3": {
    "end": "11:50am",
@@ -358,6 +367,7 @@
   "jacket30": {
    "day": "2026-12-30",
    "end": "8:05pm",
+   "hidden": true,
    "leg": "walk|12|0.86|7:10pm|Or a short Grab to the Phan Chau Trinh side|Bel Marina Hoi An Resort, Hoi An",
    "order": "Real leather, full-grain or top-grain, not PU or bonded. Ask to see a cut edge, a light lining, and a smooth metal zip. Bring 2 or 3 photos",
    "q": "AODA 89 Phan Châu Trinh Leather Jacket, Hoi An",
@@ -371,18 +381,19 @@
    "day": "2026-12-31",
    "end": "1:40pm",
    "leg": "grab|15||1:05pm||120 Ly Thuong Kiet, Hoi An",
-   "order": "Zip it up, lift both arms, sit down, check the shoulders and sleeve length",
-   "q": "AODA 89 Phan Châu Trinh Leather Jacket, Hoi An",
+   "order": "Lift both arms, sit down, check the shoulders and sleeve length",
+   "q": "Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An",
    "status": "idea",
-   "sub": "Straight from the cooking class, Mom goes back to rest · get changes marked now so they have the afternoon to fix them · then a short Grab to the hotel",
+   "sub": "70 Tran Hung Dao, straight from the cooking class · Mom comes too if she ordered something, otherwise she goes back to rest · get changes marked now so they have the afternoon to fix them · then a short Grab to the hotel",
    "time": "1:20pm",
-   "title": "Try on the jacket at AODA",
+   "title": "Fitting at Kimmy",
    "type": "shop",
    "who": "raahul"
   },
   "jacket31b": {
    "day": "2026-12-31",
    "end": "8:00pm",
+   "hidden": true,
    "leg": "walk|6|0.43|7:41pm||Yaly Couture, 47 Tran Phu, Hoi An",
    "q": "AODA 89 Phan Châu Trinh Leather Jacket, Hoi An",
    "status": "idea",
@@ -518,7 +529,7 @@
   "mid31": {
    "end": "2:30pm",
    "leg": "grab|15||1:05pm||120 Ly Thuong Kiet, Hoi An",
-   "sub": "The class drops you back at the meeting point, then a short Grab · Raahul stops at AODA first and is back about 1:50 · it's a long night ahead",
+   "sub": "The class drops you back at the meeting point, then a short Grab · Raahul stops at Kimmy first and is back about 1:50 · it's a long night ahead",
    "time": "1:20pm"
   },
   "mkt27": {
@@ -587,9 +598,9 @@
    "type": "spa"
   },
   "nm30": {
-   "end": "9:50pm",
-   "leg": "walk|14||9:16pm|Or a short Grab|Yaly Couture, 47 Tran Phu, Hoi An",
-   "time": "9:30pm"
+   "end": "9:30pm",
+   "leg": "walk|13|1.01|8:46pm|Or a short Grab|Banh Mi Phuong, 2B Phan Chau Trinh, Hoi An",
+   "time": "9:00pm"
   },
   "notecoffee": {
    "day": "2026-12-27",
@@ -694,7 +705,7 @@
    "day": "2026-12-31",
    "q": "Bel Marina Hoi An Resort, Hoi An",
    "status": "idea",
-   "sub": "Same island · Mom heads straight back, Raahul joins about 8:15 after his fitting and the jacket",
+   "sub": "Same island · Mom heads straight back, Raahul joins by 8 after the tailor",
    "time": "7:20pm",
    "title": "Back to the hotel to rest",
    "type": "hotel"
@@ -757,6 +768,13 @@
    "title": "Swap the puppet voucher for tickets",
    "type": "ticket"
   },
+  "tail1": {
+   "leg": "walk|6|0.41|9:58am||Japanese Covered Bridge, Hoi An",
+   "opt": "Optional",
+   "q": "Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An",
+   "sub": "70 Tran Hung Dao, 6 min on foot from the bridge · skip it if you picked everything up last night · ask about New Year's Day hours",
+   "title": "Kimmy again, only if something needs fixing"
+  },
   "taka": {
    "day": "2027-01-02",
    "end": "10:30am",
@@ -811,7 +829,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 30, 4:19pm Vietnam"
+  "at": "Dec 30, 5:43pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -910,13 +928,16 @@
    "u": "https://evisa.gov.vn/e-visa/search",
    "ul": "evisa.gov.vn"
   },
+  "t-yaly": {
+   "hidden": true
+  },
   "x-aoda": {
    "due": "2026-12-30",
    "for": "Dec 30",
-   "how": "Ask the price, if 7:25pm tonight works, if it can be ready tomorrow by 7:50pm, and their Dec 31 and Jan 1 hours",
-   "t": "Message AODA about the jacket",
-   "tel": "+84 905 517 850",
-   "tl": "AODA"
+   "how": "Ask if they make leather jackets, if it can be ready tomorrow by 7:20pm, and their Dec 31 and Jan 1 hours",
+   "t": "Call Kimmy Tailor before you go",
+   "tel": "+84 235 3862 063",
+   "tl": "Kimmy Tailor"
   },
   "x-omamori": {
    "due": "2026-12-27",

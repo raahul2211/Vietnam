@@ -10,6 +10,24 @@
  "log": [
   {
    "at": "2026-12-30",
+   "kind": "changed",
+   "text": "Kimmy Tailor at 7:20pm tonight replaces AODA and Yaly, not booked",
+   "id": "i20"
+  },
+  {
+   "at": "2026-12-30",
+   "kind": "changed",
+   "text": "Bánh mì is 8:20pm and the night market 9:00pm",
+   "id": "i21"
+  },
+  {
+   "at": "2026-12-30",
+   "kind": "changed",
+   "text": "Tomorrow: fitting at Kimmy at 1:20pm, pickup at 7:20pm",
+   "id": "jacket31"
+  },
+  {
+   "at": "2026-12-30",
    "kind": "booked",
    "text": "Amaya Saigon Boutique Hotel booked for Jan 1, Deluxe room with 2 twin beds",
    "id": "amaya"
@@ -229,27 +247,14 @@
    "kind": "changed",
    "text": "St. Joseph's Cathedral added on Monday at 2:35pm",
    "id": "cathedral"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Lake and temple are first after all, then egg coffee and the market",
-   "id": "i2"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Lake and temple move to 4:25pm, right before the puppets",
-   "id": "i2"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Sunday reshuffled: lake and temple first, bún chả at 3:00pm, dinner at 7:30pm",
-   "id": "i5"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 30, 5:42pm Vietnam",
+   "ok": true,
+   "note": "One tailor tonight instead of two: Kimmy, at 7:20pm. Tomorrow's fitting and pickup moved there too."
+  },
   {
    "at": "Dec 30, 4:17pm Vietnam",
    "ok": true,
@@ -344,11 +349,6 @@
    "at": "Dec 27, 7:43pm Vietnam",
    "ok": true,
    "note": "Today's page now matches what really happened, with Train Street still to come."
-  },
-  {
-   "at": "Dec 27, 7:35pm Vietnam",
-   "ok": true,
-   "note": "Train Street is back on tonight, after dinner."
   }
  ]
 }

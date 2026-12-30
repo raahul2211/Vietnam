@@ -2115,8 +2115,8 @@
    108.32205
   ],
   "i20": [
-   15.87725,
-   108.33019
+   15.88005,
+   108.32687
   ],
   "i21": [
    15.87848,
@@ -2259,8 +2259,8 @@
    108.32205
   ],
   "tail1": [
-   15.87725,
-   108.33019
+   15.88005,
+   108.32687
   ],
   "mh759": [
    10.81065,
@@ -2323,8 +2323,8 @@
    106.7049
   ],
   "fit31": [
-   15.87725,
-   108.33019
+   15.88005,
+   108.32687
   ],
   "lun30": [
    20.83191,
@@ -2427,8 +2427,8 @@
    108.3268
   ],
   "jacket31": [
-   15.8776,
-   108.3268
+   15.88005,
+   108.32687
   ],
   "jacket31b": [
    15.8776,
@@ -2455,9 +2455,6 @@
   "beach1",
   "crawl2",
   "leather",
-  "fit31",
-  "i20",
-  "tail1",
   "luklak",
   "taka",
   "jwmarriott",
@@ -2475,7 +2472,6 @@
   "murals28",
   "massage28",
   "jacket30",
-  "jacket31",
   "jacket31b",
   "amaya"
  ],
@@ -2656,6 +2652,12 @@
     "It's on Le Thanh Ton, about 8 minutes on foot from the Opera House."
    ],
    "x": "Pay the service fee and deposit at check-in, and get the 1,000,000 dong deposit back at checkout."
+  },
+  "i20": {
+   "f": [
+    "Kimmy is rated 4.8 out of 5 on Tripadvisor, from more than 7,900 reviews."
+   ],
+   "x": "Photograph the receipt with the price, what you ordered and the pickup time."
   }
  }
 }
