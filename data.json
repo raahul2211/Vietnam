@@ -971,12 +971,12 @@
   }
  },
  "rate": {
-  "at": "Dec 30",
-  "rate": 26190,
+  "at": "Dec 31",
+  "rate": 26140,
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 31, 3:54pm Vietnam"
+  "at": "Dec 31, 6:22pm Vietnam"
  },
  "todo": {
   "r-lucien": true,

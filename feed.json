@@ -1,14 +1,14 @@
 {
  "needs": [
   {
-   "text": "Get Emma's answer on both times",
-   "why": "Fitting at 5:00 or 7:15pm today, and pickup at 9:00am tomorrow.",
-   "id": "jacket31",
-   "until": "2026-12-31"
+   "text": "Settle both tailor times with Emma",
+   "why": "Go at 7:15pm tonight if the 5:00 fitting didn't happen, they're listed as closing at 8:00. Ask if 9:00am tomorrow works for pickup.",
+   "id": "tail1",
+   "until": "2027-01-01"
   },
   {
    "text": "Ask Phi for the class address",
-   "why": "It's not on the WhatsApp profile, and you need it to plan the ride.",
+   "why": "It's not on the WhatsApp profile, and you need it tonight to plan the 9:40am ride tomorrow.",
    "id": "i25",
    "until": "2027-01-01"
   },
@@ -17,9 +17,27 @@
    "why": "Waiting on Alex's price. Grab is the backup.",
    "id": "co1",
    "until": "2027-01-01"
+  },
+  {
+   "text": "Check in online for tomorrow's Saigon flight",
+   "why": "If you haven't yet. VietJet opens it 24 hours ahead and closes it an hour before, at 3:15pm tomorrow. Use vietjetair.com with your VietJet code. Checked bags still go to the counter.",
+   "id": "vj643",
+   "until": "2027-01-01"
+  },
+  {
+   "text": "Check Mom in for her Jan 2 flight, and check her seat",
+   "why": "Malaysia Airlines opened check-in today, and its email shows no seat saved for her. Use the link in the email and have her passport ready to scan.",
+   "id": "mh759",
+   "until": "2027-01-02"
   }
  ],
  "log": [
+  {
+   "at": "2026-12-31",
+   "kind": "info",
+   "text": "Online check-in is open for Mom's flight to Kuala Lumpur on Jan 2, still 4:40pm",
+   "id": "mh759"
+  },
   {
    "at": "2026-12-31",
    "kind": "changed",
@@ -253,15 +271,14 @@
    "kind": "changed",
    "text": "Bat Trang is first today at 10:10am, with the drop-off corrected to the pottery museum",
    "id": "bt"
-  },
-  {
-   "at": "2026-12-28",
-   "kind": "changed",
-   "text": "Obama's bún chả is now 12:40pm and the Temple of Literature 1:35pm",
-   "id": "obama28"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 31, 6:21pm Vietnam",
+   "ok": true,
+   "note": "Mom's Jan 2 flight is open for check-in. Tonight: the tailor at 7:15pm if the 5:00 fitting didn't happen, then dinner at 9:00."
+  },
   {
    "at": "Dec 31, 3:52pm Vietnam",
    "ok": true,
@@ -356,11 +373,6 @@
    "at": "Dec 29, 11:49am Vietnam",
    "ok": true,
    "note": "The boat plan now has sunrise, tai chi, the bamboo boat and squid fishing, plus a no-kayak option for Mom."
-  },
-  {
-   "at": "Dec 29, 6:21am Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Both open items for JW Marriott on Jan 1 still stand."
   }
  ]
 }
