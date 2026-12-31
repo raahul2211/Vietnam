@@ -1,12 +1,6 @@
 {
  "needs": [
   {
-   "text": "Book the massage at Art Spa for 2:00pm",
-   "why": "WhatsApp +84 906 488 820. If it's full, Coral Spa is on the same street, +84 905 844 228.",
-   "id": "massage31",
-   "until": "2026-12-31"
-  },
-  {
    "text": "Get Emma's answer on both times",
    "why": "Fitting at 5:00 or 7:15pm today, and pickup at 9:00am tomorrow.",
    "id": "jacket31",
@@ -26,6 +20,12 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-31",
+   "kind": "changed",
+   "text": "Both massages are at Hot Stone Spa, across from the hotel, not Art Spa",
+   "id": "massage31"
+  },
   {
    "at": "2026-12-31",
    "kind": "booked",
@@ -259,15 +259,14 @@
    "kind": "changed",
    "text": "Obama's bún chả moves to 2:10pm and is fine to miss, the cathedral is at 3:00pm",
    "id": "obama28"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "info",
-   "text": "Added your own photo to the egg tart stop",
-   "id": "tart27"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 31, 1:23pm Vietnam",
+   "ok": true,
+   "note": "You're both at Hot Stone Spa. Be out by 4:15pm, and check for Emma's answer on the fitting."
+  },
   {
    "at": "Dec 31, 1:11pm Vietnam",
    "ok": true,
@@ -362,11 +361,6 @@
    "at": "Dec 28, 2:08pm Vietnam",
    "ok": true,
    "note": "After the temple, Mom does the murals and a massage, Raahul does the cathedral and coffee."
-  },
-  {
-   "at": "Dec 28, 1:55pm Vietnam",
-   "ok": true,
-   "note": "Lunch is now about 2:20pm, so the temple, murals and massage each move back a little."
   }
  ]
 }

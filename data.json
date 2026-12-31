@@ -574,16 +574,15 @@
    "who": "raahul"
   },
   "massage31": {
-   "cost": "Listed at 927,000 dong for 130 minutes, 797,000 for 100",
    "day": "2026-12-31",
-   "end": "4:10pm",
-   "leg": "walk|8||1:50pm||Bel Marina Hoi An Resort, Hoi An",
-   "order": "Deep tissue, firm, mostly back and shoulders, extra on the upper left",
-   "q": "Art Spa, 37 Nguyen Phuc Tan, Hoi An",
-   "status": "todo",
-   "sub": "37 Nguyen Phuc Tan, same street as the hotel · 130 minutes · not booked yet, WhatsApp +84 906 488 820 · be out by 4:15",
-   "time": "2:00pm",
-   "title": "Raahul's deep tissue massage at Art Spa",
+   "end": "4:15pm",
+   "leg": "",
+   "order": "Extra pressure on the back and shoulders, mostly the upper left · stronger: mạnh hơn",
+   "q": "Hot Stone Spa, 114 Nguyen Phuc Tan, Hoi An",
+   "status": "idea",
+   "sub": "114 Nguyen Phuc Tan, with Mom · Asian massage, extra pressure",
+   "time": "1:20pm",
+   "title": "Hot Stone Spa: Raahul's massage",
    "type": "spa",
    "who": "raahul"
   },
@@ -607,6 +606,7 @@
   },
   "mid31": {
    "end": "1:50pm",
+   "hidden": true,
    "leg": "pickup|0|||Drop-off is part of the class, ask the driver to confirm|",
    "sub": "Ask the desk for checkout at 1:00pm tomorrow, your car leaves at 1:15 · spas at 2:00",
    "time": "1:20pm",
@@ -769,9 +769,9 @@
    "end": "4:55pm",
    "q": "Bel Marina Hoi An Resort, Hoi An",
    "status": "idea",
-   "sub": "Theater Passes on both phones · check in online for tomorrow's 4:15pm flight",
+   "sub": "Ask the desk for checkout at 1:00pm tomorrow · Theater Passes on both phones · check in online for tomorrow's 4:15pm flight",
    "time": "4:25pm",
-   "title": "Get dressed for the show",
+   "title": "Back at the hotel, get dressed for the show",
    "type": "hotel"
   },
   "rest27": {
@@ -826,15 +826,15 @@
    "who": ""
   },
   "spa31": {
-   "cost": "About 350,000 dong for the feet and 450,000 for the hair wash, confirm the total first",
+   "cost": "",
    "end": "4:15pm",
-   "leg": "walk|2||1:58pm|Across the street|Bel Marina Hoi An Resort, Hoi An",
-   "order": "Pedicure with dead skin scrub, then a 60-minute hair wash and blow-dry · ask for clean, sterilized tools",
+   "leg": "",
+   "order": "Pedicure and massage · softer: nhẹ thôi",
    "q": "Hot Stone Spa, 114 Nguyen Phuc Tan, Hoi An",
    "status": "idea",
-   "sub": "Hot Stone Spa, 114 Nguyen Phuc Tan, across from the hotel · feet first, then the 60-min hair wash about 3:15 so it's fresh for tonight · +84 905 626 335",
-   "time": "2:00pm",
-   "title": "Mom's pedicure, foot scrub and hair wash"
+   "sub": "114 Nguyen Phuc Tan, across from the hotel · you're both here · be out by 4:15",
+   "time": "1:20pm",
+   "title": "Hot Stone Spa: Mom's pedicure and massage"
   },
   "squid29": {
    "day": "2026-12-29",
@@ -932,7 +932,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 31, 1:08pm Vietnam"
+  "at": "Dec 31, 1:24pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
