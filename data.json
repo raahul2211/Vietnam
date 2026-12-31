@@ -323,6 +323,9 @@
    "sub": "Pork, chicken or egg; order no beef · closing is listed as 9:00 or 9:30pm",
    "time": "8:20pm"
   },
+  "i25": {
+   "spare": "Only if you have the energy after the fitting"
+  },
   "i26": {
    "leg": "walk|5|0.38|10:25am||Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An"
   },
@@ -436,6 +439,9 @@
    "who": "raahul"
   },
   "lasiesta": {
+   "hidden": true
+  },
+  "leather": {
    "hidden": true
   },
   "lounge01": {
@@ -841,7 +847,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 31, 6:30am Vietnam"
+  "at": "Dec 31, 7:46am Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -888,6 +894,9 @@
    "how": "Booked through BestPrice · 11:30am at the harbor, lunch stop agreed"
   },
   "t-dad": {
+   "hidden": true
+  },
+  "t-leather": {
    "hidden": true
   },
   "t-mdac": {

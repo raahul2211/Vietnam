@@ -3,6 +3,12 @@
  "log": [
   {
    "at": "2026-12-31",
+   "kind": "changed",
+   "text": "Leather class dropped today, the afternoon is free after the fitting",
+   "id": "mid31"
+  },
+  {
+   "at": "2026-12-31",
    "kind": "info",
    "text": "Checked in online for Teh Dar tonight, one Theater Pass each, welcome drink included",
    "id": "tehdar"
@@ -234,15 +240,14 @@
    "kind": "changed",
    "text": "Dinner tonight is Bún Chả Ta, near the hotel",
    "id": "bunta27"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "The Note Coffee added tonight at 6:17pm, between the puppets and Train Street",
-   "id": "notecoffee"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 31, 7:57am Vietnam",
+   "ok": true,
+   "note": "No leather class today. The afternoon is free after the 1:20pm fitting, until you leave for Teh Dar at 5:20pm."
+  },
   {
    "at": "Dec 31, 6:26am Vietnam",
    "ok": true,
@@ -337,11 +342,6 @@
    "at": "Dec 28, 1:53pm Vietnam",
    "ok": true,
    "note": "Temple and the Phung Hung murals together, then Mom's massage at 4:35pm."
-  },
-  {
-   "at": "Dec 28, 1:03pm Vietnam",
-   "ok": true,
-   "note": "Running a little later: Obama lunch at 2:00pm, Temple of Literature at 3:00pm."
   }
  ]
 }
