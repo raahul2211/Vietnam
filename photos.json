@@ -1961,6 +1961,9 @@
   ],
   "renrua31": [
    "cafes"
+  ],
+  "littlenu31": [
+   "cafes"
   ]
  },
  "dishes": {
@@ -2472,6 +2475,10 @@
   "renrua31": [
    15.88133,
    108.32926
+  ],
+  "littlenu31": [
+   15.88063,
+   108.32791
   ]
  },
  "approx": [
@@ -2514,7 +2521,8 @@
   "tail1",
   "massage31",
   "hair31",
-  "renrua31"
+  "renrua31",
+  "littlenu31"
  ],
  "guide": {
   "luklak": {
@@ -2731,7 +2739,10 @@
    "x": "The /4 in the address means it's down a small alley off number 60, so look for the sign."
   },
   "renrua31": {
-   "x": "Leave by 4:10pm to fit in Madam Khánh and still make the show."
+   "x": "Get it to go. You need to be walking back by 4:30pm to make the show."
+  },
+  "littlenu31": {
+   "x": "Madam Khánh is a few doors down at 115, so check the line on your way past."
   }
  }
 }

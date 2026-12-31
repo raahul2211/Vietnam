@@ -23,6 +23,12 @@
   {
    "at": "2026-12-31",
    "kind": "changed",
+   "text": "Little Nu Coffee added before Madam Khánh, and Ren Rứa moves to 4:20pm if there's time",
+   "id": "littlenu31"
+  },
+  {
+   "at": "2026-12-31",
+   "kind": "changed",
    "text": "Mom's hair wash is at SuNam at 3:30pm, on the hotel's street",
    "id": "hair31"
   },
@@ -253,15 +259,14 @@
    "kind": "changed",
    "text": "Obama's bún chả is now 12:40pm and the Temple of Literature 1:35pm",
    "id": "obama28"
-  },
-  {
-   "at": "2026-12-28",
-   "kind": "changed",
-   "text": "Flex Time added today at 5:05pm: a massage or shopping for Mom, if she wants",
-   "id": "flex28"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 31, 3:52pm Vietnam",
+   "ok": true,
+   "note": "Raahul: Little Nu Coffee, Madam Khánh, then Ren Rứa if there's time. Heading back by 4:30pm."
+  },
   {
    "at": "Dec 31, 3:43pm Vietnam",
    "ok": true,
@@ -354,11 +359,6 @@
   },
   {
    "at": "Dec 29, 6:21am Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Both open items for JW Marriott on Jan 1 still stand."
-  },
-  {
-   "at": "Dec 28, 6:26pm Vietnam",
    "ok": true,
    "note": "No new trip emails. Both open items for JW Marriott on Jan 1 still stand."
   }

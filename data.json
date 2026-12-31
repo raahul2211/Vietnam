@@ -353,10 +353,10 @@
    "time": "8:20pm"
   },
   "i22": {
-   "end": "4:30pm",
+   "end": "4:15pm",
    "spare": "",
-   "sub": "115 Tran Cao Van · say no beef, không thịt bò · head back by 4:30, it's about 20 minutes on foot",
-   "time": "4:15pm",
+   "sub": "115 Tran Cao Van · say no beef, không thịt bò · get one for Mom too",
+   "time": "4:05pm",
    "title": "Bánh mì at Madam Khánh",
    "who": "raahul"
   },
@@ -510,6 +510,17 @@
   },
   "leather": {
    "hidden": true
+  },
+  "littlenu31": {
+   "day": "2026-12-31",
+   "end": "4:05pm",
+   "q": "Little Nu Coffee & Bakes, 121 Tran Cao Van, Hoi An",
+   "status": "idea",
+   "sub": "121 Tran Cao Van, a few doors from Madam Khánh · specialty coffee and pastries",
+   "time": "3:50pm",
+   "title": "Little Nu Coffee & Bakes",
+   "type": "coffee",
+   "who": "raahul"
   },
   "lounge01": {
    "day": "2027-01-01",
@@ -796,11 +807,13 @@
   },
   "renrua31": {
    "day": "2026-12-31",
-   "end": "4:10pm",
+   "end": "4:30pm",
+   "opt": "Only if there's time",
+   "order": "Egg coffee or salted coffee, to go",
    "q": "Ren Rua Cafe, Hoi An",
    "status": "idea",
-   "sub": "Down alley 144 off Nguyen Truong To",
-   "time": "3:45pm",
+   "sub": "Down alley 144 off Nguyen Truong To · start back to the hotel by 4:30",
+   "time": "4:20pm",
    "title": "Ren Rứa Cafe",
    "type": "coffee",
    "who": "raahul"
@@ -963,7 +976,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 31, 3:45pm Vietnam"
+  "at": "Dec 31, 3:54pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
