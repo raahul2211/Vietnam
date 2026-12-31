@@ -1,8 +1,8 @@
 {
  "needs": [
   {
-   "text": "Settle both tailor times with Emma",
-   "why": "Go at 7:15pm tonight if the 5:00 fitting didn't happen, they're listed as closing at 8:00. Ask if 9:00am tomorrow works for pickup.",
+   "text": "Get Emma's pickup time for tomorrow in writing",
+   "why": "The plan says 9:00am, and you leave for the lantern class at 9:40. Ask before you leave the shop tonight.",
    "id": "tail1",
    "until": "2027-01-01"
   },
@@ -32,6 +32,24 @@
   }
  ],
  "log": [
+  {
+   "at": "2026-12-31",
+   "kind": "info",
+   "text": "Fitted: suit jacket and pants, burgundy jacket, both of Mom's dresses. Camel jacket and pleated pants are next",
+   "id": "fit31"
+  },
+  {
+   "at": "2026-12-31",
+   "kind": "changed",
+   "text": "Dinner is by Grab scooter now: book at 8:25pm, leave at 8:40",
+   "id": "nye"
+  },
+  {
+   "at": "2026-12-31",
+   "kind": "changed",
+   "text": "Midnight fireworks in Hoi An aren't confirmed, so ask the hotel desk",
+   "id": "cd31"
+  },
   {
    "at": "2026-12-31",
    "kind": "changed",
@@ -253,27 +271,14 @@
    "kind": "changed",
    "text": "Phung Hung murals added today at 4:15pm for Mom, then her massage at 4:45pm, not booked yet",
    "id": "murals28"
-  },
-  {
-   "at": "2026-12-28",
-   "kind": "changed",
-   "text": "Raahul drops the bags, then sees the cathedral at 4:35pm and has coffee on Chan Cam",
-   "id": "blackbird28"
-  },
-  {
-   "at": "2026-12-28",
-   "kind": "changed",
-   "text": "Raahul's massage added tonight at 9:00pm, not booked yet",
-   "id": "massage28"
-  },
-  {
-   "at": "2026-12-28",
-   "kind": "changed",
-   "text": "Bún chả now 2:20pm, Temple of Literature 3:10pm",
-   "id": "obama28"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 31, 7:23pm Vietnam",
+   "ok": true,
+   "note": "Fittings are being finished tonight. Book two scooters at 8:25 and leave for dinner at 8:40."
+  },
   {
    "at": "Dec 31, 7:21pm Vietnam",
    "ok": true,
@@ -368,11 +373,6 @@
    "at": "Dec 29, 6:22pm Vietnam",
    "ok": true,
    "note": "JW Marriott confirmed Jan 1 and offered an airport car. Online check-in is open for tomorrow's flight."
-  },
-  {
-   "at": "Dec 29, 11:58am Vietnam",
-   "ok": true,
-   "note": "Priority Pass lounges are in for all three airport stops, and boat meals now show as food."
   }
  ]
 }

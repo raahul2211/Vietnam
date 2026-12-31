@@ -187,8 +187,8 @@
   "cd31": {
    "opt": "",
    "q": "An Hoi Sculpture Garden, Hoi An",
-   "sub": "The city's countdown is by the Hoai River, listed at Song Hoai Square from 10:00pm to 12:30am, fireworks time not posted · ask Bel Marina for the best spot on the An Hoi side, so there's no bridge to cross after · if Mom's done early, the river-view balcony is the fallback · watch for mopeds and pickpockets",
-   "title": "Midnight fireworks from the An Hoi bank"
+   "sub": "Fireworks here aren't confirmed: the city lists a countdown at Song Hoai Square from 10:00pm to 12:30am, but a local guide says no midnight countdown or fireworks are announced for Hoi An · ask the Bel Marina desk before dinner · if Mom's done early, the river-view balcony is the fallback · watch for mopeds and pickpockets",
+   "title": "Midnight by the river, An Hoi side"
   },
   "co1": {
    "end": "2:00pm",
@@ -243,12 +243,13 @@
    "type": "ticket"
   },
   "fit31": {
-   "end": "7:50pm",
-   "leg": "walk|12|0.85|7:03pm||Lune Center for the Performing Arts, 1A Nguyen Phuc Chu, Hoi An",
+   "end": "8:00pm",
+   "leg": "walk|12|0.85|7:13pm||Lune Center for the Performing Arts, 1A Nguyen Phuc Chu, Hoi An",
    "q": "Fifi Tailors, 116 Nguyen Phuc Tan, Hoi An",
-   "sub": "116 Nguyen Phuc Tan · they're listed as closing at 8:00pm, so go straight from the show",
-   "time": "7:15pm",
-   "title": "Fitting at Fifi Tailors, if not done at 5:00"
+   "sub": "116 Nguyen Phuc Tan, listed as closing at 8:00pm · left to do: camel jacket and pleated pants · done: suit jacket and pants, burgundy jacket, both of Mom's dresses · before you go, get tomorrow's pickup time in writing",
+   "time": "7:25pm",
+   "title": "Finish the fittings at Fifi Tailors",
+   "who": "raahul"
   },
   "flex28": {
    "cost": "Listed before VAT: foot massage from 290,000 dong, relaxing massage from 590,000",
@@ -467,11 +468,11 @@
    "order": "Suit first · check the shoulders, sleeves and trouser length, and photograph any changes they mark",
    "q": "Fifi Tailors, 116 Nguyen Phuc Tan, Hoi An",
    "status": "idea",
-   "sub": "116 Nguyen Phuc Tan, across from the hotel · waiting for Emma: 5:00 or 7:15pm · leave by 5:20 for Teh Dar even if it's not finished",
+   "sub": "116 Nguyen Phuc Tan, across from the hotel · done: suit jacket and pants, burgundy jacket, both of Mom's dresses",
    "time": "5:00pm",
-   "title": "Fitting at Fifi Tailors, if Emma says 5:00",
+   "title": "First fittings at Fifi Tailors",
    "type": "shop",
-   "who": "raahul"
+   "who": ""
   },
   "jacket31b": {
    "day": "2026-12-31",
@@ -728,6 +729,7 @@
    "type": "coffee"
   },
   "nye": {
+   "leg": "grab|15||8:40pm|Book two scooters at 8:25, tonight's waits are over 10 min. The Old Town is walking-only until about 9, so expect a short walk at the end. No scooter by 8:40? It's 12 min on foot|Bel Marina Hoi An Resort, Hoi An",
    "order": "Cao lầu with pork for both of you · Mom: ask for a chicken dish, spicy if they have it · white rose dumplings and bánh xèo usually have shrimp, so those are for Raahul",
    "status": "booked",
    "sub": "Table for 2 confirmed at the original, 106 Nguyen Thai Hoc · over the bridge into the Old Town · leave by 10:50 to beat the midnight crowd on the bridge"
@@ -839,10 +841,11 @@
   },
   "rest31": {
    "day": "2026-12-31",
+   "end": "8:25pm",
    "q": "Bel Marina Hoi An Resort, Hoi An",
    "status": "idea",
-   "sub": "Mom heads straight back · Raahul joins after the tailor, it's across the street",
-   "time": "7:20pm",
+   "sub": "Mom's back by Grab scooter, feet up until dinner · Raahul joins after the tailor, it's across the street",
+   "time": "7:25pm",
    "title": "Back to the hotel to rest",
    "type": "hotel"
   },
@@ -920,7 +923,7 @@
    "leg": "walk|2||8:58am|Across the street|Bel Marina Hoi An Resort, Hoi An",
    "opt": "",
    "q": "Fifi Tailors, 116 Nguyen Phuc Tan, Hoi An",
-   "sub": "116 Nguyen Phuc Tan · waiting for Emma to confirm 9:00am · try everything on before you pay the rest",
+   "sub": "116 Nguyen Phuc Tan · suit, burgundy and camel jackets, pleated pants, Mom's two dresses · waiting for Emma to confirm 9:00am · try everything on before you pay the rest",
    "time": "9:00am",
    "title": "Pick up the clothes at Fifi Tailors"
   },
@@ -978,7 +981,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 31, 7:24pm Vietnam"
+  "at": "Dec 31, 7:30pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
