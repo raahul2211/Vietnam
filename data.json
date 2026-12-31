@@ -267,6 +267,18 @@
   "grand": {
    "hidden": true
   },
+  "hair31": {
+   "cost": "390,000 dong for 60 minutes, plus 5% tax",
+   "day": "2026-12-31",
+   "end": "4:30pm",
+   "q": "SuNam Spa Massage & Nails, 60/4 Nguyen Phuc Tan, Hoi An",
+   "status": "idea",
+   "sub": "60/4 Nguyen Phuc Tan, same street as the hotel · herbal wash, blow-dry, neck and shoulder massage · +84 905 891 835 · back at the hotel by 4:45",
+   "time": "3:30pm",
+   "title": "Mom's hair wash at SuNam",
+   "type": "spa",
+   "who": "mom"
+  },
   "hiddengem": {
    "day": "2026-12-28",
    "end": "5:30pm",
@@ -339,6 +351,14 @@
    "leg": "walk|10|0.74|8:10pm||Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An",
    "sub": "Pork, chicken or egg; order no beef · closing is listed as 9:00 or 9:30pm",
    "time": "8:20pm"
+  },
+  "i22": {
+   "end": "4:30pm",
+   "spare": "",
+   "sub": "115 Tran Cao Van · say no beef, không thịt bò · head back by 4:30, it's about 20 minutes on foot",
+   "time": "4:15pm",
+   "title": "Bánh mì at Madam Khánh",
+   "who": "raahul"
   },
   "i25": {
    "cost": "200,000 dong each",
@@ -575,7 +595,7 @@
   },
   "massage31": {
    "day": "2026-12-31",
-   "end": "4:15pm",
+   "end": "2:30pm",
    "leg": "",
    "order": "Extra pressure on the back and shoulders, mostly the upper left · stronger: mạnh hơn",
    "q": "Hot Stone Spa, 114 Nguyen Phuc Tan, Hoi An",
@@ -766,13 +786,24 @@
   },
   "ready31": {
    "day": "2026-12-31",
-   "end": "4:55pm",
+   "end": "4:58pm",
    "q": "Bel Marina Hoi An Resort, Hoi An",
    "status": "idea",
    "sub": "Ask the desk for checkout at 1:00pm tomorrow · Theater Passes on both phones · check in online for tomorrow's 4:15pm flight",
-   "time": "4:25pm",
+   "time": "4:45pm",
    "title": "Back at the hotel, get dressed for the show",
    "type": "hotel"
+  },
+  "renrua31": {
+   "day": "2026-12-31",
+   "end": "4:10pm",
+   "q": "Ren Rua Cafe, Hoi An",
+   "status": "idea",
+   "sub": "Down alley 144 off Nguyen Truong To",
+   "time": "3:45pm",
+   "title": "Ren Rứa Cafe",
+   "type": "coffee",
+   "who": "raahul"
   },
   "rest27": {
    "end": "5:00pm",
@@ -827,12 +858,12 @@
   },
   "spa31": {
    "cost": "",
-   "end": "4:15pm",
+   "end": "3:30pm",
    "leg": "",
    "order": "Pedicure and massage · softer: nhẹ thôi",
    "q": "Hot Stone Spa, 114 Nguyen Phuc Tan, Hoi An",
    "status": "idea",
-   "sub": "114 Nguyen Phuc Tan, across from the hotel · you're both here · be out by 4:15",
+   "sub": "114 Nguyen Phuc Tan, across from the hotel · massages done by 2:30, then Mom's feet",
    "time": "1:20pm",
    "title": "Hot Stone Spa: Mom's pedicure and massage"
   },
@@ -932,7 +963,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 31, 1:24pm Vietnam"
+  "at": "Dec 31, 3:45pm Vietnam"
  },
  "todo": {
   "r-lucien": true,

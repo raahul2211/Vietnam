@@ -1955,6 +1955,12 @@
   ],
   "ready31": [
    "riverday"
+  ],
+  "hair31": [
+   "lanternst"
+  ],
+  "renrua31": [
+   "cafes"
   ]
  },
  "dishes": {
@@ -2458,6 +2464,14 @@
   "ready31": [
    15.87432,
    108.32205
+  ],
+  "hair31": [
+   15.87509,
+   108.32482
+  ],
+  "renrua31": [
+   15.88133,
+   108.32926
   ]
  },
  "approx": [
@@ -2498,7 +2512,9 @@
   "jacket31",
   "fit31",
   "tail1",
-  "massage31"
+  "massage31",
+  "hair31",
+  "renrua31"
  ],
  "guide": {
   "luklak": {
@@ -2710,6 +2726,12 @@
     "Hoi An's silk lanterns are stretched over bamboo frames that collapse flat."
    ],
    "x": "Pack the lantern flat in your carry-on so it doesn't get crushed."
+  },
+  "hair31": {
+   "x": "The /4 in the address means it's down a small alley off number 60, so look for the sign."
+  },
+  "renrua31": {
+   "x": "Leave by 4:10pm to fit in Madam Khánh and still make the show."
   }
  }
 }

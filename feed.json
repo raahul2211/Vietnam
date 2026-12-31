@@ -23,6 +23,18 @@
   {
    "at": "2026-12-31",
    "kind": "changed",
+   "text": "Mom's hair wash is at SuNam at 3:30pm, on the hotel's street",
+   "id": "hair31"
+  },
+  {
+   "at": "2026-12-31",
+   "kind": "changed",
+   "text": "Raahul: Ren Rứa Cafe, then bánh mì at Madam Khánh, before the show",
+   "id": "renrua31"
+  },
+  {
+   "at": "2026-12-31",
+   "kind": "changed",
    "text": "Both massages are at Hot Stone Spa, across from the hotel, not Art Spa",
    "id": "massage31"
   },
@@ -247,21 +259,14 @@
    "kind": "changed",
    "text": "Flex Time added today at 5:05pm: a massage or shopping for Mom, if she wants",
    "id": "flex28"
-  },
-  {
-   "at": "2026-12-28",
-   "kind": "changed",
-   "text": "Monday starts later: breakfast 8:35am, Temple of Literature 9:45am, Bat Trang 11:40am",
-   "id": "i10"
-  },
-  {
-   "at": "2026-12-28",
-   "kind": "changed",
-   "text": "Obama's bún chả moves to 2:10pm and is fine to miss, the cathedral is at 3:00pm",
-   "id": "obama28"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 31, 3:43pm Vietnam",
+   "ok": true,
+   "note": "Mom's at SuNam for her hair wash, Raahul's in the Old Town. Both back at the hotel by 4:45pm."
+  },
   {
    "at": "Dec 31, 1:23pm Vietnam",
    "ok": true,
@@ -356,11 +361,6 @@
    "at": "Dec 28, 6:26pm Vietnam",
    "ok": true,
    "note": "No new trip emails. Both open items for JW Marriott on Jan 1 still stand."
-  },
-  {
-   "at": "Dec 28, 2:08pm Vietnam",
-   "ok": true,
-   "note": "After the temple, Mom does the murals and a massage, Raahul does the cathedral and coffee."
   }
  ]
 }
