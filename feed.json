@@ -34,6 +34,18 @@
  "log": [
   {
    "at": "2026-12-31",
+   "kind": "changed",
+   "text": "Tonight's order idea at Morning Glory now skips shrimp for Mom",
+   "id": "nye"
+  },
+  {
+   "at": "2026-12-31",
+   "kind": "changed",
+   "text": "Tomorrow's order idea at Hoa Túc now skips crab, shrimp and salad for Mom",
+   "id": "hoatuc"
+  },
+  {
+   "at": "2026-12-31",
    "kind": "info",
    "text": "Online check-in is open for Mom's flight to Kuala Lumpur on Jan 2, still 4:40pm",
    "id": "mh759"
@@ -259,21 +271,14 @@
    "kind": "changed",
    "text": "Bún chả now 2:20pm, Temple of Literature 3:10pm",
    "id": "obama28"
-  },
-  {
-   "at": "2026-12-28",
-   "kind": "changed",
-   "text": "Obama lunch is 2:00pm and the Temple of Literature 3:00pm, it closes at 5:00pm. Cathedral and Hidden Gem Coffee dropped",
-   "id": "i10"
-  },
-  {
-   "at": "2026-12-28",
-   "kind": "changed",
-   "text": "Bat Trang is first today at 10:10am, with the drop-off corrected to the pottery museum",
-   "id": "bt"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 31, 7:21pm Vietnam",
+   "ok": true,
+   "note": "What to order at Morning Glory tonight and Hoa Túc tomorrow now fits what Mom eats."
+  },
   {
    "at": "Dec 31, 6:21pm Vietnam",
    "ok": true,
@@ -368,11 +373,6 @@
    "at": "Dec 29, 11:58am Vietnam",
    "ok": true,
    "note": "Priority Pass lounges are in for all three airport stops, and boat meals now show as food."
-  },
-  {
-   "at": "Dec 29, 11:49am Vietnam",
-   "ok": true,
-   "note": "The boat plan now has sunrise, tai chi, the bamboo boat and squid fishing, plus a no-kayak option for Mom."
   }
  ]
 }

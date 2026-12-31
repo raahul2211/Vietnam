@@ -213,6 +213,7 @@
   },
   "crawl2": {
    "opt": "If still up",
+   "order": "Raahul: chilli crab claws, grilled scallops with scallion oil, snails in coconut · it's nearly all shellfish, so not one for Mom",
    "time": "10:00pm",
    "title": "Late snack: Ốc Oanh on Vinh Khanh snail street"
   },
@@ -297,7 +298,7 @@
    "cost": "₫₫ on Michelin's scale",
    "day": "2027-01-01",
    "leg": "walk|6|0.47|7:37pm|Or a short Grab|Amaya Saigon Boutique Hotel, Le Thanh Ton, Ho Chi Minh City",
-   "order": "Pink pomelo salad with crab and shrimp; skip the bò lá lốt (it's beef)",
+   "order": "Mom: ask for a chicken dish, spicy if they have it, no crab, shrimp or salad · Raahul: pink pomelo salad with crab and shrimp · skip the bò lá lốt (it's beef)",
    "q": "Hoa Tuc, 74/7 Hai Ba Trung, Ho Chi Minh City",
    "status": "todo",
    "sub": "74/7 Hai Ba Trung, District 1, in a courtyard off the street · about 6 min on foot from the hotel · open 11am to 10pm · Jan 1 is a holiday, reserve ahead",
@@ -727,6 +728,7 @@
    "type": "coffee"
   },
   "nye": {
+   "order": "Cao lầu with pork for both of you · Mom: ask for a chicken dish, spicy if they have it · white rose dumplings and bánh xèo usually have shrimp, so those are for Raahul",
    "status": "booked",
    "sub": "Table for 2 confirmed at the original, 106 Nguyen Thai Hoc · over the bridge into the Old Town · leave by 10:50 to beat the midnight crowd on the bridge"
   },
@@ -976,7 +978,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 31, 6:22pm Vietnam"
+  "at": "Dec 31, 7:24pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
