@@ -185,10 +185,13 @@
    "who": "raahul"
   },
   "cd31": {
+   "end": "12:20am",
+   "leg": "walk|5||11:35pm|Same way back after, no bridge to cross|Bel Marina Hoi An Resort, Hoi An",
    "opt": "",
    "q": "An Hoi Sculpture Garden, Hoi An",
-   "sub": "Fireworks here aren't confirmed: the city lists a countdown at Song Hoai Square from 10:00pm to 12:30am, but a local guide says no midnight countdown or fireworks are announced for Hoi An · ask the Bel Marina desk before dinner · if Mom's done early, the river-view balcony is the fallback · watch for mopeds and pickpockets",
-   "title": "Midnight by the river, An Hoi side"
+   "sub": "Fireworks at midnight by the garden, 10 minutes at most · the countdown stage is across the water at Song Hoai Square, 10:00pm to 12:30am · stand at the river's edge on the hotel side of the garden, facing the square · if part of the garden is fenced off, stay on the riverside path · watch for mopeds and pickpockets",
+   "time": "11:40pm",
+   "title": "Midnight fireworks, An Hoi Sculpture Garden"
   },
   "co1": {
    "end": "2:00pm",
@@ -715,6 +718,18 @@
    "leg": "walk|13|1.01|8:46pm|Or a short Grab|Banh Mi Phuong, 2B Phan Chau Trinh, Hoi An",
    "time": "9:00pm"
   },
+  "nm31": {
+   "day": "2026-12-31",
+   "end": "10:35pm",
+   "leg": "walk|5||10:00pm|Over the An Hoi bridge, it backs up later|Morning Glory Original, 106 Nguyen Thai Hoc, Hoi An",
+   "opt": "If Mom's feet are OK",
+   "q": "Hoi An Night Market, Nguyen Hoang, Hoi An",
+   "status": "idea",
+   "sub": "Just over the bridge on Nguyen Hoang · closing is listed anywhere from 10 to 11pm, so go straight after dinner · lanterns and a sweet to take back",
+   "time": "10:05pm",
+   "title": "An Hoi night market, on the way home",
+   "type": "shop"
+  },
   "notecoffee": {
    "day": "2026-12-27",
    "end": "6:40pm",
@@ -729,10 +744,11 @@
    "type": "coffee"
   },
   "nye": {
+   "end": "10:00pm",
    "leg": "grab|15||8:40pm|Book two scooters at 8:25, tonight's waits are over 10 min. The Old Town is walking-only until about 9, so expect a short walk at the end. No scooter by 8:40? It's 12 min on foot|Bel Marina Hoi An Resort, Hoi An",
    "order": "Cao lầu with pork for both of you · Mom: ask for a chicken dish, spicy if they have it · white rose dumplings and bánh xèo usually have shrimp, so those are for Raahul",
    "status": "booked",
-   "sub": "Table for 2 confirmed at the original, 106 Nguyen Thai Hoc · over the bridge into the Old Town · leave by 10:50 to beat the midnight crowd on the bridge"
+   "sub": "Table for 2 confirmed at the original, 106 Nguyen Thai Hoc · done by about 10, then cross the bridge to An Hoi right away, before the midnight crowd"
   },
   "obama28": {
    "day": "2026-12-28",
@@ -847,6 +863,17 @@
    "sub": "Mom's back by Grab scooter, feet up until dinner · Raahul joins after the tailor, it's across the street",
    "time": "7:25pm",
    "title": "Back to the hotel to rest",
+   "type": "hotel"
+  },
+  "rest31b": {
+   "day": "2026-12-31",
+   "end": "11:35pm",
+   "leg": "walk|7||10:37pm||Hoi An Night Market, Nguyen Hoang, Hoi An",
+   "q": "Bel Marina Hoi An Resort, Hoi An",
+   "status": "idea",
+   "sub": "An hour off your feet before midnight · ask the desk what you can see from your balcony, in case Mom would rather stay in",
+   "time": "10:45pm",
+   "title": "Feet up at Bel Marina",
    "type": "hotel"
   },
   "sg01": {
@@ -981,7 +1008,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 31, 7:30pm Vietnam"
+  "at": "Dec 31, 7:33pm Vietnam"
  },
  "todo": {
   "r-lucien": true,

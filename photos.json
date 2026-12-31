@@ -1964,6 +1964,14 @@
   ],
   "littlenu31": [
    "cafes"
+  ],
+  "nm31": [
+   "lanterns",
+   "lanterns2",
+   "lanternst"
+  ],
+  "rest31b": [
+   "riverday"
   ]
  },
  "dishes": {
@@ -2479,6 +2487,14 @@
   "littlenu31": [
    15.88063,
    108.32791
+  ],
+  "nm31": [
+   15.87471,
+   108.32592
+  ],
+  "rest31b": [
+   15.87432,
+   108.32205
   ]
  },
  "approx": [
@@ -2743,6 +2759,19 @@
   },
   "littlenu31": {
    "x": "Madam Khánh is a few doors down at 115, so check the line on your way past."
+  },
+  "nm31": {
+   "f": [
+    "The night market runs along Nguyen Hoang on An Hoi every evening."
+   ],
+   "p": "The lantern stalls: stand back so the walls of lanterns fill the frame.",
+   "x": "Closing time is listed anywhere from 10 to 11pm, so come straight from dinner."
+  },
+  "rest31b": {
+   "f": [
+    "The hotel is on An Hoi, the same island as the fireworks, so there is no bridge to cross at midnight."
+   ],
+   "x": "Leave by 11:35pm for a spot at the river's edge."
   }
  }
 }

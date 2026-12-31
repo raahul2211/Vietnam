@@ -35,6 +35,18 @@
   {
    "at": "2026-12-31",
    "kind": "info",
+   "text": "Fireworks are confirmed at midnight in Hoi An, by the An Hoi Sculpture Garden. The earlier note saying they weren't was wrong",
+   "id": "cd31"
+  },
+  {
+   "at": "2026-12-31",
+   "kind": "changed",
+   "text": "After dinner: night market at 10:05pm if Mom's up for it, then rest at the hotel until 11:35",
+   "id": "rest31b"
+  },
+  {
+   "at": "2026-12-31",
+   "kind": "info",
    "text": "Fitted: suit jacket and pants, burgundy jacket, both of Mom's dresses. Camel jacket and pleated pants are next",
    "id": "fit31"
   },
@@ -259,21 +271,14 @@
    "kind": "changed",
    "text": "Today on the boat: cave at 3:30pm, bamboo boat at 3:45, sunset at 5:00, squid fishing at 8:30",
    "id": "boat29"
-  },
-  {
-   "at": "2026-12-29",
-   "kind": "changed",
-   "text": "Tomorrow: sunrise at 6:15am, tai chi at 6:30, then Raahul kayaks while Mom has tea or an early breakfast",
-   "id": "mom30"
-  },
-  {
-   "at": "2026-12-28",
-   "kind": "changed",
-   "text": "Phung Hung murals added today at 4:15pm for Mom, then her massage at 4:45pm, not booked yet",
-   "id": "murals28"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 31, 7:31pm Vietnam",
+   "ok": true,
+   "note": "Fireworks are on at midnight by the An Hoi garden. After dinner: night market, an hour's rest, then walk over at 11:35."
+  },
   {
    "at": "Dec 31, 7:23pm Vietnam",
    "ok": true,
@@ -368,11 +373,6 @@
    "at": "Dec 30, 6:21am Vietnam",
    "ok": true,
    "note": "No new trip emails. Check in for today's Da Nang flight, and sort the second bed for Saigon before noon tomorrow."
-  },
-  {
-   "at": "Dec 29, 6:22pm Vietnam",
-   "ok": true,
-   "note": "JW Marriott confirmed Jan 1 and offered an airport car. Online check-in is open for tomorrow's flight."
   }
  ]
 }
