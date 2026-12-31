@@ -1,6 +1,55 @@
 {
- "needs": [],
+ "needs": [
+  {
+   "text": "Book the massage at Art Spa for 2:00pm",
+   "why": "WhatsApp +84 906 488 820. If it's full, Coral Spa is on the same street, +84 905 844 228.",
+   "id": "massage31",
+   "until": "2026-12-31"
+  },
+  {
+   "text": "Get Emma's answer on both times",
+   "why": "Fitting at 5:00 or 7:15pm today, and pickup at 9:00am tomorrow.",
+   "id": "jacket31",
+   "until": "2026-12-31"
+  },
+  {
+   "text": "Ask Phi for the class address",
+   "why": "It's not on the WhatsApp profile, and you need it to plan the ride.",
+   "id": "i25",
+   "until": "2027-01-01"
+  },
+  {
+   "text": "Confirm the 1:15pm airport car for tomorrow",
+   "why": "Waiting on Alex's price. Grab is the backup.",
+   "id": "co1",
+   "until": "2027-01-01"
+  }
+ ],
  "log": [
+  {
+   "at": "2026-12-31",
+   "kind": "booked",
+   "text": "Lantern making with Phi tomorrow at 10:00am, 2 people",
+   "id": "i25"
+  },
+  {
+   "at": "2026-12-31",
+   "kind": "changed",
+   "text": "Tomorrow stays in Hoi An: no Marble Mountains, beach or Bé Mặn, car to the airport at 1:15pm",
+   "id": "co1"
+  },
+  {
+   "at": "2026-12-31",
+   "kind": "changed",
+   "text": "The tailor is Fifi Tailors, across from the hotel, not Kimmy",
+   "id": "jacket31"
+  },
+  {
+   "at": "2026-12-31",
+   "kind": "changed",
+   "text": "Today at 2:00pm: Mom's pedicure and hair wash, Raahul's massage, not booked yet",
+   "id": "spa31"
+  },
   {
    "at": "2026-12-31",
    "kind": "changed",
@@ -216,33 +265,14 @@
    "kind": "info",
    "text": "Added your own photo to the egg tart stop",
    "id": "tart27"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Added what you really did today: egg tart at Gold Crisp, TK Local Craft Beer and Us by Oncê",
-   "id": "tart27"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Train Street tonight at 8:50pm, trains due about 9:15, 9:30 and 10:00pm",
-   "id": "i4"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Monday lunch is now Bún Chả Hương Liên, where Obama ate, at 1:45pm",
-   "id": "obama28"
-  },
-  {
-   "at": "2026-12-27",
-   "kind": "changed",
-   "text": "Dinner tonight is Bún Chả Ta, near the hotel",
-   "id": "bunta27"
   }
  ],
  "runs": [
+  {
+   "at": "Dec 31, 1:11pm Vietnam",
+   "ok": true,
+   "note": "Spa afternoon today, fitting at Fifi Tailors at 5:00 or 7:15pm. Tomorrow stays in Hoi An, with lantern making at 10:00am."
+  },
   {
    "at": "Dec 31, 7:57am Vietnam",
    "ok": true,
@@ -337,11 +367,6 @@
    "at": "Dec 28, 1:55pm Vietnam",
    "ok": true,
    "note": "Lunch is now about 2:20pm, so the temple, murals and massage each move back a little."
-  },
-  {
-   "at": "Dec 28, 1:53pm Vietnam",
-   "ok": true,
-   "note": "Temple and the Phung Hung murals together, then Mom's massage at 4:35pm."
   }
  ]
 }

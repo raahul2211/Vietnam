@@ -1949,6 +1949,12 @@
   ],
   "anthoi30": [
    "buncha2"
+  ],
+  "massage31": [
+   "lanternst"
+  ],
+  "ready31": [
+   "riverday"
   ]
  },
  "dishes": {
@@ -2007,7 +2013,7 @@
   ],
   "2027-01-01": [
    "japbridge",
-   "mykhe",
+   "lanterns",
    "cityhall"
   ],
   "2027-01-02": [
@@ -2146,8 +2152,8 @@
    108.36181
   ],
   "spa31": [
-   15.87708,
-   108.33442
+   15.87432,
+   108.32205
   ],
   "i26": [
    15.87704,
@@ -2262,8 +2268,8 @@
    108.32205
   ],
   "tail1": [
-   15.88005,
-   108.32687
+   15.87432,
+   108.32205
   ],
   "mh759": [
    10.81065,
@@ -2326,8 +2332,8 @@
    106.7049
   ],
   "fit31": [
-   15.88005,
-   108.32687
+   15.87432,
+   108.32205
   ],
   "lun30": [
    20.83191,
@@ -2430,8 +2436,8 @@
    108.3268
   ],
   "jacket31": [
-   15.88005,
-   108.32687
+   15.87432,
+   108.32205
   ],
   "jacket31b": [
    15.8776,
@@ -2444,6 +2450,14 @@
   "anthoi30": [
    15.87525,
    108.32608
+  ],
+  "massage31": [
+   15.87537,
+   108.3266
+  ],
+  "ready31": [
+   15.87432,
+   108.32205
   ]
  },
  "approx": [
@@ -2480,7 +2494,11 @@
   "massage28",
   "jacket30",
   "jacket31b",
-  "amaya"
+  "amaya",
+  "jacket31",
+  "fit31",
+  "tail1",
+  "massage31"
  ],
  "guide": {
   "luklak": {
@@ -2648,7 +2666,10 @@
    "x": "Real leather looks fibrous at a cut edge. Ask for lambskin or goat if you would rather not wear cowhide."
   },
   "jacket31": {
-   "x": "Zip it up, lift both arms and sit down before you say yes."
+   "f": [
+    "Fifi Tailors is rated 4.9 out of 5 on Tripadvisor, from 37 reviews."
+   ],
+   "x": "Button it up, lift both arms and sit down before you say yes."
   },
   "jacket31b": {
    "x": "Zip it up, lift both arms and sit down before you say yes."
@@ -2671,6 +2692,27 @@
     "Ăn Thôi started in Da Nang with one idea: cook what people there eat every day.",
     "The Da Nang original has held a Michelin Bib Gourmand since 2024."
    ]
+  },
+  "massage31": {
+   "f": [
+    "Art Spa is rated 4.9 out of 5 on Tripadvisor, from 410 reviews."
+   ],
+   "x": "Agree the total price before you start, and speak up early if you want it firmer."
+  },
+  "ready31": {
+   "x": "Leave the hotel by 5:20pm. Teh Dar starts on time and may not let latecomers in."
+  },
+  "co1": {
+   "x": "Order the backup Grab by 1:05pm. It's a public holiday, so it may take longer."
+  },
+  "spa31": {
+   "x": "Pay after, and agree the total for everything before they start."
+  },
+  "i25": {
+   "f": [
+    "Hoi An's silk lanterns are stretched over bamboo frames that collapse flat."
+   ],
+   "x": "Pack the lantern flat in your carry-on so it doesn't get crushed."
   }
  }
 }

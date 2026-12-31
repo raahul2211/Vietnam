@@ -24,8 +24,9 @@
   },
   "apt01": {
    "end": "2:50pm",
-   "leg": "grab|25|14.2|1:50pm|Order it by 1:40pm, bags with you|",
-   "sub": "2 hours before VJ 643 on a public holiday · domestic is Terminal 1 · bags and security first, then the lounge"
+   "leg": "",
+   "sub": "2 hours before VJ 643 on a public holiday · domestic is Terminal 1 · bags and security first, then the lounge",
+   "time": "2:00pm"
   },
   "apt02": {
    "end": "1:55pm",
@@ -44,6 +45,9 @@
    "sub": "Book it in the app once you have your bags and match the plate · weekend streets by the hotel are closed to cars, so get dropped at the nearest open spot and message Luna, staff walk out to meet you",
    "time": "11:45pm",
    "title": "Grab into the city, about 40 min"
+  },
+  "beach1": {
+   "hidden": true
   },
   "beer27": {
    "day": "2026-12-27",
@@ -65,8 +69,16 @@
    "title": "Bel Marina Hoi An Resort",
    "type": "hotel"
   },
+  "beman": {
+   "hidden": true
+  },
   "binhtay": {
    "hidden": true
+  },
+  "bk01": {
+   "end": "8:50am",
+   "sub": "To 10am · pack before you come down, the tailor is at 9:00",
+   "time": "8:10am"
   },
   "bk02": {
    "inc": 1,
@@ -179,9 +191,12 @@
    "title": "Midnight fireworks from the An Hoi bank"
   },
   "co1": {
+   "end": "2:00pm",
+   "leg": "grab|10||12:48pm|Cars are allowed back in from 11|Cao Lau Lien, 21B Thai Phien, Hoi An",
    "status": "idea",
-   "sub": "Bags packed before breakfast, hotel checkout is noon · schedule the Grab the night before, it's a public holiday · bags come with you to lunch",
-   "title": "Check out of Bel Marina, Grab to Da Nang"
+   "sub": "Asking for checkout at 1:00 · if they say no, check out by noon and leave the bags at the desk · waiting on Alex's price, Grab is the backup",
+   "time": "1:15pm",
+   "title": "Check out, car to Da Nang airport"
   },
   "cook": {
    "cancel": "Free until 24 hours before",
@@ -227,10 +242,12 @@
    "type": "ticket"
   },
   "fit31": {
-   "leg": "walk|10|0.77|7:05pm||Lune Center for the Performing Arts, 1A Nguyen Phuc Chu, Hoi An",
-   "q": "Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An",
-   "sub": "70 Tran Hung Dao · try everything on before you pay the rest · ask tonight if they close early for New Year's Eve · Grab or walk back by 8",
-   "title": "Pick up at Kimmy"
+   "end": "7:50pm",
+   "leg": "walk|12|0.85|7:03pm||Lune Center for the Performing Arts, 1A Nguyen Phuc Chu, Hoi An",
+   "q": "Fifi Tailors, 116 Nguyen Phuc Tan, Hoi An",
+   "sub": "116 Nguyen Phuc Tan · they're listed as closing at 8:00pm, so go straight from the show",
+   "time": "7:15pm",
+   "title": "Fitting at Fifi Tailors, if not done at 5:00"
   },
   "flex28": {
    "cost": "Listed before VAT: foot massage from 290,000 dong, relaxing massage from 590,000",
@@ -324,10 +341,24 @@
    "time": "8:20pm"
   },
   "i25": {
-   "spare": "Only if you have the energy after the fitting"
+   "cost": "200,000 dong each",
+   "day": "2027-01-01",
+   "end": "11:00am",
+   "fix": 1,
+   "leg": "grab|||9:40am|Check the address with Phi first|Fifi Tailors, 116 Nguyen Phuc Tan, Hoi An",
+   "opt": "",
+   "q": "Lantern Making Class By Phi, Hoi An",
+   "spare": "",
+   "status": "booked",
+   "sub": "Booked on WhatsApp for 2 · about an hour, coffee or water included · the lantern folds flat for the suitcase · get the address from Phi tonight, +84 76 851 6156",
+   "time": "10:00am",
+   "title": "Lantern making with Phi"
   },
   "i26": {
-   "leg": "walk|5|0.38|10:25am||Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An"
+   "end": "11:50am",
+   "leg": "walk|5||||Japanese Covered Bridge, Hoi An",
+   "spare": "Swap for the bridge if you'd rather sit down with a tea",
+   "time": "11:15am"
   },
   "i27": {
    "day": "2026-12-30",
@@ -339,6 +370,22 @@
    "end": "11:50am",
    "leg": "walk|8|0.6|11:10am||Ngoc Son Temple, Hanoi",
    "time": "11:20am"
+  },
+  "i30": {
+   "end": "12:45pm",
+   "leg": "walk|10||11:50am||Japanese Covered Bridge, Hoi An",
+   "spare": "",
+   "sub": "Cao lầu, the noodle only made in Hoi An · or chicken rice at Bà Buội, 22 Phan Chau Trinh, gone by 1pm · it's a holiday, so ask the hotel which is open",
+   "time": "12:00pm",
+   "title": "Lunch: Cao Lầu Liên"
+  },
+  "i31": {
+   "end": "11:50am",
+   "leg": "grab|||11:03am|Or walk, if the class is in the Old Town|",
+   "time": "11:15am"
+  },
+  "i34": {
+   "hidden": true
   },
   "i4": {
    "end": "9:50pm",
@@ -394,14 +441,14 @@
   },
   "jacket31": {
    "day": "2026-12-31",
-   "end": "1:40pm",
-   "leg": "pickup|0|||Ask the class driver to let you off here, or Grab from the hotel|",
-   "order": "Lift both arms, sit down, check the shoulders and sleeve length",
-   "q": "Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An",
+   "end": "5:15pm",
+   "leg": "walk|2||4:58pm|Across the street|Bel Marina Hoi An Resort, Hoi An",
+   "order": "Suit first · check the shoulders, sleeves and trouser length, and photograph any changes they mark",
+   "q": "Fifi Tailors, 116 Nguyen Phuc Tan, Hoi An",
    "status": "idea",
-   "sub": "70 Tran Hung Dao, straight from the cooking class · Mom comes too if she ordered something, otherwise she goes back to rest · get changes marked now so they have the afternoon to fix them · then a short Grab to the hotel",
-   "time": "1:20pm",
-   "title": "Fitting at Kimmy",
+   "sub": "116 Nguyen Phuc Tan, across from the hotel · waiting for Emma: 5:00 or 7:15pm · leave by 5:20 for Teh Dar even if it's not finished",
+   "time": "5:00pm",
+   "title": "Fitting at Fifi Tailors, if Emma says 5:00",
    "type": "shop",
    "who": "raahul"
   },
@@ -526,6 +573,20 @@
    "type": "spa",
    "who": "raahul"
   },
+  "massage31": {
+   "cost": "Listed at 927,000 dong for 130 minutes, 797,000 for 100",
+   "day": "2026-12-31",
+   "end": "4:10pm",
+   "leg": "walk|8||1:50pm||Bel Marina Hoi An Resort, Hoi An",
+   "order": "Deep tissue, firm, mostly back and shoulders, extra on the upper left",
+   "q": "Art Spa, 37 Nguyen Phuc Tan, Hoi An",
+   "status": "todo",
+   "sub": "37 Nguyen Phuc Tan, same street as the hotel · 130 minutes · not booked yet, WhatsApp +84 906 488 820 · be out by 4:15",
+   "time": "2:00pm",
+   "title": "Raahul's deep tissue massage at Art Spa",
+   "type": "spa",
+   "who": "raahul"
+  },
   "mc1": {
    "sub": "Included · tell the crew no beef for every meal, and that Mom's not big on fish",
    "type": "food"
@@ -545,10 +606,11 @@
    "type": "food"
   },
   "mid31": {
-   "end": "2:30pm",
+   "end": "1:50pm",
    "leg": "pickup|0|||Drop-off is part of the class, ask the driver to confirm|",
-   "sub": "Ask the class driver to bring you back to Bel Marina · Raahul stops at Kimmy first and is back about 1:50 · it's a long night ahead",
-   "time": "1:20pm"
+   "sub": "Ask the desk for checkout at 1:00pm tomorrow, your car leaves at 1:15 · spas at 2:00",
+   "time": "1:20pm",
+   "title": "Back at the hotel: shower, ask for late checkout"
   },
   "mkt27": {
    "end": "1:35pm",
@@ -702,6 +764,16 @@
    "leg": "walk|5|0.35|8:00am||Lucien Hanoi Lakeside Hotel & Rooftop, Hanoi",
    "time": "8:05am"
   },
+  "ready31": {
+   "day": "2026-12-31",
+   "end": "4:55pm",
+   "q": "Bel Marina Hoi An Resort, Hoi An",
+   "status": "idea",
+   "sub": "Theater Passes on both phones · check in online for tomorrow's 4:15pm flight",
+   "time": "4:25pm",
+   "title": "Get dressed for the show",
+   "type": "hotel"
+  },
   "rest27": {
    "end": "5:00pm",
    "leg": "grab|10||3:45pm|Lake streets are car-free, so the last bit may be on foot|Tuyet Bun Cha 34, 34 Hang Than, Hanoi",
@@ -723,7 +795,7 @@
    "day": "2026-12-31",
    "q": "Bel Marina Hoi An Resort, Hoi An",
    "status": "idea",
-   "sub": "Same island · Mom heads straight back, Raahul joins by 8 after the tailor",
+   "sub": "Mom heads straight back · Raahul joins after the tailor, it's across the street",
    "time": "7:20pm",
    "title": "Back to the hotel to rest",
    "type": "hotel"
@@ -752,6 +824,17 @@
    "sub": "48 Ngo Huyen, near St. Joseph's · 90 minutes each, separate rooms requested · cash or card, no tipping",
    "title": "Massages for both of you at Omamori",
    "who": ""
+  },
+  "spa31": {
+   "cost": "About 350,000 dong for the feet and 450,000 for the hair wash, confirm the total first",
+   "end": "4:15pm",
+   "leg": "walk|2||1:58pm|Across the street|Bel Marina Hoi An Resort, Hoi An",
+   "order": "Pedicure with dead skin scrub, then a 60-minute hair wash and blow-dry · ask for clean, sterilized tools",
+   "q": "Hot Stone Spa, 114 Nguyen Phuc Tan, Hoi An",
+   "status": "idea",
+   "sub": "Hot Stone Spa, 114 Nguyen Phuc Tan, across from the hotel · feet first, then the 60-min hair wash about 3:15 so it's fresh for tonight · +84 905 626 335",
+   "time": "2:00pm",
+   "title": "Mom's pedicure, foot scrub and hair wash"
   },
   "squid29": {
    "day": "2026-12-29",
@@ -787,11 +870,13 @@
    "type": "ticket"
   },
   "tail1": {
-   "leg": "walk|6|0.41|9:58am||Japanese Covered Bridge, Hoi An",
-   "opt": "Optional",
-   "q": "Kimmy Custom Tailor, 70 Tran Hung Dao, Hoi An",
-   "sub": "70 Tran Hung Dao, 6 min on foot from the bridge · skip it if you picked everything up last night · ask about New Year's Day hours",
-   "title": "Kimmy again, only if something needs fixing"
+   "end": "9:35am",
+   "leg": "walk|2||8:58am|Across the street|Bel Marina Hoi An Resort, Hoi An",
+   "opt": "",
+   "q": "Fifi Tailors, 116 Nguyen Phuc Tan, Hoi An",
+   "sub": "116 Nguyen Phuc Tan · waiting for Emma to confirm 9:00am · try everything on before you pay the rest",
+   "time": "9:00am",
+   "title": "Pick up the clothes at Fifi Tailors"
   },
   "taka": {
    "day": "2027-01-02",
@@ -847,7 +932,7 @@
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Dec 31, 7:46am Vietnam"
+  "at": "Dec 31, 1:08pm Vietnam"
  },
  "todo": {
   "r-lucien": true,
@@ -890,6 +975,9 @@
    "tel": "+84 797 668 678",
    "tl": "Janet on WhatsApp"
   },
+  "t-beman": {
+   "hidden": true
+  },
   "t-car": {
    "how": "Booked through BestPrice · 11:30am at the harbor, lunch stop agreed"
   },
@@ -925,6 +1013,7 @@
   "t-spa": {
    "due": "2026-12-30",
    "for": "Dec 31",
+   "hidden": true,
    "how": "Still to book: Five Senses, Dec 31 at 2:45pm, 90 min",
    "t": "Mom's massage in Hoi An"
   },
@@ -955,6 +1044,7 @@
   "x-aoda": {
    "due": "2026-12-30",
    "for": "Dec 30",
+   "hidden": true,
    "how": "Ask if a suit and a jacket can be ready tomorrow by 7:20pm with a 1:20pm fitting, and their Dec 31 and Jan 1 hours",
    "t": "Call Kimmy Tailor before you go",
    "tel": "+84 235 3862 063",
