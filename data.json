@@ -72,6 +72,18 @@
   "beman": {
    "hidden": true
   },
+  "benthanh02": {
+   "day": "2027-01-02",
+   "end": "9:45am",
+   "leg": "grab|10||8:35am||Amaya Saigon Boutique Hotel, Le Thanh Ton, Ho Chi Minh City",
+   "order": "Sealed tea, coffee and dried fruit pack best",
+   "q": "Ben Thanh Market, Ho Chi Minh City",
+   "status": "idea",
+   "sub": "Tea, coffee, dried fruit and silk · open from early morning · haggle, start at about half the asking price · bring cash · cheap silk is often not real silk, so pay for the look, not the label",
+   "time": "8:45am",
+   "title": "Ben Thanh Market",
+   "type": "shop"
+  },
   "binhtay": {
    "hidden": true
   },
@@ -150,15 +162,15 @@
   },
   "cafeapt": {
    "day": "2027-01-01",
-   "end": "10:30pm",
+   "end": "10:40pm",
    "leg": "walk|9|0.65|9:45pm|After, it's about 14 min on foot to the hotel, or a short Grab|",
-   "opt": "If you're both up for it",
+   "opt": "",
    "order": "Mom: a tea; you: cà phê muối (salt coffee)",
    "q": "The Cafe Apartment, 42 Nguyen Hue, Ho Chi Minh City",
    "status": "idea",
-   "sub": "42 Nguyen Hue, about 14 min on foot from the hotel · old apartment block stacked with cafes, best lit up at night · pick one with a balcony over the street · Katinat has branches all over District 1 if you'd rather",
+   "sub": "A wide, car-free street from City Hall to the river, all lit up at night · then 42 Nguyen Hue, an old apartment block where the flats are now cafes · Saigon Oi, 5th floor, is listed until 11pm · ask for a balcony table · keep small change for the lift",
    "time": "9:55pm",
-   "title": "Nguyen Hue walking street and the Cafe Apartment",
+   "title": "Nguyen Hue walking street, then the Cafe Apartment",
    "type": "coffee"
   },
   "car-hoian": {
@@ -433,9 +445,21 @@
    "who": ""
   },
   "i41": {
-   "end": "9:20am",
-   "leg": "grab|10|1.3|8:50am||Amaya Saigon Boutique Hotel, Le Thanh Ton, Ho Chi Minh City",
-   "time": "9:00am"
+   "end": "10:05am",
+   "leg": "walk|8||9:45am|It's on the way to Dong Khoi, skip it if the market runs long|Ben Thanh Market, Ho Chi Minh City",
+   "time": "9:53am"
+  },
+  "i43": {
+   "day": "2027-01-02",
+   "end": "10:45am",
+   "leg": "walk|8||10:05am||66 Ton That Thiep, District 1, Ho Chi Minh City",
+   "q": "Hanoia, 132 Dong Khoi, Ho Chi Minh City",
+   "spare": "",
+   "status": "idea",
+   "sub": "Hanoia, 132 Dong Khoi, in the Hotel Continental: lacquer, listed from 9:00am · then walk down toward the river to The Craft House, 32 Dong Khoi: crafts, candles and chocolate, listed from 8:00 or 9:00am",
+   "time": "10:13am",
+   "title": "Dong Khoi shops: Hanoia and The Craft House",
+   "type": "shop"
   },
   "i5": {
    "end": "4:20pm",
@@ -967,6 +991,7 @@
   "taka": {
    "day": "2027-01-02",
    "end": "10:30am",
+   "hidden": true,
    "leg": "walk|5||9:20am||66 Ton That Thiep, District 1, Ho Chi Minh City",
    "order": "Boxed sweets and gifts from the food hall to take home",
    "q": "Takashimaya, Saigon Centre, 65 Le Loi, Ho Chi Minh City",
@@ -1010,9 +1035,10 @@
    "time": "8:45pm"
   },
   "ws2": {
-   "leg": "walk|12||10:32am|Or a short Grab with shopping bags|Takashimaya, Saigon Centre, 65 Le Loi, Ho Chi Minh City",
+   "end": "11:12am",
+   "leg": "walk|4||10:46am|Just around the corner|32 Dong Khoi, Ho Chi Minh City",
    "sub": "27 Ngo Duc Ke, upstairs in an old building · coffee and a bite before the airport",
-   "time": "10:45am",
+   "time": "10:50am",
    "title": "Coffee at The Workshop"
   }
  },

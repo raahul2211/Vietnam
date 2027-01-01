@@ -16,6 +16,18 @@
  "log": [
   {
    "at": "2027-01-01",
+   "kind": "changed",
+   "text": "Tomorrow's shopping is Ben Thanh Market at 8:45am, then Hanoia and The Craft House on Dong Khoi. Takashimaya is off",
+   "id": "benthanh02"
+  },
+  {
+   "at": "2027-01-01",
+   "kind": "changed",
+   "text": "After dinner tonight: walk Nguyen Hue, then tea at the Cafe Apartment",
+   "id": "cafeapt"
+  },
+  {
+   "at": "2027-01-01",
    "kind": "booked",
    "text": "Hoa Túc confirmed tonight at 8:30pm, table for 2",
    "id": "hoatuc"
@@ -241,21 +253,14 @@
    "kind": "waiting",
    "text": "Lunch is now AEON Mall at about 12:10pm, waiting on the driver's price",
    "id": "lun30"
-  },
-  {
-   "at": "2026-12-30",
-   "kind": "changed",
-   "text": "Back in the car by 1:35pm, at Cat Bi Airport about 1:55pm",
-   "id": "apt30"
-  },
-  {
-   "at": "2026-12-30",
-   "kind": "changed",
-   "text": "The driver comes at 11:15am today, so lunch in Hai Phong is about 12:10pm",
-   "id": "car-hph"
   }
  ],
  "runs": [
+  {
+   "at": "Jan 1, 7:17pm Vietnam",
+   "ok": true,
+   "note": "Tonight after dinner: Nguyen Hue and the Cafe Apartment. Tomorrow: Ben Thanh Market, then the Dong Khoi shops."
+  },
   {
    "at": "Jan 1, 6:52pm Vietnam",
    "ok": true,
@@ -350,11 +355,6 @@
    "at": "Dec 31, 6:26am Vietnam",
    "ok": true,
    "note": "Checked in for Teh Dar tonight. You each need your own Theater Pass at the door."
-  },
-  {
-   "at": "Dec 31, 6:21am Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Teh Dar online check-in closes at 3:00pm today, so do it before the 8:10am class pickup."
   }
  ]
 }

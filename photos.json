@@ -1462,6 +1462,28 @@
    "w": 1050,
    "h": 1400,
    "c": "#8b7c67"
+  },
+  "benthanh": {
+   "cap": "Ben Thanh Market",
+   "by": "Bahnfrend",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_Thanh_Market,_2023_(01).jpg",
+   "city": "saigon",
+   "w": 1280,
+   "h": 719,
+   "c": "#8e9197"
+  },
+  "benthanh2": {
+   "cap": "Inside Ben Thanh Market",
+   "by": "Bahnfrend",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ben_Thanh_Market,_2023_(05).jpg",
+   "city": "saigon",
+   "w": 1280,
+   "h": 854,
+   "c": "#736f6f"
   }
  },
  "stops": {
@@ -1746,8 +1768,8 @@
    "chettiar"
   ],
   "i43": [
-   "postoffice",
    "dongkhoi",
+   "postoffice",
    "postoffice2"
   ],
   "pizza4ps": [
@@ -1972,6 +1994,10 @@
   ],
   "rest31b": [
    "riverday"
+  ],
+  "benthanh02": [
+   "benthanh",
+   "benthanh2"
   ]
  },
  "dishes": {
@@ -2245,8 +2271,8 @@
    106.70161
   ],
   "i43": [
-   10.77568,
-   106.70325
+   10.77706,
+   106.7028
   ],
   "br396": [
    10.81065,
@@ -2495,6 +2521,10 @@
   "rest31b": [
    15.87432,
    108.32205
+  ],
+  "benthanh02": [
+   10.77253,
+   106.69804
   ]
  },
  "approx": [
@@ -2772,6 +2802,20 @@
     "The hotel is on An Hoi, the same island as the fireworks, so there is no bridge to cross at midnight."
    ],
    "x": "Leave by 11:35pm for a spot at the river's edge."
+  },
+  "benthanh02": {
+   "f": [
+    "Ben Thanh Market was built between 1912 and 1914, and its clock tower is one of the best-known landmarks in the city."
+   ],
+   "l": "The stalls of tea, coffee and candied fruit in the middle aisles.",
+   "p": "The clock tower from across the street.",
+   "x": "Start at about half the asking price, smile, and walk away if it does not work."
+  },
+  "i43": {
+   "f": [
+    "Hanoia is a Vietnamese lacquer house, and its flagship shop is in the Hotel Continental building."
+   ],
+   "x": "Ask both shops to wrap anything breakable for the flight."
   }
  }
 }
