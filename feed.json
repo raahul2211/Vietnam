@@ -29,6 +29,12 @@
   {
    "at": "2027-01-01",
    "kind": "changed",
+   "text": "Clothes pickup was first this morning, before breakfast",
+   "id": "tail1"
+  },
+  {
+   "at": "2027-01-01",
+   "kind": "changed",
    "text": "Lantern class starts about 10:10am, on foot. The Covered Bridge moves to 11:25am, lunch stays at noon",
    "id": "i25"
   },
@@ -259,15 +265,14 @@
    "kind": "info",
    "text": "JW Marriott can send an airport car on Jan 1, from 2,550,000 dong. Grab is still the plan",
    "id": "sg01"
-  },
-  {
-   "at": "2026-12-29",
-   "kind": "info",
-   "text": "Dec 30: SH Premium Lounge at Cat Bi, by Gate 1, before the Da Nang flight",
-   "id": "lounge30"
   }
  ],
  "runs": [
+  {
+   "at": "Jan 1, 9:54am Vietnam",
+   "ok": true,
+   "note": "Morning times match the day so far."
+  },
   {
    "at": "Jan 1, 9:52am Vietnam",
    "ok": true,
@@ -362,11 +367,6 @@
    "at": "Dec 30, 5:42pm Vietnam",
    "ok": true,
    "note": "One tailor tonight instead of two: Kimmy, at 7:20pm. Tomorrow's fitting and pickup moved there too."
-  },
-  {
-   "at": "Dec 30, 4:17pm Vietnam",
-   "ok": true,
-   "note": "Amaya Saigon is booked for Jan 1 and JW Marriott is cancelled. Directions, breakfast and the taxi card now use Amaya."
   }
  ]
 }
