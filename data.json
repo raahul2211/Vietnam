@@ -3,11 +3,11 @@
   "amaya": {
    "cancel": "Nonrefundable",
    "day": "2027-01-01",
-   "end": "7:25pm",
+   "end": "8:20pm",
    "q": "Amaya Saigon Boutique Hotel, Le Thanh Ton, Ho Chi Minh City",
    "status": "booked",
    "sub": "15F Le Thanh Ton, District 1 · 1 night, Deluxe room with 2 twin beds and a window · service fee and a 1,000,000 dong deposit due at check-in, bring passports and a card · no check-in after midnight · checkout by noon · +84 28 3939 3636",
-   "time": "6:50pm",
+   "time": "7:40pm",
    "title": "Amaya Saigon Boutique Hotel",
    "type": "hotel"
   },
@@ -150,12 +150,14 @@
   },
   "cafeapt": {
    "day": "2027-01-01",
-   "leg": "walk|9|0.65|9:00pm|After, it's about 14 min on foot to the hotel, or a short Grab|",
+   "end": "10:30pm",
+   "leg": "walk|9|0.65|9:45pm|After, it's about 14 min on foot to the hotel, or a short Grab|",
+   "opt": "If you're both up for it",
    "order": "Mom: a tea; you: cà phê muối (salt coffee)",
    "q": "The Cafe Apartment, 42 Nguyen Hue, Ho Chi Minh City",
    "status": "idea",
    "sub": "42 Nguyen Hue, about 14 min on foot from the hotel · old apartment block stacked with cafes, best lit up at night · pick one with a balcony over the street · Katinat has branches all over District 1 if you'd rather",
-   "time": "9:10pm",
+   "time": "9:55pm",
    "title": "Nguyen Hue walking street and the Cafe Apartment",
    "type": "coffee"
   },
@@ -217,7 +219,7 @@
   "crawl2": {
    "opt": "If still up",
    "order": "Raahul: chilli crab claws, grilled scallops with scallion oil, snails in coconut · it's nearly all shellfish, so not one for Mom",
-   "time": "10:00pm",
+   "time": "10:45pm",
    "title": "Late snack: Ốc Oanh on Vinh Khanh snail street"
   },
   "crawl3": {
@@ -301,12 +303,13 @@
   "hoatuc": {
    "cost": "₫₫ on Michelin's scale",
    "day": "2027-01-01",
-   "leg": "walk|6|0.47|7:37pm|Or a short Grab|Amaya Saigon Boutique Hotel, Le Thanh Ton, Ho Chi Minh City",
+   "end": "9:45pm",
+   "leg": "walk|6|0.47|8:22pm|Or a short Grab|Amaya Saigon Boutique Hotel, Le Thanh Ton, Ho Chi Minh City",
    "order": "Mom: ask for a chicken dish, spicy if they have it, no crab, shrimp or salad · Raahul: pink pomelo salad with crab and shrimp · skip the bò lá lốt (it's beef)",
    "q": "Hoa Tuc, 74/7 Hai Ba Trung, Ho Chi Minh City",
    "status": "todo",
-   "sub": "74/7 Hai Ba Trung, District 1, in a courtyard off the street · about 6 min on foot from the hotel · open 11am to 10pm · Jan 1 is a holiday, reserve ahead",
-   "time": "7:45pm",
+   "sub": "74/7 Hai Ba Trung, District 1, in a courtyard off the street · about 6 min on foot from the hotel · listed 11am to 10pm · not reserved yet, call +84 28 3825 1676 and ask for 8:30pm and the last order time",
+   "time": "8:30pm",
    "title": "Dinner at Hoa Túc, Michelin-listed",
    "type": "food"
   },
@@ -881,8 +884,10 @@
    "type": "hotel"
   },
   "sg01": {
+   "end": "7:40pm",
    "q": "Amaya Saigon Boutique Hotel, Le Thanh Ton, Ho Chi Minh City",
    "sub": "Holiday-evening traffic · follow the app's pickup lane at arrivals · set the drop-off to Amaya Saigon Boutique Hotel, 15F Le Thanh Ton",
+   "time": "7:00pm",
    "title": "Grab to Amaya Saigon, about 40 min"
   },
   "shuttle": {
@@ -993,6 +998,10 @@
    "q": "Lune Center for the Performing Arts, 1A Nguyen Phuc Chu, Hoi An",
    "status": "booked",
    "sub": "Lune Center, 1A Nguyen Phuc Chu, on An Hoi · 1 hour, seated · checked in online, one Theater Pass each on your phones · a welcome drink is included, show the pass · be in your seats by 6:00pm, latecomers may not get in"
+  },
+  "vj643": {
+   "end": "6:28pm",
+   "sub": "VietJet VJ 643, delayed, landed 6:28pm instead of 5:40"
   },
   "vn680": {
    "end": "11:05pm",

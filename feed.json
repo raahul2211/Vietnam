@@ -1,6 +1,13 @@
 {
  "needs": [
   {
+   "text": "Call Hoa Túc and ask for a table at 8:30pm",
+   "why": "The flight landed late, and there's no reservation on the plan. It's a holiday and they're listed as closing at 10. Call +84 28 3825 1676, and ask for the last order time.",
+   "id": "hoatuc",
+   "todo": "r-hoatuc",
+   "until": "2027-01-01"
+  },
+  {
    "text": "Check Mom in for her Jan 2 flight, and check her seat",
    "why": "Malaysia Airlines has check-in open, and its email shows no seat saved for her. Use the link in the email and have her passport ready to scan.",
    "id": "mh759",
@@ -14,6 +21,18 @@
   }
  ],
  "log": [
+  {
+   "at": "2027-01-01",
+   "kind": "changed",
+   "text": "The Saigon flight landed at 6:28pm instead of 5:40, so tonight moves back about 50 minutes",
+   "id": "vj643"
+  },
+  {
+   "at": "2027-01-01",
+   "kind": "changed",
+   "text": "Dinner at Hoa Túc moves to 8:30pm, not reserved yet",
+   "id": "hoatuc"
+  },
   {
    "at": "2027-01-01",
    "kind": "changed",
@@ -241,21 +260,14 @@
    "kind": "changed",
    "text": "AODA leather jacket fitting added tonight at 7:25pm, not booked yet",
    "id": "jacket30"
-  },
-  {
-   "at": "2026-12-30",
-   "kind": "changed",
-   "text": "Tonight: bánh mì moves to 8:15pm and Yaly to 8:40pm",
-   "id": "i20"
-  },
-  {
-   "at": "2026-12-30",
-   "kind": "changed",
-   "text": "Tomorrow: try the jacket on at 1:20pm, pick it up at 7:48pm after Yaly",
-   "id": "jacket31"
   }
  ],
  "runs": [
+  {
+   "at": "Jan 1, 6:28pm Vietnam",
+   "ok": true,
+   "note": "Landed in Saigon at 6:28pm, about 50 minutes late. Hotel about 7:40pm, dinner moves to 8:30pm."
+  },
   {
    "at": "Jan 1, 6:21pm Vietnam",
    "ok": true,
@@ -350,11 +362,6 @@
    "at": "Dec 30, 10:02pm Vietnam",
    "ok": true,
    "note": "Cooking class picks you up at the hotel at 8:10am tomorrow. Breakfast is 7:10am."
-  },
-  {
-   "at": "Dec 30, 9:41pm Vietnam",
-   "ok": true,
-   "note": "Countdown details added for New Year's Eve."
   }
  ]
 }
