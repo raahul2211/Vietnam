@@ -1,19 +1,13 @@
 {
  "needs": [
   {
-   "text": "Check in online for today's 4:15pm Saigon flight",
-   "why": "If you haven't yet. VietJet closes it an hour before, at 3:15pm. Use vietjetair.com with your VietJet code. Checked bags still go to the counter.",
-   "id": "vj643",
-   "until": "2027-01-01"
-  },
-  {
-   "text": "Check Mom in for tomorrow's flight, and check her seat",
+   "text": "Check Mom in for her Jan 2 flight, and check her seat",
    "why": "Malaysia Airlines has check-in open, and its email shows no seat saved for her. Use the link in the email and have her passport ready to scan.",
    "id": "mh759",
    "until": "2027-01-02"
   },
   {
-   "text": "Raahul: check in online for tomorrow's flight home",
+   "text": "Raahul: check in online for the Jan 2 flight home",
    "why": "EVA Air opened check-in on Dec 31. Use the link in its email or the EVA app. The flight is still 3:35pm from Terminal 2.",
    "id": "br396",
    "until": "2027-01-02"
@@ -263,6 +257,11 @@
  ],
  "runs": [
   {
+   "at": "Jan 1, 6:21pm Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Both Jan 2 flights still need online check-in if you haven't done it."
+  },
+  {
    "at": "Jan 1, 1:44pm Vietnam",
    "ok": true,
    "note": "On the way to Da Nang airport, arriving about 2:33pm. Lanterns and shopping are done."
@@ -356,11 +355,6 @@
    "at": "Dec 30, 9:41pm Vietnam",
    "ok": true,
    "note": "Countdown details added for New Year's Eve."
-  },
-  {
-   "at": "Dec 30, 6:21pm Vietnam",
-   "ok": true,
-   "note": "No new trip emails. Teh Dar online check-in is open now, until 3:00pm tomorrow."
   }
  ]
 }
