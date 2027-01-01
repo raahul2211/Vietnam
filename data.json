@@ -76,9 +76,9 @@
    "hidden": true
   },
   "bk01": {
-   "end": "8:50am",
-   "sub": "To 10am · pack before you come down, the tailor is at 9:00",
-   "time": "8:10am"
+   "end": "9:55am",
+   "sub": "To 10am · bags nearly packed",
+   "time": "9:20am"
   },
   "bk02": {
    "inc": 1,
@@ -368,15 +368,15 @@
   "i25": {
    "cost": "200,000 dong each",
    "day": "2027-01-01",
-   "end": "11:00am",
+   "end": "11:10am",
    "fix": 1,
-   "leg": "grab|||9:40am|Check the address with Phi first|Fifi Tailors, 116 Nguyen Phuc Tan, Hoi An",
+   "leg": "walk|||9:55am|It's close to the hotel|Bel Marina Hoi An Resort, Hoi An",
    "opt": "",
    "q": "Lantern Making Class By Phi, Hoi An",
    "spare": "",
    "status": "booked",
-   "sub": "Booked on WhatsApp for 2 · about an hour, coffee or water included · the lantern folds flat for the suitcase · get the address from Phi tonight, +84 76 851 6156",
-   "time": "10:00am",
+   "sub": "Booked on WhatsApp for 2 · about an hour, coffee or water included · the lantern folds flat for the suitcase, ask how to open it again at home · Phi: +84 76 851 6156",
+   "time": "10:10am",
    "title": "Lantern making with Phi"
   },
   "i26": {
@@ -406,8 +406,9 @@
   },
   "i31": {
    "end": "11:50am",
-   "leg": "grab|||11:03am|Or walk, if the class is in the Old Town|",
-   "time": "11:15am"
+   "leg": "walk|||11:12am|Straight from class, no stop at the hotel|",
+   "sub": "A quick look · one Old Town ticket, 120,000 dong, covers the bridge and several houses · if class ends after 11:20, see it from outside",
+   "time": "11:25am"
   },
   "i34": {
    "hidden": true

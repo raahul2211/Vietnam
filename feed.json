@@ -1,12 +1,6 @@
 {
  "needs": [
   {
-   "text": "Get the class address from Phi, if you don't have it yet",
-   "why": "The class is at 10:00am and you leave at 9:40. WhatsApp +84 76 851 6156.",
-   "id": "i25",
-   "until": "2027-01-01"
-  },
-  {
    "text": "Confirm today's 1:15pm car to Da Nang airport",
    "why": "The plan still shows it waiting on Alex's price. If there's no answer by lunch, book a Grab.",
    "id": "co1",
@@ -32,6 +26,12 @@
   }
  ],
  "log": [
+  {
+   "at": "2027-01-01",
+   "kind": "changed",
+   "text": "Lantern class starts about 10:10am, on foot. The Covered Bridge moves to 11:25am, lunch stays at noon",
+   "id": "i25"
+  },
   {
    "at": "2027-01-01",
    "kind": "changed",
@@ -265,15 +265,14 @@
    "kind": "info",
    "text": "Dec 30: SH Premium Lounge at Cat Bi, by Gate 1, before the Da Nang flight",
    "id": "lounge30"
-  },
-  {
-   "at": "2026-12-29",
-   "kind": "info",
-   "text": "Jan 1: SH Premium Lounge at Da Nang, by Gate 6, before the Saigon flight",
-   "id": "lounge01"
   }
  ],
  "runs": [
+  {
+   "at": "Jan 1, 9:52am Vietnam",
+   "ok": true,
+   "note": "Walking to the lantern class, bridge moved to 11:25am."
+  },
   {
    "at": "Jan 1, 8:51am Vietnam",
    "ok": true,
@@ -368,11 +367,6 @@
    "at": "Dec 30, 4:17pm Vietnam",
    "ok": true,
    "note": "Amaya Saigon is booked for Jan 1 and JW Marriott is cancelled. Directions, breakfast and the taxi card now use Amaya."
-  },
-  {
-   "at": "Dec 30, 11:24am Vietnam",
-   "ok": true,
-   "note": "You left the harbor at 11:15am. AEON Mall is lunch if the driver's price is OK, otherwise straight to the airport."
   }
  ]
 }
