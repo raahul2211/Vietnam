@@ -1,12 +1,6 @@
 {
  "needs": [
   {
-   "text": "Book the 1:45pm car to Da Nang airport",
-   "why": "No car is booked. Use Grab, drop-off domestic Terminal 1, or ask the front desk while you check out.",
-   "id": "co1",
-   "until": "2027-01-01"
-  },
-  {
    "text": "Check in online for today's 4:15pm Saigon flight",
    "why": "If you haven't yet. VietJet closes it an hour before, at 3:15pm. Use vietjetair.com with your VietJet code. Checked bags still go to the counter.",
    "id": "vj643",
@@ -26,6 +20,12 @@
   }
  ],
  "log": [
+  {
+   "at": "2027-01-01",
+   "kind": "changed",
+   "text": "On the way to Da Nang airport, arriving about 2:33pm at domestic Terminal 1",
+   "id": "co1"
+  },
   {
    "at": "2027-01-01",
    "kind": "changed",
@@ -259,15 +259,14 @@
    "kind": "changed",
    "text": "Tomorrow: try the jacket on at 1:20pm, pick it up at 7:48pm after Yaly",
    "id": "jacket31"
-  },
-  {
-   "at": "2026-12-29",
-   "kind": "info",
-   "text": "JW Marriott confirmed Jan 1 by email: use the Nguyen Du Street entrance for The Apartments",
-   "id": "jwmarriott"
   }
  ],
  "runs": [
+  {
+   "at": "Jan 1, 1:44pm Vietnam",
+   "ok": true,
+   "note": "On the way to Da Nang airport, arriving about 2:33pm. Lanterns and shopping are done."
+  },
   {
    "at": "Jan 1, 12:31pm Vietnam",
    "ok": true,
@@ -362,11 +361,6 @@
    "at": "Dec 30, 6:21pm Vietnam",
    "ok": true,
    "note": "No new trip emails. Teh Dar online check-in is open now, until 3:00pm tomorrow."
-  },
-  {
-   "at": "Dec 30, 5:55pm Vietnam",
-   "ok": true,
-   "note": "Kimmy tonight is for a suit and jackets, no leather."
   }
  ]
 }

@@ -26,7 +26,7 @@
    "end": "3:00pm",
    "leg": "",
    "sub": "Domestic, Terminal 1 · use the SkyBoss counter, both of you · bags and security first, then the lounge",
-   "time": "2:30pm"
+   "time": "2:33pm"
   },
   "apt02": {
    "end": "1:55pm",
@@ -194,12 +194,12 @@
    "title": "Midnight fireworks, An Hoi Sculpture Garden"
   },
   "co1": {
-   "end": "2:30pm",
-   "leg": "walk|12||1:25pm|Check out by 1:00 first and leave the bags at the desk|Japanese Covered Bridge, Hoi An",
+   "end": "2:33pm",
+   "leg": "",
    "status": "idea",
-   "sub": "Checkout is 1:00 · schedule a Grab for 1:45 at the latest, drop-off domestic Terminal 1 · backup: ask the front desk for a car",
+   "sub": "On the way, arriving about 2:33 · drop-off is domestic Terminal 1, departures",
    "time": "1:45pm",
-   "title": "Check out, car to Da Nang airport"
+   "title": "In the car to Da Nang airport"
   },
   "cook": {
    "cancel": "Free until 24 hours before",
@@ -375,9 +375,9 @@
    "q": "Lantern Making Class By Phi, Hoi An",
    "spare": "",
    "status": "booked",
-   "sub": "Booked on WhatsApp for 2 · about an hour, coffee or water included · the lantern folds flat for the suitcase, ask how to open it again at home · Phi: +84 76 851 6156",
+   "sub": "The lanterns fold flat for the suitcase · Phi: +84 76 851 6156",
    "time": "10:10am",
-   "title": "Lantern making with Phi"
+   "title": "Lantern making with Phi, done"
   },
   "i26": {
    "end": "11:50am",
@@ -408,9 +408,10 @@
   "i31": {
    "end": "1:25pm",
    "leg": "walk|11||12:39pm|After checking out|Bel Marina Hoi An Resort, Hoi An",
-   "sub": "Side by side, one 120,000 dong ticket each covers all three · dragon fountain in the hall's courtyard, 176 Tran Phu · carved carp on Phung Hung's balcony · head back at 1:25 no matter what",
+   "sub": "Last shopping before the car",
    "time": "12:50pm",
-   "title": "Cantonese Assembly Hall, Japanese Bridge, Phung Hung house"
+   "title": "Shopping in the Old Town, done",
+   "type": "shop"
   },
   "i34": {
    "hidden": true
