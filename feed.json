@@ -1,13 +1,6 @@
 {
  "needs": [
   {
-   "text": "Call Hoa Túc and ask for a table at 8:30pm",
-   "why": "The flight landed late, and there's no reservation on the plan. It's a holiday and they're listed as closing at 10. Call +84 28 3825 1676, and ask for the last order time.",
-   "id": "hoatuc",
-   "todo": "r-hoatuc",
-   "until": "2027-01-01"
-  },
-  {
    "text": "Check Mom in for her Jan 2 flight, and check her seat",
    "why": "Malaysia Airlines has check-in open, and its email shows no seat saved for her. Use the link in the email and have her passport ready to scan.",
    "id": "mh759",
@@ -21,6 +14,12 @@
   }
  ],
  "log": [
+  {
+   "at": "2027-01-01",
+   "kind": "booked",
+   "text": "Hoa Túc confirmed tonight at 8:30pm, table for 2",
+   "id": "hoatuc"
+  },
   {
    "at": "2027-01-01",
    "kind": "changed",
@@ -254,15 +253,14 @@
    "kind": "changed",
    "text": "The driver comes at 11:15am today, so lunch in Hai Phong is about 12:10pm",
    "id": "car-hph"
-  },
-  {
-   "at": "2026-12-30",
-   "kind": "changed",
-   "text": "AODA leather jacket fitting added tonight at 7:25pm, not booked yet",
-   "id": "jacket30"
   }
  ],
  "runs": [
+  {
+   "at": "Jan 1, 6:52pm Vietnam",
+   "ok": true,
+   "note": "Dinner at Hoa Túc is booked for 8:30pm. They hold the table for 15 minutes."
+  },
   {
    "at": "Jan 1, 6:28pm Vietnam",
    "ok": true,
@@ -357,11 +355,6 @@
    "at": "Dec 31, 6:21am Vietnam",
    "ok": true,
    "note": "No new trip emails. Teh Dar online check-in closes at 3:00pm today, so do it before the 8:10am class pickup."
-  },
-  {
-   "at": "Dec 30, 10:02pm Vietnam",
-   "ok": true,
-   "note": "Cooking class picks you up at the hotel at 8:10am tomorrow. Breakfast is 7:10am."
   }
  ]
 }
