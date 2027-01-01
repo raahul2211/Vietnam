@@ -195,9 +195,9 @@
   },
   "co1": {
    "end": "2:00pm",
-   "leg": "grab|10||12:48pm|Cars are allowed back in from 11|Cao Lau Lien, 21B Thai Phien, Hoi An",
+   "leg": "grab|10||12:38pm|Cars are allowed back in from 11|Cao Lau Lien, 21B Thai Phien, Hoi An",
    "status": "idea",
-   "sub": "Asking for checkout at 1:00 · if they say no, check out by noon and leave the bags at the desk · waiting on Alex's price, Grab is the backup",
+   "sub": "The hotel said yes to checkout at 1:00 · get the bags and check out first, then the car · waiting on Alex's price, Grab is the backup",
    "time": "1:15pm",
    "title": "Check out, car to Da Nang airport"
   },
@@ -397,7 +397,7 @@
    "time": "11:20am"
   },
   "i30": {
-   "end": "12:45pm",
+   "end": "12:35pm",
    "leg": "walk|10||11:50am||Japanese Covered Bridge, Hoi An",
    "spare": "",
    "sub": "Cao lầu, the noodle only made in Hoi An · or chicken rice at Bà Buội, 22 Phan Chau Trinh, gone by 1pm · it's a holiday, so ask the hotel which is open",
@@ -950,7 +950,7 @@
    "leg": "walk|2||8:58am|Across the street|Bel Marina Hoi An Resort, Hoi An",
    "opt": "",
    "q": "Fifi Tailors, 116 Nguyen Phuc Tan, Hoi An",
-   "sub": "116 Nguyen Phuc Tan · suit, burgundy and camel jackets, pleated pants, Mom's two dresses · waiting for Emma to confirm 9:00am · try everything on before you pay the rest",
+   "sub": "116 Nguyen Phuc Tan · suit, burgundy and camel jackets, pleated pants, Mom's two dresses · try everything on before you pay the rest",
    "time": "9:00am",
    "title": "Pick up the clothes at Fifi Tailors"
   },
