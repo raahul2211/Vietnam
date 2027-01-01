@@ -1,14 +1,14 @@
 {
  "needs": [
   {
-   "text": "Check Mom in for her Jan 2 flight, and check her seat",
-   "why": "Malaysia Airlines has check-in open, and its email shows no seat saved for her. Use the link in the email and have her passport ready to scan.",
+   "text": "Check Mom in for her 4:40pm flight, and check her seat",
+   "why": "Malaysia Airlines opened check-in on Dec 31, and its email shows no seat saved for her. No boarding pass email has come yet. Use the link in that email and have her passport ready to scan.",
    "id": "mh759",
    "until": "2027-01-02"
   },
   {
-   "text": "Raahul: check in online for the Jan 2 flight home",
-   "why": "EVA Air opened check-in on Dec 31. Use the link in its email or the EVA app. The flight is still 3:35pm from Terminal 2.",
+   "text": "Raahul: check in online for the 3:35pm flight home",
+   "why": "EVA Air opened check-in on Dec 31, and no boarding pass email has come yet. Use the link in its email or the EVA app. Terminal 2.",
    "id": "br396",
    "until": "2027-01-02"
   }
@@ -257,6 +257,11 @@
  ],
  "runs": [
   {
+   "at": "Jan 2, 6:21am Vietnam",
+   "ok": true,
+   "note": "No new trip emails. Both flights home are unchanged in the emails so far. Check in online before you leave at 11:45am."
+  },
+  {
    "at": "Jan 1, 7:21pm Vietnam",
    "ok": true,
    "note": "Mom's Starbucks mug is on tonight's list, on Nguyen Hue right after dinner."
@@ -350,11 +355,6 @@
    "at": "Dec 31, 1:11pm Vietnam",
    "ok": true,
    "note": "Spa afternoon today, fitting at Fifi Tailors at 5:00 or 7:15pm. Tomorrow stays in Hoi An, with lantern making at 10:00am."
-  },
-  {
-   "at": "Dec 31, 7:57am Vietnam",
-   "ok": true,
-   "note": "No leather class today. The afternoon is free after the 1:20pm fitting, until you leave for Teh Dar at 5:20pm."
   }
  ]
 }
