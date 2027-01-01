@@ -17,6 +17,12 @@
   {
    "at": "2027-01-01",
    "kind": "changed",
+   "text": "Mom's Starbucks mug added tonight at 99 Nguyen Hue, before tea at the Cafe Apartment",
+   "id": "mug01"
+  },
+  {
+   "at": "2027-01-01",
+   "kind": "changed",
    "text": "Tomorrow's shopping is Ben Thanh Market at 8:45am, then Hanoia and The Craft House on Dong Khoi. Takashimaya is off",
    "id": "benthanh02"
   },
@@ -247,15 +253,14 @@
    "kind": "changed",
    "text": "Jan 1 and 2 directions and the taxi card now use Amaya",
    "id": "amaya"
-  },
-  {
-   "at": "2026-12-30",
-   "kind": "waiting",
-   "text": "Lunch is now AEON Mall at about 12:10pm, waiting on the driver's price",
-   "id": "lun30"
   }
  ],
  "runs": [
+  {
+   "at": "Jan 1, 7:21pm Vietnam",
+   "ok": true,
+   "note": "Mom's Starbucks mug is on tonight's list, on Nguyen Hue right after dinner."
+  },
   {
    "at": "Jan 1, 7:17pm Vietnam",
    "ok": true,
@@ -350,11 +355,6 @@
    "at": "Dec 31, 7:57am Vietnam",
    "ok": true,
    "note": "No leather class today. The afternoon is free after the 1:20pm fitting, until you leave for Teh Dar at 5:20pm."
-  },
-  {
-   "at": "Dec 31, 6:26am Vietnam",
-   "ok": true,
-   "note": "Checked in for Teh Dar tonight. You each need your own Theater Pass at the door."
   }
  ]
 }

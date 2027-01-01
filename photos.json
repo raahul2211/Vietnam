@@ -1998,6 +1998,9 @@
   "benthanh02": [
    "benthanh",
    "benthanh2"
+  ],
+  "mug01": [
+   "nguyenhue"
   ]
  },
  "dishes": {
@@ -2525,6 +2528,10 @@
   "benthanh02": [
    10.77253,
    106.69804
+  ],
+  "mug01": [
+   10.7735,
+   106.70387
   ]
  },
  "approx": [
@@ -2816,6 +2823,12 @@
     "Hanoia is a Vietnamese lacquer house, and its flagship shop is in the Hotel Continental building."
    ],
    "x": "Ask both shops to wrap anything breakable for the flight."
+  },
+  "mug01": {
+   "f": [
+    "Starbucks has made a Vietnam mug and a Ho Chi Minh City mug in its Been There series."
+   ],
+   "x": "Ask for the Vietnam mug first. Ho Chi Minh City, Hanoi or Hoi An is the backup."
   }
  }
 }

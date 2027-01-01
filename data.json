@@ -162,15 +162,15 @@
   },
   "cafeapt": {
    "day": "2027-01-01",
-   "end": "10:40pm",
-   "leg": "walk|9|0.65|9:45pm|After, it's about 14 min on foot to the hotel, or a short Grab|",
+   "end": "10:45pm",
+   "leg": "walk|2||10:10pm|After, it's about 14 min on foot to the hotel, or a short Grab car|99 Nguyen Hue, District 1, Ho Chi Minh City",
    "opt": "",
    "order": "Mom: a tea; you: cà phê muối (salt coffee)",
    "q": "The Cafe Apartment, 42 Nguyen Hue, Ho Chi Minh City",
    "status": "idea",
    "sub": "A wide, car-free street from City Hall to the river, all lit up at night · then 42 Nguyen Hue, an old apartment block where the flats are now cafes · Saigon Oi, 5th floor, is listed until 11pm · ask for a balcony table · keep small change for the lift",
-   "time": "9:55pm",
-   "title": "Nguyen Hue walking street, then the Cafe Apartment",
+   "time": "10:12pm",
+   "title": "Tea at the Cafe Apartment, Nguyen Hue",
    "type": "coffee"
   },
   "car-hoian": {
@@ -231,7 +231,7 @@
   "crawl2": {
    "opt": "If still up",
    "order": "Raahul: chilli crab claws, grilled scallops with scallion oil, snails in coconut · it's nearly all shellfish, so not one for Mom",
-   "time": "10:45pm",
+   "time": "11:00pm",
    "title": "Late snack: Ốc Oanh on Vinh Khanh snail street"
   },
   "crawl3": {
@@ -699,6 +699,18 @@
   "moncheri": {
    "sub": "Fully paid, confirmed by BestPrice on Dec 26 · both passports in hand, they check you in with them · Lounge 34, Tuan Chau Marina · boat out to the ship at noon, safety talk, welcome drink · Ocean Suite Balcony · Janet at BestPrice, WhatsApp +84 797 668 678"
   },
+  "mug01": {
+   "day": "2027-01-01",
+   "end": "10:10pm",
+   "leg": "walk|9||9:48pm||74/7 Hai Ba Trung, District 1, Ho Chi Minh City",
+   "order": "Vietnam mug first, then Ho Chi Minh City, Hanoi or Hoi An",
+   "q": "Starbucks, 99 Nguyen Hue, Ho Chi Minh City",
+   "status": "idea",
+   "sub": "Starbucks at 99 Nguyen Hue, on the walking street · listed until 11pm on Fridays · call +84 28 3821 0105 first to check they're open and have the mug · none there? Starbucks at 76 Le Lai, near Ben Thanh Market, is listed from 6:30am tomorrow",
+   "time": "9:57pm",
+   "title": "Mom's Starbucks mug",
+   "type": "shop"
+  },
   "mulberry": {
    "hidden": true
   },
@@ -1165,6 +1177,14 @@
    "t": "Call Kimmy Tailor before you go",
    "tel": "+84 235 3862 063",
    "tl": "Kimmy Tailor"
+  },
+  "x-mug": {
+   "due": "2027-01-02",
+   "for": "Jan 1",
+   "how": "Or Ho Chi Minh City, Hanoi, Hoi An · tonight at 99 Nguyen Hue, or tomorrow at 76 Le Lai before Ben Thanh Market, +84 28 3823 7952",
+   "t": "Mom's Starbucks mug: Vietnam first",
+   "tel": "+84 28 3821 0105",
+   "tl": "Starbucks Nguyen Hue"
   },
   "x-omamori": {
    "due": "2026-12-27",
