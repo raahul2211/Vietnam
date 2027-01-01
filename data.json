@@ -23,10 +23,10 @@
    "type": "food"
   },
   "apt01": {
-   "end": "2:50pm",
+   "end": "3:00pm",
    "leg": "",
-   "sub": "2 hours before VJ 643 on a public holiday · domestic is Terminal 1 · bags and security first, then the lounge",
-   "time": "2:00pm"
+   "sub": "Domestic, Terminal 1 · use the SkyBoss counter, both of you · bags and security first, then the lounge",
+   "time": "2:30pm"
   },
   "apt02": {
    "end": "1:55pm",
@@ -194,11 +194,11 @@
    "title": "Midnight fireworks, An Hoi Sculpture Garden"
   },
   "co1": {
-   "end": "2:00pm",
-   "leg": "grab|10||12:38pm|Cars are allowed back in from 11|Cao Lau Lien, 21B Thai Phien, Hoi An",
+   "end": "2:30pm",
+   "leg": "walk|12||1:25pm|Check out by 1:00 first and leave the bags at the desk|Japanese Covered Bridge, Hoi An",
    "status": "idea",
-   "sub": "The hotel said yes to checkout at 1:00 · get the bags and check out first, then the car · waiting on Alex's price, Grab is the backup",
-   "time": "1:15pm",
+   "sub": "Checkout is 1:00 · schedule a Grab for 1:45 at the latest, drop-off domestic Terminal 1 · backup: ask the front desk for a car",
+   "time": "1:45pm",
    "title": "Check out, car to Da Nang airport"
   },
   "cook": {
@@ -368,7 +368,7 @@
   "i25": {
    "cost": "200,000 dong each",
    "day": "2027-01-01",
-   "end": "11:10am",
+   "end": "12:10pm",
    "fix": 1,
    "leg": "walk|||9:55am|It's close to the hotel|Bel Marina Hoi An Resort, Hoi An",
    "opt": "",
@@ -398,6 +398,7 @@
   },
   "i30": {
    "end": "12:35pm",
+   "hidden": true,
    "leg": "walk|10||11:50am||Japanese Covered Bridge, Hoi An",
    "spare": "",
    "sub": "Cao lầu, the noodle only made in Hoi An · or chicken rice at Bà Buội, 22 Phan Chau Trinh, gone by 1pm · it's a holiday, so ask the hotel which is open",
@@ -405,10 +406,11 @@
    "title": "Lunch: Cao Lầu Liên"
   },
   "i31": {
-   "end": "11:50am",
-   "leg": "walk|||11:12am|Straight from class, no stop at the hotel|",
-   "sub": "A quick look · one Old Town ticket, 120,000 dong, covers the bridge and several houses · if class ends after 11:20, see it from outside",
-   "time": "11:25am"
+   "end": "1:25pm",
+   "leg": "walk|11||12:39pm|After checking out|Bel Marina Hoi An Resort, Hoi An",
+   "sub": "Side by side, one 120,000 dong ticket each covers all three · dragon fountain in the hall's courtyard, 176 Tran Phu · carved carp on Phung Hung's balcony · head back at 1:25 no matter what",
+   "time": "12:50pm",
+   "title": "Cantonese Assembly Hall, Japanese Bridge, Phung Hung house"
   },
   "i34": {
    "hidden": true
@@ -533,7 +535,7 @@
    "end": "3:35pm",
    "status": "idea",
    "sub": "Terminal 1, after security, 3rd floor, near Gate 6 · 2-hour limit · if it's full, try the Lotus Lounge (C1), also 3rd floor and on Priority Pass · head to the gate by 3:35",
-   "time": "2:55pm",
+   "time": "3:05pm",
    "title": "Priority Pass: SH Premium Lounge Da Nang",
    "type": "food"
   },
