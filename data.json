@@ -1055,12 +1055,12 @@
   }
  },
  "rate": {
-  "at": "Jan 1",
+  "at": "Jan 2",
   "rate": 26200,
   "src": "Vietcombank"
  },
  "sync": {
-  "at": "Jan 2, 6:22am Vietnam"
+  "at": "Jan 2, 6:21pm Vietnam"
  },
  "todo": {
   "r-lucien": true,

@@ -1,19 +1,12 @@
 {
- "needs": [
-  {
-   "text": "Check Mom in for her 4:40pm flight, and check her seat",
-   "why": "Malaysia Airlines opened check-in on Dec 31, and its email shows no seat saved for her. No boarding pass email has come yet. Use the link in that email and have her passport ready to scan.",
-   "id": "mh759",
-   "until": "2027-01-02"
-  },
-  {
-   "text": "Raahul: check in online for the 3:35pm flight home",
-   "why": "EVA Air opened check-in on Dec 31, and no boarding pass email has come yet. Use the link in its email or the EVA app. Terminal 2.",
-   "id": "br396",
-   "until": "2027-01-02"
-  }
- ],
+ "needs": [],
  "log": [
+  {
+   "at": "2027-01-02",
+   "kind": "info",
+   "text": "Malaysia Airlines opened boarding for Mom's flight at 3:43pm, Gate 12",
+   "id": "mh759"
+  },
   {
    "at": "2027-01-01",
    "kind": "changed",
@@ -247,15 +240,14 @@
    "kind": "cancelled",
    "text": "JW Marriott Saigon is cancelled, inside its free cancellation window",
    "id": "jwmarriott"
-  },
-  {
-   "at": "2026-12-30",
-   "kind": "changed",
-   "text": "Jan 1 and 2 directions and the taxi card now use Amaya",
-   "id": "amaya"
   }
  ],
  "runs": [
+  {
+   "at": "Jan 2, 6:21pm Vietnam",
+   "ok": true,
+   "note": "Mom's flight to Kuala Lumpur opened boarding at 3:43pm. No other new trip emails."
+  },
   {
    "at": "Jan 2, 6:21am Vietnam",
    "ok": true,
@@ -350,11 +342,6 @@
    "at": "Dec 31, 1:23pm Vietnam",
    "ok": true,
    "note": "You're both at Hot Stone Spa. Be out by 4:15pm, and check for Emma's answer on the fitting."
-  },
-  {
-   "at": "Dec 31, 1:11pm Vietnam",
-   "ok": true,
-   "note": "Spa afternoon today, fitting at Fifi Tailors at 5:00 or 7:15pm. Tomorrow stays in Hoi An, with lantern making at 10:00am."
   }
  ]
 }
